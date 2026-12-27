@@ -1,0 +1,98 @@
+﻿client_id,Status,Appointment On,Treatment Name,Duration,Price
+1,Paid,2024-12-05,cbd massage,60,110
+89,Paid,2024-12-05,swedish massage,60,145
+298,Paid,2024-12-05,swedish massage,60,145
+321,Paid,2024-12-05,swedish massage,60,105
+270,Paid,2024-12-07,deep tissue massage,60,165
+1182,Paid,2024-12-07,deep tissue massage,60,165
+1183,Paid,2024-12-07,cbd massage,60,110
+1184,Paid,2024-12-07,deep tissue massage,60,115
+68,Paid,2024-12-08,swedish massage,60,145
+91,Cancelled,2024-12-08,cbd massage,60,0
+221,No Show,2024-12-08,deep tissue massage,60,0
+315,Paid,2024-12-08,swedish massage,60,105
+328,Paid,2024-12-08,hot stone massage,90,165
+83,Cancelled,2024-12-09,swedish massage,60,0
+91,Cancelled,2024-12-09,cbd massage,60,0
+277,Cancelled,2024-12-09,deep tissue massage,60,0
+282,Paid,2024-12-09,back & shoulder massage,30,60
+313,Paid,2024-12-09,prenatal massage,60,110
+334,Cancelled,2024-12-09,swedish massage,60,0
+339,Paid,2024-12-09,deep tissue massage,60,115
+1,Cancelled,2024-12-12,cbd massage,60,0
+99,Paid,2024-12-12,prenatal massage,60,110
+127,No Show,2024-12-12,deep tissue massage,60,0
+311,Paid,2024-12-12,back & shoulder massage,30,60
+314,No Show,2024-12-12,deep tissue massage,60,0
+329,Paid,2024-12-12,swedish massage,60,105
+20,Paid,2024-12-14,swedish massage,60,145
+107,Paid,2024-12-14,cbd massage,60,100
+314,Cancelled,2024-12-14,deep tissue massage,60,0
+349,Cancelled,2024-12-14,deep tissue massage,60,0
+573,Paid,2024-12-14,back & shoulder massage,30,60
+998,Paid,2024-12-14,back & shoulder massage,30,60
+1179,Paid,2024-12-14,swedish massage,60,105
+1180,Cancelled,2024-12-14,swedish massage,60,0
+1188,Paid,2024-12-14,swedish massage,60,105
+168,Paid,2024-12-15,deep tissue massage,60,115
+309,Paid,2024-12-15,swedish massage,60,105
+310,Cancelled,2024-12-15,deep tissue massage,60,0
+312,Paid,2024-12-15,deep tissue massage,60,165
+318,Paid,2024-12-15,deep tissue massage,60,115
+323,Cancelled,2024-12-15,deep tissue massage,60,0
+365,Cancelled,2024-12-15,swedish massage,60,0
+1,Cancelled,2024-12-16,cbd massage,60,0
+9,Paid,2024-12-16,swedish massage,60,105
+83,Cancelled,2024-12-16,swedish massage,60,0
+277,Paid,2024-12-16,back & shoulder massage,30,60
+282,Paid,2024-12-16,back & shoulder massage,30,60
+291,Paid,2024-12-16,deep tissue massage,60,115
+325,Paid,2024-12-16,deep tissue massage,60,165
+1,No Show,2024-12-19,cbd massage,60,0
+246,Cancelled,2024-12-19,deep tissue massage,60,0
+305,Paid,2024-12-19,back & shoulder massage,30,60
+326,Paid,2024-12-19,hot stone massage,90,165
+337,Paid,2024-12-19,aromatherapy massage,60,160
+316,Paid,2024-12-20,deep tissue massage,60,165
+322,Paid,2024-12-20,swedish massage,60,105
+292,Cancelled,2024-12-21,deep tissue massage,60,0
+1177,Paid,2024-12-21,deep tissue massage,60,115
+1178,Paid,2024-12-21,deep tissue massage,60,115
+1181,Paid,2024-12-21,deep tissue massage,60,165
+6,Cancelled,2024-12-22,prenatal massage,60,0
+120,Cancelled,2024-12-22,deep tissue massage,60,0
+998,Cancelled,2024-12-22,swedish massage,60,0
+1173,Paid,2024-12-22,deep tissue massage,60,115
+1186,Paid,2024-12-22,aromatherapy massage,60,160
+83,Cancelled,2024-12-23,swedish massage,60,0
+304,Paid,2024-12-23,back & shoulder massage,30,60
+338,Paid,2024-12-23,hot stone massage,90,165
+341,Paid,2024-12-23,hot stone massage,90,165
+363,Cancelled,2024-12-23,aromatherapy massage,60,0
+303,Paid,2024-12-27,swedish massage,60,105
+306,Paid,2024-12-27,swedish massage,60,105
+306,Cancelled,2024-12-27,swedish massage,60,0
+307,Cancelled,2024-12-27,deep tissue massage,60,0
+307,Paid,2024-12-27,back & shoulder massage,30,60
+308,Paid,2024-12-27,hot stone massage,90,165
+55,Paid,2024-12-28,deep tissue massage,60,165
+108,Paid,2024-12-28,swedish massage,60,145
+138,Paid,2024-12-28,cbd massage,60,110
+291,Cancelled,2024-12-28,deep tissue massage,60,0
+1171,Paid,2024-12-28,swedish massage,60,105
+1174,Cancelled,2024-12-28,deep tissue massage,60,0
+145,Cancelled,2024-12-29,deep tissue massage,60,0
+249,Paid,2024-12-29,swedish massage,60,145
+287,Paid,2024-12-29,swedish massage,60,105
+1170,Paid,2024-12-29,back & shoulder massage,30,60
+1175,Paid,2024-12-29,swedish massage,60,105
+1176,Paid,2024-12-29,deep tissue massage,60,165
+1197,Cancelled,2024-12-29,prenatal massage,60,0
+1,Cancelled,2024-12-30,cbd massage,60,0
+48,Paid,2024-12-30,deep tissue massage,60,115
+83,Cancelled,2024-12-30,swedish massage,60,0
+145,Cancelled,2024-12-30,hot stone massage,90,0
+160,Cancelled,2024-12-30,swedish massage,60,0
+291,Paid,2024-12-30,cbd massage,60,110
+299,Paid,2024-12-30,deep tissue massage,60,115
+299,Paid,2024-12-30,deep tissue massage,60,115

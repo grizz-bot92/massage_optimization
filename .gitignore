@@ -1,4 +1,3 @@
-/excel_files
 data/*.csv
 __pycache__/
 *.pyc

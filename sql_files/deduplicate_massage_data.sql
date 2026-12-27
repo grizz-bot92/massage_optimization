@@ -78,6 +78,7 @@ WHERE appointment_on = '2023-12-11' AND LOWER(TRIM(status)) = 'cancelled';
 ALTER TABLE appointments
 ADD UNIQUE KEY unique_appt(appointment_on, client_id, treatment_name, duration);
 
+
 SELECT 
 	YEAR(appointment_on) AS year,
     MONTH(appointment_on) AS month,
@@ -91,7 +92,8 @@ GROUP BY
 ORDER BY
 	YEAR(appointment_on),
     MONTH(appointment_on);
-    
+
+
 SELECT 
 	YEAR(appointment_on) AS year, 
     SUM(revenue) AS revenue
