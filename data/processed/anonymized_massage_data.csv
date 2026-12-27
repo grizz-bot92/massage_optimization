@@ -1,0 +1,3807 @@
+Status,Appointment On,Treatment Name,Duration,Price,client_id
+No Show,12/22/2023,cbd massage,60.0,0,1
+Paid,12/29/2023,deep tissue massage,60.0,165,2
+Paid,12/18/2023,swedish massage,60.0,105,3
+Paid,12/22/2023,deep tissue massage,60.0,115,4
+Paid,12/29/2023,swedish massage,60.0,145,5
+Paid,12/12/2023,swedish massage,60.0,105,6
+Paid,12/22/2023,swedish massage,60.0,105,7
+Paid,12/12/2023,swedish massage,60.0,105,8
+Paid,12/22/2023,swedish massage,60.0,105,9
+Paid,12/11/2023,deep tissue massage,60.0,115,10
+Paid,12/8/2023,deep tissue massage,60.0,115,11
+Paid,12/19/2023,hot stone massage,90.0,165,12
+Paid,12/8/2023,swedish massage,60.0,105,13
+Paid,12/11/2023,swedish massage,60.0,145,14
+Cancelled,12/11/2023,swedish massage,60.0,0,14
+Cancelled,12/8/2023,deep tissue massage,60.0,0,15
+Cancelled,12/12/2023,deep tissue massage,60.0,0,16
+Paid,12/19/2023,swedish massage,60.0,105,17
+Paid,12/5/2023,aromatherapy massage,60.0,160,18
+Paid,12/15/2023,deep tissue massage,60.0,115,19
+Paid,12/5/2023,deep tissue massage,60.0,165,20
+Paid,12/1/2023,deep tissue massage,60.0,115,20
+Cancelled,12/29/2023,deep tissue massage,60.0,0,21
+Cancelled,12/11/2023,deep tissue massage,60.0,0,10
+Paid,12/5/2023,back & shoulder massage,30.0,60,22
+Paid,12/19/2023,swedish massage,60.0,105,23
+Cancelled,12/15/2023,deep tissue massage,60.0,0,21
+Cancelled,12/15/2023,back & shoulder massage,30.0,0,24
+Paid,11/28/2023,swedish massage,60.0,145,25
+Cancelled,12/8/2023,deep tissue massage,60.0,0,21
+Cancelled,12/8/2023,swedish massage,60.0,0,26
+Paid,11/27/2023,back & shoulder massage,30.0,60,24
+Paid,11/28/2023,deep tissue massage,60.0,165,27
+Paid,11/21/2023,back & shoulder massage,30.0,60,24
+Paid,11/20/2023,cbd massage,60.0,100,28
+Paid,11/17/2023,deep tissue massage,60.0,115,29
+Cancelled,11/17/2023,deep tissue massage,60.0,0,30
+Paid,11/17/2023,deep tissue massage,60.0,115,31
+Cancelled,12/15/2023,deep tissue massage,60.0,0,21
+Paid,11/27/2023,deep tissue massage,60.0,115,32
+,11/21/2023,back & shoulder massage,30.0,60,33
+Paid,11/27/2023,deep tissue massage,60.0,115,34
+Paid,12/4/2023,swedish massage,60.0,105,17
+Cancelled,11/17/2023,aromatherapy massage,60.0,0,35
+No Show,12/4/2023,swedish massage,60.0,0,36
+Cancelled,11/20/2023,swedish massage,60.0,0,37
+Paid,11/20/2023,deep tissue massage,60.0,165,38
+Paid,12/18/2023,swedish massage,60.0,105,39
+Paid,11/14/2023,deep tissue massage,60.0,115,40
+Paid,11/14/2023,swedish massage,60.0,105,17
+Cancelled,11/21/2023,deep tissue massage,60.0,0,21
+Paid,11/21/2023,cbd massage,60.0,100,41
+Paid,11/14/2023,swedish massage,60.0,145,42
+Paid,11/10/2023,prenatal massage,60.0,110,43
+Paid,11/28/2023,deep tissue massage,60.0,115,44
+Paid,11/14/2023,swedish massage,60.0,145,45
+Paid,11/7/2023,deep tissue massage,60.0,165,46
+Paid,11/10/2023,hot stone massage,90.0,165,47
+Paid,11/10/2023,deep tissue massage,60.0,115,48
+Paid,11/4/2023,swedish massage,60.0,105,49
+Paid,11/4/2023,hot stone massage,90.0,165,49
+Paid,11/17/2023,cbd massage,60.0,110,50
+Cancelled,11/7/2023,swedish massage,60.0,0,51
+Paid,11/7/2023,swedish massage,60.0,105,51
+Paid,12/8/2023,swedish massage,60.0,105,9
+Paid,12/1/2023,deep tissue massage,60.0,165,52
+Cancelled,11/21/2023,deep tissue massage,60.0,0,53
+Paid,10/31/2023,deep tissue massage,60.0,115,54
+Paid,12/19/2023,swedish massage,60.0,145,55
+Paid,10/27/2023,swedish massage,60.0,105,56
+Cancelled,11/6/2023,swedish massage,60.0,0,14
+Paid,11/3/2023,swedish massage,60.0,105,9
+Paid,10/27/2023,cbd massage,60.0,110,57
+Paid,10/31/2023,deep tissue massage,60.0,115,58
+Paid,10/31/2023,cbd massage,60.0,110,59
+Paid,11/3/2023,deep tissue massage,60.0,165,60
+Paid,11/20/2023,swedish massage,60.0,145,61
+Paid,10/24/2023,deep tissue massage,60.0,165,62
+Paid,10/30/2023,swedish massage,60.0,105,63
+Cancelled,10/24/2023,hot stone massage,90.0,0,64
+Paid,10/24/2023,deep tissue massage,60.0,115,65
+Paid,12/5/2023,deep tissue massage,60.0,115,66
+Cancelled,11/3/2023,swedish massage,60.0,0,67
+Paid,10/30/2023,swedish massage,60.0,105,68
+Paid,10/23/2023,swedish massage,60.0,145,61
+Paid,10/16/2023,swedish massage,60.0,105,69
+,10/16/2023,deep tissue massage,60.0,165,70
+Paid,10/17/2023,back & shoulder massage,30.0,60,71
+Paid,10/31/2023,deep tissue massage,60.0,165,72
+Paid,11/13/2023,swedish massage,60.0,105,39
+Paid,11/6/2023,deep tissue massage,60.0,165,73
+Paid,10/6/2023,swedish massage,60.0,145,74
+Paid,10/10/2023,deep tissue massage,60.0,165,75
+Paid,10/27/2023,swedish massage,60.0,105,55
+Cancelled,10/10/2023,back & shoulder massage,30.0,0,76
+Paid,10/27/2023,deep tissue massage,60.0,115,77
+Paid,10/10/2023,aromatherapy massage,60.0,160,78
+Paid,10/9/2023,back & shoulder massage,30.0,60,79
+Paid,10/16/2023,deep tissue massage,60.0,115,80
+Paid,10/3/2023,foot and leg therapy,30.0,75,81
+Paid,10/3/2023,deep tissue massage,60.0,165,82
+Paid,12/29/2023,swedish massage,60.0,105,83
+Cancelled,12/22/2023,swedish massage,60.0,0,83
+Paid,12/15/2023,swedish massage,60.0,105,83
+Paid,12/8/2023,swedish massage,60.0,105,83
+Paid,12/1/2023,swedish massage,60.0,105,83
+Paid,11/17/2023,swedish massage,60.0,105,83
+Paid,11/10/2023,swedish massage,60.0,105,83
+Paid,10/27/2023,swedish massage,60.0,105,83
+Paid,11/3/2023,swedish massage,60.0,105,83
+Paid,10/13/2023,swedish massage,60.0,105,83
+Paid,10/3/2023,swedish massage,60.0,105,84
+Paid,10/3/2023,deep tissue massage,60.0,165,85
+Cancelled,11/17/2023,cbd massage,60.0,0,86
+Paid,10/23/2023,swedish massage,60.0,145,87
+Paid,9/29/2023,deep tissue massage,60.0,115,88
+Paid,12/11/2023,cbd massage,60.0,110,89
+Paid,12/18/2023,cbd massage,60.0,110,89
+Paid,9/29/2023,swedish massage,60.0,105,90
+Paid,11/6/2023,deep tissue massage,60.0,115,91
+Paid,9/26/2023,deep tissue massage,60.0,115,11
+Paid,12/29/2023,cbd massage,60.0,110,89
+Paid,12/22/2023,cbd massage,60.0,110,89
+Paid,12/15/2023,cbd massage,60.0,110,89
+Paid,10/10/2023,swedish massage,60.0,145,92
+Paid,9/25/2023,deep tissue massage,60.0,115,93
+Paid,9/22/2023,deep tissue massage,60.0,115,94
+Cancelled,9/26/2023,deep tissue massage,60.0,0,95
+Paid,10/9/2023,swedish massage,60.0,105,39
+Paid,9/26/2023,deep tissue massage,60.0,115,96
+Paid,9/26/2023,deep tissue massage,60.0,115,97
+Paid,9/19/2023,back & shoulder massage,30.0,60,98
+Paid,9/19/2023,deep tissue massage,60.0,165,99
+Paid,9/19/2023,deep tissue massage,60.0,115,100
+Paid,9/25/2023,deep tissue massage,60.0,165,101
+Paid,9/18/2023,deep tissue massage,60.0,115,102
+Paid,9/15/2023,swedish massage,60.0,105,103
+Paid,9/18/2023,swedish massage,60.0,145,55
+Cancelled,11/3/2023,cbd massage,60.0,0,89
+Paid,11/3/2023,cbd massage,60.0,110,89
+Paid,10/30/2023,cbd massage,60.0,110,89
+Paid,9/15/2023,back & shoulder massage,30.0,60,104
+Paid,9/19/2023,swedish massage,60.0,145,105
+Paid,9/15/2023,deep tissue massage,60.0,115,106
+Paid,10/24/2023,cbd massage,60.0,100,107
+Paid,9/22/2023,cbd massage,60.0,100,107
+Paid,9/11/2023,swedish massage,60.0,145,14
+Paid,9/12/2023,prenatal massage,60.0,110,108
+Paid,9/12/2023,deep tissue massage,60.0,165,99
+Paid,9/11/2023,deep tissue massage,60.0,115,109
+Paid,9/11/2023,swedish massage,60.0,145,110
+Cancelled,10/17/2023,cbd massage,60.0,0,111
+Cancelled,9/15/2023,deep tissue massage,60.0,0,112
+Paid,9/5/2023,swedish massage,60.0,145,113
+Paid,10/6/2023,deep tissue massage,60.0,165,73
+Paid,9/5/2023,back & shoulder massage,30.0,60,55
+Paid,8/29/2023,swedish massage,60.0,105,114
+Cancelled,9/5/2023,deep tissue massage,60.0,0,115
+Paid,9/18/2023,swedish massage,60.0,105,39
+Paid,9/8/2023,deep tissue massage,60.0,165,116
+Paid,8/25/2023,deep tissue massage,60.0,115,116
+Paid,9/1/2023,cbd massage,60.0,100,117
+Paid,9/4/2023,swedish massage,60.0,105,118
+Paid,9/8/2023,deep tissue massage,60.0,165,119
+Cancelled,9/5/2023,deep tissue massage,60.0,0,120
+Paid,8/22/2023,deep tissue massage,60.0,115,121
+Paid,8/22/2023,back & shoulder massage,30.0,60,122
+Paid,8/18/2023,swedish massage,60.0,105,123
+Cancelled,8/29/2023,deep tissue massage,60.0,0,124
+Cancelled,8/29/2023,deep tissue massage,60.0,0,124
+Cancelled,8/25/2023,cbd massage,60.0,0,125
+Paid,9/4/2023,cbd massage,60.0,110,126
+Paid,8/29/2023,swedish massage,60.0,145,10
+Paid,10/13/2023,cbd massage,60.0,100,107
+Paid,9/12/2023,cbd massage,60.0,100,107
+Paid,12/18/2023,deep tissue massage,60.0,165,127
+Paid,12/4/2023,deep tissue massage,60.0,165,127
+Paid,11/13/2023,deep tissue massage,60.0,165,127
+Paid,11/6/2023,deep tissue massage,60.0,165,127
+Paid,10/9/2023,deep tissue massage,60.0,165,127
+Paid,9/25/2023,deep tissue massage,60.0,165,127
+Paid,9/25/2023,deep tissue massage,60.0,115,91
+Paid,8/18/2023,deep tissue massage,60.0,165,128
+Paid,8/28/2023,swedish massage,60.0,105,129
+Paid,8/11/2023,deep tissue massage,60.0,115,130
+Paid,9/8/2023,cbd massage,60.0,110,89
+Paid,8/25/2023,cbd massage,60.0,110,89
+Paid,8/18/2023,cbd massage,60.0,110,89
+Cancelled,8/28/2023,swedish massage,60.0,0,6
+Paid,8/22/2023,deep tissue massage,60.0,165,131
+Paid,8/22/2023,swedish massage,60.0,145,132
+Cancelled,8/22/2023,deep tissue massage,60.0,0,133
+Paid,8/29/2023,deep tissue massage,60.0,115,134
+Cancelled,8/21/2023,deep tissue massage,60.0,0,135
+Cancelled,8/29/2023,deep tissue massage,60.0,0,136
+Paid,8/1/2023,deep tissue massage,60.0,165,5
+Paid,9/1/2023,deep tissue massage,60.0,115,73
+Cancelled,9/22/2023,swedish massage,60.0,0,137
+Paid,7/31/2023,cbd massage,60.0,110,138
+Cancelled,8/15/2023,deep tissue massage,60.0,0,124
+Paid,8/21/2023,cbd massage,60.0,110,89
+Paid,8/21/2023,cbd massage,60.0,110,89
+Paid,7/28/2023,deep tissue massage,60.0,115,73
+Paid,8/4/2023,swedish massage,60.0,105,139
+Cancelled,9/22/2023,swedish massage,60.0,0,140
+Paid,8/14/2023,deep tissue massage,60.0,115,91
+Paid,8/1/2023,deep tissue massage,60.0,115,141
+Cancelled,7/24/2023,cbd massage,60.0,0,126
+Paid,7/31/2023,cbd massage,60.0,100,142
+Cancelled,8/15/2023,deep tissue massage,60.0,0,143
+Paid,7/18/2023,back & shoulder massage,30.0,60,144
+Paid,7/18/2023,prenatal massage,60.0,110,55
+Cancelled,7/18/2023,prenatal massage,60.0,0,145
+Paid,7/17/2023,back & shoulder massage,30.0,60,91
+Paid,7/17/2023,deep tissue massage,60.0,115,141
+Paid,7/14/2023,deep tissue massage,60.0,115,146
+Cancelled,7/25/2023,cbd massage,60.0,0,89
+Cancelled,7/21/2023,cbd massage,60.0,0,89
+Paid,7/17/2023,cbd massage,60.0,110,89
+Paid,7/18/2023,swedish massage,60.0,105,147
+Paid,7/18/2023,swedish massage,60.0,145,148
+Paid,7/10/2023,back & shoulder massage,30.0,60,149
+Paid,7/11/2023,swedish massage,60.0,145,150
+Paid,8/4/2023,hot stone massage,90.0,165,151
+Paid,7/10/2023,deep tissue massage,60.0,115,152
+Paid,7/17/2023,swedish massage,60.0,105,153
+Paid,8/25/2023,deep tissue massage,60.0,115,154
+Cancelled,7/24/2023,deep tissue massage,60.0,0,154
+Paid,7/31/2023,swedish massage,60.0,105,155
+Paid,8/1/2023,swedish massage,60.0,105,156
+Cancelled,8/18/2023,cbd massage,60.0,0,157
+Paid,6/30/2023,deep tissue massage,60.0,115,154
+Paid,6/27/2023,cbd massage,60.0,100,142
+Cancelled,6/26/2023,back & shoulder massage,30.0,0,158
+Paid,6/26/2023,deep tissue massage,60.0,115,159
+Cancelled,7/24/2023,deep tissue massage,60.0,0,160
+Cancelled,7/21/2023,swedish massage,60.0,0,161
+Cancelled,7/21/2023,deep tissue massage,60.0,0,73
+Paid,6/26/2023,foot and leg therapy,30.0,75,162
+Paid,6/19/2023,back & shoulder massage,30.0,60,163
+Paid,7/3/2023,swedish massage,60.0,105,164
+Paid,8/29/2023,cbd massage,60.0,110,89
+Cancelled,8/22/2023,cbd massage,60.0,0,89
+Cancelled,8/15/2023,cbd massage,60.0,0,89
+Paid,9/5/2023,cbd massage,60.0,110,89
+Paid,9/1/2023,cbd massage,60.0,110,89
+Cancelled,9/8/2023,cbd massage,60.0,0,89
+Cancelled,8/25/2023,cbd massage,60.0,0,89
+Cancelled,8/18/2023,cbd massage,60.0,0,89
+Cancelled,9/15/2023,cbd massage,60.0,0,89
+Paid,6/26/2023,back & shoulder massage,30.0,60,165
+Paid,6/16/2023,back & shoulder massage,30.0,60,166
+Paid,6/27/2023,swedish massage,60.0,145,167
+Paid,6/27/2023,deep tissue massage,60.0,165,168
+Paid,8/14/2023,cbd massage,60.0,100,107
+Paid,9/4/2023,deep tissue massage,60.0,165,127
+Paid,8/14/2023,deep tissue massage,60.0,165,127
+Cancelled,6/12/2023,deep tissue massage,60.0,0,70
+Paid,7/11/2023,deep tissue massage,60.0,115,169
+Paid,7/7/2023,swedish massage,60.0,145,14
+Paid,6/26/2023,hot stone massage,90.0,165,170
+Cancelled,8/4/2023,cbd massage,60.0,0,98
+Cancelled,6/27/2023,foot and leg therapy,30.0,0,171
+Cancelled,6/27/2023,back & shoulder massage,30.0,0,171
+Paid,6/13/2023,back & shoulder massage,30.0,60,165
+Cancelled,6/6/2023,back & shoulder massage,30.0,0,165
+Paid,8/11/2023,swedish massage,60.0,105,68
+Paid,7/28/2023,swedish massage,60.0,145,68
+Paid,7/14/2023,swedish massage,60.0,145,68
+Paid,6/30/2023,swedish massage,60.0,145,68
+Cancelled,10/10/2023,deep tissue massage,60.0,0,131
+Paid,9/5/2023,deep tissue massage,60.0,165,131
+Cancelled,8/8/2023,deep tissue massage,60.0,0,131
+Paid,7/11/2023,deep tissue massage,60.0,165,131
+Cancelled,6/27/2023,deep tissue massage,60.0,0,131
+Paid,6/2/2023,swedish massage,60.0,145,172
+Cancelled,6/12/2023,back & shoulder massage,30.0,0,173
+Paid,6/20/2023,hot stone massage,90.0,165,174
+Paid,6/2/2023,back & shoulder massage,30.0,60,175
+Paid,6/2/2023,swedish massage,60.0,105,20
+Paid,7/10/2023,prenatal massage,60.0,110,89
+Paid,10/6/2023,swedish massage,60.0,105,83
+Paid,9/29/2023,swedish massage,60.0,105,83
+Paid,9/22/2023,swedish massage,60.0,105,83
+Paid,9/15/2023,swedish massage,60.0,105,83
+Paid,9/8/2023,swedish massage,60.0,105,83
+Cancelled,9/1/2023,swedish massage,60.0,0,83
+Paid,8/25/2023,swedish massage,60.0,105,39
+Cancelled,8/18/2023,swedish massage,60.0,0,83
+Paid,8/11/2023,swedish massage,60.0,105,83
+Paid,7/28/2023,swedish massage,60.0,105,83
+Cancelled,7/14/2023,swedish massage,60.0,0,83
+Paid,7/7/2023,swedish massage,60.0,105,83
+Paid,6/30/2023,deep tissue massage,60.0,115,83
+Paid,6/6/2023,hot stone massage,90.0,165,176
+Paid,6/16/2023,deep tissue massage,60.0,165,120
+Paid,6/20/2023,swedish massage,60.0,145,160
+Paid,6/19/2023,deep tissue massage,60.0,165,73
+Cancelled,7/24/2023,deep tissue massage,60.0,0,127
+Paid,6/20/2023,swedish massage,60.0,105,161
+Paid,6/5/2023,deep tissue massage,60.0,165,177
+Paid,6/6/2023,swedish massage,60.0,145,178
+Cancelled,6/9/2023,swedish massage,60.0,0,137
+Paid,6/13/2023,deep tissue massage,60.0,115,179
+Paid,5/19/2023,deep tissue massage,60.0,115,180
+Paid,6/16/2023,deep tissue massage,60.0,165,181
+Cancelled,6/3/2023,deep tissue massage,60.0,0,182
+Cancelled,6/26/2023,prenatal massage,60.0,0,99
+Cancelled,6/19/2023,prenatal massage,60.0,0,99
+Cancelled,6/5/2023,prenatal massage,60.0,0,99
+Paid,6/3/2023,swedish massage,60.0,105,68
+Paid,5/27/2023,swedish massage,60.0,105,183
+Paid,5/15/2023,swedish massage,60.0,105,184
+Paid,5/13/2023,swedish massage,60.0,105,185
+Cancelled,5/13/2023,deep tissue massage,60.0,0,137
+Paid,6/3/2023,deep tissue massage,60.0,165,186
+Paid,5/13/2023,deep tissue massage,60.0,115,187
+Paid,5/19/2023,deep tissue massage,60.0,165,188
+Paid,5/20/2023,deep tissue massage,60.0,165,187
+Paid,5/27/2023,swedish massage,60.0,145,189
+Cancelled,7/14/2023,cbd massage,60.0,0,89
+Paid,7/10/2023,cbd massage,60.0,110,89
+Paid,7/7/2023,cbd massage,60.0,110,89
+Paid,7/3/2023,cbd massage,60.0,110,89
+Paid,6/6/2023,deep tissue massage,60.0,115,124
+Paid,5/6/2023,swedish massage,60.0,105,190
+Cancelled,5/26/2023,prenatal massage,60.0,0,191
+Paid,5/13/2023,prenatal massage,60.0,110,191
+Paid,5/27/2023,deep tissue massage,60.0,115,192
+Cancelled,8/8/2023,cbd massage,60.0,0,98
+Paid,5/26/2023,foot and leg therapy,30.0,75,193
+Paid,5/8/2023,deep tissue massage,60.0,165,124
+Paid,7/3/2023,deep tissue massage,60.0,165,127
+Paid,6/13/2023,cbd massage,60.0,100,107
+Paid,5/27/2023,cbd massage,60.0,110,111
+Paid,5/5/2023,back & shoulder massage,30.0,60,89
+Cancelled,5/8/2023,deep tissue massage,60.0,0,194
+Paid,5/20/2023,swedish massage,60.0,145,178
+Paid,5/22/2023,swedish massage,60.0,145,195
+Paid,5/27/2023,deep tissue massage,60.0,165,196
+Paid,5/19/2023,deep tissue massage,60.0,115,197
+Paid,4/28/2023,back & shoulder massage,30.0,60,165
+Paid,5/22/2023,swedish massage,60.0,105,161
+Paid,5/22/2023,deep tissue massage,60.0,115,73
+Paid,6/19/2023,deep tissue massage,60.0,165,198
+Cancelled,7/21/2023,cbd massage,60.0,0,1
+Paid,7/7/2023,cbd massage,60.0,110,1
+Cancelled,6/23/2023,cbd massage,60.0,0,1
+Paid,6/9/2023,cbd massage,60.0,110,1
+Cancelled,12/29/2023,cbd massage,60.0,0,1
+Cancelled,12/22/2023,cbd massage,60.0,0,1
+Cancelled,12/18/2023,cbd massage,60.0,0,1
+Cancelled,12/15/2023,cbd massage,60.0,0,1
+Cancelled,12/11/2023,cbd massage,60.0,0,1
+Cancelled,12/8/2023,cbd massage,60.0,0,1
+Cancelled,12/4/2023,cbd massage,60.0,0,1
+Cancelled,12/1/2023,cbd massage,60.0,0,1
+Cancelled,11/27/2023,cbd massage,60.0,0,1
+Cancelled,11/24/2023,cbd massage,60.0,0,1
+Paid,11/20/2023,cbd massage,60.0,110,1
+Cancelled,11/17/2023,cbd massage,60.0,0,1
+Paid,11/13/2023,cbd massage,60.0,110,1
+Cancelled,11/10/2023,cbd massage,60.0,0,1
+Cancelled,11/6/2023,cbd massage,60.0,0,1
+Cancelled,11/3/2023,cbd massage,60.0,0,1
+Paid,10/30/2023,cbd massage,60.0,110,1
+Cancelled,10/27/2023,cbd massage,60.0,0,1
+Paid,10/23/2023,cbd massage,60.0,110,1
+Cancelled,10/20/2023,cbd massage,60.0,0,1
+Cancelled,10/16/2023,cbd massage,60.0,0,1
+Paid,10/13/2023,cbd massage,60.0,110,1
+Paid,10/9/2023,cbd massage,60.0,110,1
+Paid,10/6/2023,cbd massage,60.0,110,1
+Cancelled,10/2/2023,cbd massage,60.0,0,1
+Paid,9/29/2023,cbd massage,60.0,110,1
+Cancelled,9/25/2023,cbd massage,60.0,0,1
+Cancelled,9/22/2023,cbd massage,60.0,0,1
+Cancelled,9/18/2023,cbd massage,60.0,0,1
+Cancelled,9/15/2023,cbd massage,60.0,0,1
+Cancelled,9/11/2023,cbd massage,60.0,0,1
+Cancelled,9/8/2023,cbd massage,60.0,0,1
+Paid,9/4/2023,cbd massage,60.0,110,1
+Paid,9/1/2023,cbd massage,60.0,110,1
+Paid,8/28/2023,cbd massage,60.0,110,1
+Paid,8/25/2023,cbd massage,60.0,110,1
+Cancelled,8/21/2023,cbd massage,60.0,0,1
+Paid,8/18/2023,cbd massage,60.0,110,1
+Paid,8/14/2023,cbd massage,60.0,110,1
+Paid,8/4/2023,cbd massage,60.0,110,1
+Cancelled,5/20/2023,swedish massage,60.0,0,171
+Paid,6/20/2023,back & shoulder massage,30.0,60,199
+Paid,4/22/2023,back & shoulder massage,30.0,60,200
+Paid,5/8/2023,cbd massage,60.0,110,89
+Paid,5/20/2023,deep tissue massage,60.0,115,201
+Paid,5/13/2023,swedish massage,60.0,105,202
+Paid,4/24/2023,deep tissue massage,60.0,115,203
+Cancelled,5/6/2023,swedish massage,60.0,0,190
+Paid,6/3/2023,deep tissue massage,60.0,165,131
+Paid,6/9/2023,cbd massage,60.0,110,89
+Paid,4/21/2023,back & shoulder massage,30.0,60,199
+Paid,6/9/2023,swedish massage,60.0,145,14
+Paid,5/5/2023,deep tissue massage,60.0,115,14
+Paid,8/4/2023,cbd massage,60.0,100,98
+Cancelled,8/4/2023,cbd massage,60.0,0,98
+Paid,4/17/2023,swedish massage,60.0,105,204
+Cancelled,4/17/2023,back & shoulder massage,30.0,0,199
+Paid,5/22/2023,swedish massage,60.0,145,160
+Cancelled,4/17/2023,deep tissue massage,60.0,0,205
+Paid,5/1/2023,cbd massage,60.0,100,107
+Paid,4/22/2023,deep tissue massage,60.0,165,206
+Paid,4/14/2023,cbd massage,60.0,110,207
+Paid,4/24/2023,deep tissue massage,60.0,165,198
+Paid,5/6/2023,swedish massage,60.0,105,208
+No Show,6/3/2023,swedish massage,60.0,0,209
+Paid,4/24/2023,deep tissue massage,60.0,115,73
+Paid,6/12/2023,deep tissue massage,60.0,165,127
+Paid,5/22/2023,deep tissue massage,60.0,165,127
+Paid,4/24/2023,deep tissue massage,60.0,165,82
+Paid,4/24/2023,swedish massage,60.0,145,20
+Paid,5/20/2023,cbd massage,60.0,100,210
+Paid,4/21/2023,deep tissue massage,60.0,115,211
+Paid,4/28/2023,swedish massage,60.0,145,212
+Paid,4/7/2023,deep tissue massage,60.0,115,211
+Paid,5/8/2023,deep tissue massage,60.0,115,213
+Paid,4/21/2023,swedish massage,60.0,145,214
+Cancelled,6/12/2023,cbd massage,60.0,0,215
+Cancelled,5/26/2023,cbd massage,60.0,0,1
+Paid,5/12/2023,cbd massage,60.0,110,1
+Paid,4/17/2023,cbd massage,60.0,100,216
+Cancelled,4/14/2023,cbd massage,60.0,0,130
+Cancelled,5/12/2023,swedish massage,60.0,0,217
+Paid,4/17/2023,swedish massage,60.0,105,218
+Paid,4/7/2023,deep tissue massage,60.0,165,219
+Paid,4/8/2023,swedish massage,60.0,105,68
+Cancelled,5/6/2023,swedish massage,60.0,0,220
+Cancelled,7/17/2023,prenatal massage,60.0,0,99
+Cancelled,7/10/2023,prenatal massage,60.0,0,99
+Paid,5/15/2023,prenatal massage,60.0,110,99
+Paid,5/8/2023,prenatal massage,60.0,110,99
+Paid,4/28/2023,prenatal massage,60.0,110,99
+Paid,4/3/2023,prenatal massage,60.0,110,99
+Paid,4/8/2023,cbd massage,60.0,100,98
+Paid,4/8/2023,deep tissue massage,60.0,165,221
+Cancelled,3/24/2023,back & shoulder massage,30.0,0,165
+Paid,3/31/2023,swedish massage,60.0,105,222
+Paid,4/8/2023,deep tissue massage,60.0,165,187
+Paid,5/6/2023,swedish massage,60.0,105,223
+Paid,3/27/2023,deep tissue massage,60.0,115,197
+Cancelled,3/24/2023,deep tissue massage,60.0,0,224
+Paid,4/22/2023,cbd massage,60.0,110,138
+Paid,3/27/2023,hot stone massage,90.0,165,225
+Cancelled,3/24/2023,cbd massage,60.0,0,216
+Paid,4/8/2023,deep tissue massage,60.0,165,226
+Paid,4/22/2023,deep tissue massage,60.0,165,227
+Paid,4/14/2023,back & shoulder massage,30.0,60,228
+Paid,5/1/2023,cbd massage,60.0,110,89
+Paid,6/13/2023,cbd massage,60.0,110,89
+Paid,6/5/2023,cbd massage,60.0,110,89
+Paid,4/18/2023,cbd massage,60.0,110,89
+Paid,5/6/2023,cbd massage,60.0,110,89
+Paid,4/22/2023,cbd massage,60.0,110,89
+Paid,5/15/2023,cbd massage,60.0,100,107
+Paid,4/10/2023,cbd massage,60.0,100,107
+Paid,5/15/2023,deep tissue massage,60.0,165,229
+Cancelled,6/12/2023,cbd massage,60.0,0,89
+Cancelled,6/5/2023,cbd massage,60.0,0,89
+Paid,4/22/2023,swedish massage,60.0,105,230
+Paid,3/17/2023,back & shoulder massage,30.0,60,228
+Cancelled,3/13/2023,deep tissue massage,60.0,0,70
+Paid,3/17/2023,hot stone massage,90.0,165,151
+Paid,3/17/2023,deep tissue massage,60.0,115,227
+Paid,4/14/2023,swedish massage,60.0,145,160
+Paid,4/3/2023,cbd massage,60.0,110,215
+Cancelled,5/5/2023,back & shoulder massage,30.0,0,89
+Cancelled,4/28/2023,back & shoulder massage,30.0,0,89
+Cancelled,4/21/2023,back & shoulder massage,30.0,0,89
+Paid,4/10/2023,cbd massage,60.0,110,126
+Paid,3/10/2023,back & shoulder massage,30.0,60,165
+Paid,3/31/2023,back & shoulder massage,30.0,60,231
+No Show,3/31/2023,hot stone massage,90.0,0,232
+Cancelled,4/14/2023,swedish massage,60.0,0,145
+Paid,3/3/2023,back & shoulder massage,30.0,60,165
+Paid,5/1/2023,deep tissue massage,60.0,165,127
+Paid,4/10/2023,deep tissue massage,60.0,165,127
+Cancelled,3/20/2023,deep tissue massage,60.0,0,127
+Paid,3/6/2023,hot stone massage,90.0,165,78
+Paid,4/28/2023,swedish massage,60.0,145,178
+Paid,3/6/2023,swedish massage,60.0,145,178
+Cancelled,3/20/2023,cbd massage,60.0,0,216
+Cancelled,4/21/2023,swedish massage,60.0,0,145
+Paid,2/24/2023,prenatal massage,60.0,110,99
+Paid,2/24/2023,deep tissue massage,60.0,115,233
+Paid,3/31/2023,deep tissue massage,60.0,115,234
+Paid,3/10/2023,cbd massage,60.0,110,11
+Cancelled,3/10/2023,cbd massage,60.0,0,145
+Paid,2/17/2023,back & shoulder massage,30.0,60,235
+Paid,3/13/2023,deep tissue massage,60.0,165,229
+Paid,2/17/2023,deep tissue massage,60.0,115,236
+Paid,2/17/2023,swedish massage,60.0,105,237
+Paid,2/17/2023,back & shoulder massage,30.0,60,238
+Paid,3/10/2023,swedish massage,60.0,145,160
+Paid,2/10/2023,swedish massage,60.0,145,160
+Paid,4/7/2023,deep tissue massage,60.0,115,239
+Paid,3/3/2023,swedish massage,60.0,145,92
+Paid,2/6/2023,deep tissue massage,60.0,115,240
+Paid,2/17/2023,foot and leg therapy,30.0,75,241
+Paid,2/13/2023,back & shoulder massage,30.0,60,242
+Paid,2/27/2023,deep tissue massage,60.0,165,127
+Paid,2/10/2023,swedish massage,60.0,105,204
+Paid,2/3/2023,deep tissue massage,60.0,115,243
+Paid,2/10/2023,swedish massage,60.0,105,244
+Paid,2/13/2023,deep tissue massage,60.0,115,245
+Cancelled,2/17/2023,deep tissue massage,60.0,0,246
+Paid,2/20/2023,deep tissue massage,60.0,115,247
+Paid,2/27/2023,deep tissue massage,60.0,115,248
+Paid,2/20/2023,cbd massage,60.0,110,126
+Paid,1/26/2023,hot stone massage,90.0,165,65
+Paid,1/26/2023,hot stone massage,90.0,165,65
+Cancelled,1/27/2023,back & shoulder massage,30.0,0,145
+Paid,1/27/2023,swedish massage,60.0,105,104
+Paid,2/13/2023,swedish massage,60.0,145,249
+Paid,4/14/2023,swedish massage,60.0,105,250
+Cancelled,2/17/2023,hot stone massage,90.0,0,251
+Paid,1/27/2023,deep tissue massage,60.0,115,252
+Cancelled,2/17/2023,swedish massage,60.0,0,253
+Cancelled,8/7/2023,cbd massage,60.0,0,1
+Paid,7/31/2023,cbd massage,60.0,110,1
+Paid,8/11/2023,cbd massage,60.0,110,1
+Paid,7/28/2023,cbd massage,60.0,110,1
+Paid,7/14/2023,cbd massage,60.0,110,1
+Paid,6/30/2023,cbd massage,60.0,110,1
+Paid,6/16/2023,cbd massage,60.0,110,1
+Cancelled,6/2/2023,cbd massage,60.0,0,1
+Cancelled,5/19/2023,cbd massage,60.0,0,1
+Cancelled,5/5/2023,cbd massage,60.0,0,1
+Paid,4/21/2023,cbd massage,60.0,110,1
+Paid,4/7/2023,cbd massage,60.0,110,1
+Cancelled,3/24/2023,cbd massage,60.0,0,1
+Cancelled,7/24/2023,cbd massage,60.0,0,1
+Paid,7/3/2023,cbd massage,60.0,110,1
+Cancelled,6/26/2023,cbd massage,60.0,0,1
+Paid,7/17/2023,cbd massage,60.0,110,1
+Paid,6/12/2023,cbd massage,60.0,110,1
+Paid,7/10/2023,cbd massage,60.0,110,1
+Cancelled,5/29/2023,cbd massage,60.0,0,171
+Cancelled,5/22/2023,cbd massage,60.0,0,145
+Cancelled,5/15/2023,cbd massage,60.0,0,1
+Cancelled,5/8/2023,cbd massage,60.0,0,145
+Paid,5/1/2023,cbd massage,60.0,110,1
+Paid,4/3/2023,cbd massage,60.0,110,1
+Cancelled,3/20/2023,cbd massage,60.0,0,1
+Paid,3/6/2023,cbd massage,60.0,110,1
+Paid,2/20/2023,cbd massage,60.0,110,1
+Paid,6/19/2023,cbd massage,60.0,110,1
+Paid,6/5/2023,cbd massage,60.0,110,1
+Cancelled,5/22/2023,cbd massage,60.0,0,1
+Paid,5/8/2023,cbd massage,60.0,110,1
+Paid,4/17/2023,cbd massage,60.0,110,1
+Paid,4/10/2023,cbd massage,60.0,110,1
+Paid,3/27/2023,cbd massage,60.0,110,1
+Paid,3/13/2023,cbd massage,60.0,110,1
+Paid,2/27/2023,cbd massage,60.0,110,1
+Paid,2/13/2023,cbd massage,60.0,110,1
+Paid,1/27/2023,back & shoulder massage,30.0,60,254
+Cancelled,2/6/2023,back & shoulder massage,30.0,0,255
+Cancelled,2/3/2023,swedish massage,60.0,0,9
+Paid,1/20/2023,deep tissue massage,60.0,165,256
+Cancelled,1/20/2023,swedish massage,60.0,0,257
+Paid,1/26/2023,foot and leg therapy,30.0,75,258
+Paid,1/24/2023,swedish massage,60.0,145,259
+Cancelled,2/10/2023,deep tissue massage,60.0,0,219
+Paid,1/30/2023,swedish massage,60.0,145,260
+Paid,1/24/2023,deep tissue massage,60.0,165,261
+Cancelled,3/13/2023,deep tissue massage,60.0,0,229
+Paid,1/23/2023,cbd massage,60.0,100,262
+Cancelled,1/30/2023,hot stone massage,90.0,0,262
+Paid,1/24/2023,aromatherapy massage,60.0,160,263
+Paid,1/30/2023,deep tissue massage,60.0,115,264
+Paid,1/17/2023,swedish massage,60.0,145,265
+Paid,5/26/2023,swedish massage,60.0,105,83
+Paid,5/19/2023,swedish massage,60.0,105,83
+Paid,5/12/2023,swedish massage,60.0,105,83
+Paid,5/5/2023,swedish massage,60.0,105,83
+Paid,4/28/2023,swedish massage,60.0,105,83
+Paid,4/21/2023,swedish massage,60.0,105,83
+Paid,4/14/2023,swedish massage,60.0,105,83
+Cancelled,4/7/2023,swedish massage,60.0,0,83
+Paid,3/31/2023,swedish massage,60.0,105,83
+Cancelled,3/24/2023,swedish massage,60.0,0,83
+Paid,3/17/2023,swedish massage,60.0,105,83
+Paid,3/10/2023,swedish massage,60.0,105,83
+Paid,3/3/2023,swedish massage,60.0,105,83
+Cancelled,2/24/2023,swedish massage,60.0,0,83
+Cancelled,2/17/2023,swedish massage,60.0,0,83
+Paid,2/10/2023,deep tissue massage,60.0,115,266
+Paid,1/30/2023,deep tissue massage,60.0,165,206
+Paid,2/6/2023,deep tissue massage,60.0,115,267
+Paid,1/20/2023,foot and leg therapy,30.0,75,268
+Paid,1/20/2023,deep tissue massage,60.0,115,269
+Paid,1/13/2023,swedish massage,60.0,105,14
+Paid,1/12/2023,deep tissue massage,60.0,165,270
+Paid,1/12/2023,swedish massage,60.0,105,271
+Paid,1/17/2023,deep tissue massage,60.0,115,73
+Cancelled,1/12/2023,swedish massage,60.0,0,104
+Paid,1/17/2023,deep tissue massage,60.0,165,272
+Paid,1/12/2023,deep tissue massage,60.0,115,273
+Paid,1/20/2023,swedish massage,60.0,105,9
+Paid,1/10/2023,deep tissue massage,60.0,115,274
+Cancelled,1/9/2023,,,0,275
+Cancelled,1/12/2023,swedish massage,60.0,0,276
+No Show,2/3/2023,deep tissue massage,60.0,0,277
+Paid,1/9/2023,hot stone massage,90.0,165,278
+Cancelled,1/12/2023,swedish massage,60.0,0,271
+Paid,1/6/2023,deep tissue massage,60.0,115,179
+Paid,1/26/2023,swedish massage,60.0,105,68
+Paid,1/12/2023,swedish massage,60.0,105,68
+Paid,1/10/2023,swedish massage,60.0,145,204
+Paid,1/20/2023,back & shoulder massage,30.0,60,279
+,1/5/2023,back & shoulder massage,30.0,60,235
+Paid,1/26/2023,deep tissue massage,60.0,115,193
+Paid,1/10/2023,cbd massage,60.0,110,280
+Paid,1/10/2023,deep tissue massage,60.0,165,281
+Cancelled,1/5/2023,back & shoulder massage,30.0,0,282
+Paid,1/23/2023,deep tissue massage,60.0,115,283
+Paid,1/16/2023,prenatal massage,60.0,110,66
+Cancelled,1/10/2023,deep tissue massage,60.0,0,284
+,1/5/2023,deep tissue massage,60.0,115,285
+Cancelled,2/6/2023,deep tissue massage,60.0,0,286
+Paid,1/6/2023,deep tissue massage,60.0,165,87
+Cancelled,1/5/2023,swedish massage,60.0,0,287
+Paid,1/9/2023,hot stone massage,90.0,165,288
+Cancelled,2/13/2023,back & shoulder massage,30.0,0,289
+Cancelled,1/16/2023,back & shoulder massage,30.0,0,289
+No Show,2/3/2023,back & shoulder massage,30.0,0,289
+Paid,1/24/2023,back & shoulder massage,30.0,60,289
+Paid,1/9/2023,back & shoulder massage,30.0,60,289
+Paid,1/3/2023,cbd massage,60.0,110,125
+Cancelled,1/12/2023,swedish massage,60.0,0,145
+Paid,1/27/2023,prenatal massage,60.0,110,290
+Cancelled,2/24/2023,cbd massage,60.0,0,291
+Cancelled,1/27/2023,cbd massage,60.0,0,291
+Cancelled,1/13/2023,cbd massage,60.0,0,291
+Paid,1/3/2023,deep tissue massage,60.0,165,292
+Paid,1/3/2023,swedish massage,60.0,105,293
+Paid,1/3/2023,deep tissue massage,60.0,165,294
+Paid,2/3/2023,deep tissue massage,60.0,115,295
+Paid,2/3/2023,hot stone massage,90.0,165,296
+Cancelled,1/6/2023,deep tissue massage,60.0,0,296
+Paid,1/6/2023,deep tissue massage,60.0,115,277
+Cancelled,1/23/2023,hot stone massage,90.0,0,297
+,1/5/2023,swedish massage,60.0,145,259
+,1/5/2023,foot and leg therapy,30.0,75,259
+Paid,3/3/2023,swedish massage,60.0,145,89
+Paid,2/27/2023,swedish massage,60.0,105,89
+Paid,2/24/2023,swedish massage,60.0,105,89
+Paid,2/20/2023,swedish massage,60.0,105,89
+Paid,3/3/2023,swedish massage,60.0,145,298
+,1/5/2023,swedish massage,60.0,105,271
+Paid,1/2/2023,deep tissue massage,60.0,115,299
+Paid,1/16/2023,deep tissue massage,60.0,165,229
+Cancelled,1/13/2023,cbd massage,60.0,0,215
+Paid,1/23/2023,deep tissue massage,60.0,165,274
+Paid,1/2/2023,deep tissue massage,60.0,165,127
+Paid,1/16/2023,swedish massage,60.0,105,300
+Paid,1/6/2023,hot stone massage,90.0,165,301
+Cancelled,3/2/2023,deep tissue massage,60.0,0,302
+Paid,3/10/2023,cbd massage,60.0,110,1
+Paid,2/24/2023,cbd massage,60.0,110,1
+Paid,2/10/2023,cbd massage,60.0,110,1
+Paid,1/27/2023,cbd massage,60.0,110,1
+Paid,1/13/2023,cbd massage,60.0,110,1
+Paid,1/16/2023,cbd massage,60.0,110,1
+Paid,1/9/2023,cbd massage,60.0,110,1
+Cancelled,1/2/2023,cbd massage,60.0,0,1
+Cancelled,2/6/2023,deep tissue massage,60.0,0,99
+Paid,1/2/2023,deep tissue massage,60.0,165,99
+Cancelled,1/12/2023,deep tissue massage,60.0,0,221
+Paid,1/13/2023,swedish massage,60.0,105,83
+Cancelled,1/6/2023,swedish massage,60.0,0,83
+Cancelled,1/12/2023,swedish massage,60.0,0,145
+Paid,1/30/2023,deep tissue massage,60.0,115,246
+Cancelled,4/24/2023,deep tissue massage,60.0,0,246
+Paid,3/13/2023,deep tissue massage,60.0,115,246
+Paid,12/27/2022,swedish massage,60.0,105,303
+Paid,12/30/2022,cbd massage,60.0,110,291
+Paid,12/30/2022,deep tissue massage,60.0,115,48
+,12/23/2022,back & shoulder massage,30.0,60,304
+Paid,12/19/2022,back & shoulder massage,30.0,60,305
+Paid,12/27/2022,swedish massage,60.0,105,306
+Cancelled,12/27/2022,swedish massage,60.0,0,306
+Cancelled,12/27/2022,deep tissue massage,60.0,0,307
+Paid,12/27/2022,back & shoulder massage,30.0,60,307
+Paid,12/27/2022,hot stone massage,90.0,165,308
+Paid,12/15/2022,swedish massage,60.0,105,309
+Cancelled,12/15/2022,deep tissue massage,60.0,0,310
+Paid,12/12/2022,back & shoulder massage,30.0,60,311
+Paid,12/15/2022,deep tissue massage,60.0,165,312
+Paid,12/16/2022,back & shoulder massage,30.0,60,277
+Paid,12/9/2022,prenatal massage,60.0,110,313
+No Show,12/12/2022,deep tissue massage,60.0,0,314
+Paid,12/8/2022,swedish massage,60.0,105,315
+,12/20/2022,deep tissue massage,60.0,165,316
+Paid,12/30/2022,deep tissue massage,60.0,115,299
+Paid,12/30/2022,deep tissue massage,60.0,115,299
+Paid,1/2/2023,deep tissue massage,60.0,115,299
+Paid,12/1/2022,swedish massage,60.0,105,317
+Paid,12/15/2022,deep tissue massage,60.0,115,318
+Paid,12/16/2022,back & shoulder massage,30.0,60,282
+Paid,12/9/2022,back & shoulder massage,30.0,60,282
+Paid,12/1/2022,back & shoulder massage,30.0,60,282
+Cancelled,12/8/2022,cbd massage,60.0,0,91
+Cancelled,12/30/2022,swedish massage,60.0,0,160
+Paid,12/8/2022,swedish massage,60.0,145,68
+Paid,12/15/2022,deep tissue massage,60.0,115,168
+Paid,11/21/2022,swedish massage,60.0,145,319
+Paid,12/2/2022,foot and leg therapy,30.0,75,89
+Paid,11/28/2022,cbd massage,60.0,110,165
+Cancelled,12/1/2022,deep tissue massage,60.0,0,318
+Paid,12/2/2022,deep tissue massage,60.0,165,320
+Cancelled,11/28/2022,deep tissue massage,60.0,0,318
+Paid,12/5/2022,swedish massage,60.0,105,321
+Cancelled,12/9/2022,deep tissue massage,60.0,0,277
+Paid,11/15/2022,deep tissue massage,60.0,115,277
+Paid,12/20/2022,swedish massage,60.0,105,322
+Paid,12/16/2022,deep tissue massage,60.0,115,291
+Cancelled,12/15/2022,deep tissue massage,60.0,0,323
+Paid,11/15/2022,back & shoulder massage,30.0,60,324
+Paid,12/16/2022,deep tissue massage,60.0,165,325
+Paid,12/5/2022,swedish massage,60.0,145,298
+Paid,12/19/2022,hot stone massage,90.0,165,326
+Paid,11/21/2022,swedish massage,60.0,105,327
+Paid,12/8/2022,hot stone massage,90.0,165,328
+Paid,1/2/2023,deep tissue massage,60.0,165,127
+No Show,12/12/2022,deep tissue massage,60.0,0,127
+Paid,12/12/2022,swedish massage,60.0,105,329
+Paid,11/15/2022,deep tissue massage,60.0,165,330
+Paid,11/8/2022,back & shoulder massage,30.0,60,331
+Paid,11/22/2022,swedish massage,60.0,105,332
+Paid,11/22/2022,swedish massage,60.0,105,332
+Paid,11/1/2022,deep tissue massage,60.0,115,333
+Cancelled,12/9/2022,swedish massage,60.0,0,334
+Cancelled,11/15/2022,aromatherapy massage,60.0,0,335
+Paid,12/5/2022,swedish massage,60.0,145,89
+Paid,12/2/2022,cbd massage,60.0,110,89
+Cancelled,12/1/2022,cbd massage,60.0,0,89
+Paid,12/1/2022,swedish massage,60.0,105,271
+Paid,11/14/2022,cbd massage,60.0,110,336
+Paid,11/28/2022,swedish massage,60.0,145,160
+Paid,12/19/2022,aromatherapy massage,60.0,160,337
+,12/23/2022,hot stone massage,90.0,165,338
+Paid,12/16/2022,swedish massage,60.0,105,9
+Paid,12/9/2022,deep tissue massage,60.0,115,339
+Cancelled,11/1/2022,deep tissue massage,60.0,0,270
+Paid,11/11/2022,swedish massage,60.0,145,14
+Paid,11/14/2022,deep tissue massage,60.0,115,340
+,12/23/2022,hot stone massage,90.0,165,341
+Cancelled,12/9/2022,cbd massage,60.0,0,91
+Paid,10/24/2022,swedish massage,60.0,145,321
+Cancelled,11/15/2022,deep tissue massage,60.0,0,291
+Paid,10/24/2022,swedish massage,60.0,105,342
+Paid,10/22/2022,swedish massage,60.0,105,343
+Paid,10/22/2022,aromatherapy massage,60.0,160,344
+Paid,10/22/2022,swedish massage,60.0,145,345
+Paid,11/14/2022,swedish massage,60.0,145,346
+Paid,11/22/2022,deep tissue massage,60.0,165,229
+Paid,11/21/2022,deep tissue massage,60.0,165,127
+Paid,10/21/2022,back & shoulder massage,30.0,60,159
+Cancelled,10/14/2022,deep tissue massage,60.0,0,325
+Cancelled,11/21/2022,back & shoulder massage,30.0,0,347
+Cancelled,11/8/2022,deep tissue massage,60.0,0,302
+Cancelled,11/8/2022,aromatherapy massage,60.0,0,348
+Paid,11/8/2022,swedish massage,60.0,145,298
+Cancelled,11/8/2022,deep tissue massage,60.0,0,349
+Paid,12/1/2022,deep tissue massage,60.0,165,299
+Paid,11/8/2022,deep tissue massage,60.0,165,299
+Paid,11/18/2022,cbd massage,60.0,110,215
+Paid,11/1/2022,swedish massage,60.0,145,55
+Cancelled,11/21/2022,swedish massage,60.0,0,350
+Paid,11/18/2022,swedish massage,60.0,145,334
+Paid,11/11/2022,prenatal massage,60.0,110,66
+Paid,10/7/2022,cbd massage,60.0,110,215
+Paid,10/7/2022,swedish massage,60.0,145,55
+Paid,10/8/2022,deep tissue massage,60.0,115,351
+Paid,10/31/2022,cbd massage,60.0,100,13
+Paid,10/31/2022,aromatherapy massage,60.0,160,334
+Paid,10/8/2022,deep tissue massage,60.0,115,299
+Paid,10/8/2022,cbd massage,60.0,100,126
+Paid,10/28/2022,swedish massage,60.0,145,160
+Paid,12/2/2022,aromatherapy massage,60.0,160,352
+Paid,10/28/2022,deep tissue massage,60.0,115,352
+Cancelled,10/24/2022,swedish massage,60.0,0,353
+Paid,11/4/2022,prenatal massage,60.0,110,227
+Paid,11/4/2022,deep tissue massage,60.0,165,89
+Paid,10/31/2022,cbd massage,60.0,110,89
+Cancelled,10/10/2022,swedish massage,60.0,0,354
+Cancelled,10/24/2022,swedish massage,60.0,0,355
+Paid,9/26/2022,swedish massage,60.0,105,356
+Cancelled,12/30/2022,cbd massage,60.0,0,1
+Cancelled,12/16/2022,cbd massage,60.0,0,1
+Paid,12/2/2022,cbd massage,60.0,110,1
+Paid,11/18/2022,cbd massage,60.0,110,1
+Paid,11/4/2022,cbd massage,60.0,110,1
+No Show,12/19/2022,cbd massage,60.0,0,1
+Cancelled,12/12/2022,cbd massage,60.0,0,1
+Cancelled,1/2/2023,cbd massage,60.0,0,1
+Paid,12/5/2022,cbd massage,60.0,110,1
+Paid,11/28/2022,cbd massage,60.0,110,1
+Paid,11/21/2022,cbd massage,60.0,110,1
+Paid,11/14/2022,cbd massage,60.0,110,1
+Paid,11/7/2022,swedish massage,60.0,105,1
+Paid,10/21/2022,cbd massage,60.0,110,1
+Paid,10/17/2022,cbd massage,60.0,100,299
+Paid,11/11/2022,deep tissue massage,60.0,115,197
+Paid,10/3/2022,deep tissue massage,60.0,115,198
+Paid,9/23/2022,swedish massage,60.0,105,357
+Paid,9/30/2022,deep tissue massage,60.0,115,277
+Cancelled,10/7/2022,deep tissue massage,60.0,0,55
+Paid,9/23/2022,swedish massage,60.0,105,358
+Paid,10/17/2022,hot stone massage,90.0,165,124
+Paid,10/14/2022,swedish massage,60.0,105,359
+Cancelled,10/14/2022,swedish massage,60.0,0,360
+Cancelled,10/10/2022,swedish massage,60.0,0,145
+Cancelled,11/1/2022,deep tissue massage,60.0,0,361
+Paid,10/14/2022,deep tissue massage,60.0,115,314
+Paid,10/21/2022,hot stone massage,90.0,165,362
+Paid,9/16/2022,deep tissue massage,60.0,115,137
+Paid,10/10/2022,deep tissue massage,60.0,165,298
+Cancelled,12/23/2022,aromatherapy massage,60.0,0,363
+Paid,11/28/2022,aromatherapy massage,60.0,160,363
+Cancelled,10/24/2022,aromatherapy massage,60.0,0,363
+Paid,11/7/2022,deep tissue massage,60.0,165,127
+Paid,10/17/2022,deep tissue massage,60.0,165,127
+Paid,1/2/2023,deep tissue massage,60.0,165,99
+Paid,12/12/2022,prenatal massage,60.0,110,99
+Cancelled,11/7/2022,swedish massage,60.0,0,364
+Paid,10/3/2022,swedish massage,60.0,105,364
+Paid,9/9/2022,deep tissue massage,60.0,115,54
+Paid,9/9/2022,swedish massage,60.0,145,68
+Cancelled,12/30/2022,hot stone massage,90.0,0,145
+Cancelled,12/15/2022,swedish massage,60.0,0,365
+Paid,9/9/2022,deep tissue massage,60.0,165,366
+Paid,9/9/2022,cbd massage,60.0,110,367
+Paid,9/12/2022,deep tissue massage,60.0,115,368
+No Show,12/8/2022,deep tissue massage,60.0,0,221
+Paid,10/7/2022,back & shoulder massage,30.0,60,291
+Paid,10/10/2022,hot stone massage,90.0,165,324
+Paid,10/10/2022,back & shoulder massage,30.0,60,324
+Paid,9/30/2022,deep tissue massage,60.0,115,89
+Paid,10/21/2022,deep tissue massage,60.0,165,187
+Paid,10/28/2022,cbd massage,60.0,110,89
+Paid,10/7/2022,swedish massage,60.0,105,83
+Cancelled,12/30/2022,swedish massage,60.0,0,83
+Cancelled,12/23/2022,swedish massage,60.0,0,83
+Cancelled,12/16/2022,swedish massage,60.0,0,83
+Cancelled,12/9/2022,swedish massage,60.0,0,83
+Cancelled,12/2/2022,swedish massage,60.0,0,83
+Paid,11/18/2022,swedish massage,60.0,105,83
+No Show,11/8/2022,swedish massage,60.0,0,83
+Paid,11/4/2022,swedish massage,60.0,105,83
+Paid,10/28/2022,swedish massage,60.0,105,83
+Cancelled,10/21/2022,swedish massage,60.0,0,83
+Paid,10/14/2022,swedish massage,60.0,105,83
+Paid,9/30/2022,swedish massage,60.0,105,83
+Paid,9/26/2022,deep tissue massage,60.0,115,355
+Paid,10/31/2022,cbd massage,60.0,110,1
+Paid,10/24/2022,cbd massage,60.0,110,1
+Paid,10/17/2022,cbd massage,60.0,110,1
+Paid,10/10/2022,cbd massage,60.0,110,1
+Paid,10/3/2022,cbd massage,60.0,110,1
+Paid,9/26/2022,cbd massage,60.0,110,1
+Cancelled,10/28/2022,swedish massage,60.0,0,221
+Cancelled,9/19/2022,cbd massage,60.0,0,369
+Paid,10/7/2022,deep tissue massage,60.0,165,370
+Cancelled,9/26/2022,deep tissue massage,60.0,0,356
+Cancelled,9/26/2022,deep tissue massage,60.0,0,145
+Paid,9/19/2022,deep tissue massage,60.0,165,371
+Cancelled,9/26/2022,deep tissue massage,60.0,0,371
+Cancelled,12/2/2022,hot stone massage,90.0,0,372
+Paid,9/23/2022,deep tissue massage,60.0,165,373
+Paid,9/19/2022,deep tissue massage,60.0,115,314
+Cancelled,10/7/2022,swedish massage,60.0,0,374
+Paid,9/12/2022,deep tissue massage,60.0,115,375
+Paid,8/22/2022,back & shoulder massage,30.0,60,376
+Cancelled,9/23/2022,aromatherapy massage,60.0,0,377
+Cancelled,8/15/2022,back & shoulder massage,30.0,0,89
+Paid,8/15/2022,deep tissue massage,60.0,115,378
+Cancelled,8/22/2022,back & shoulder massage,30.0,0,379
+Paid,8/15/2022,deep tissue massage,60.0,115,89
+Paid,8/12/2022,deep tissue massage,60.0,165,159
+Paid,8/12/2022,deep tissue massage,60.0,165,380
+Paid,9/12/2022,swedish massage,60.0,105,381
+Paid,8/22/2022,deep tissue massage,60.0,165,382
+Paid,9/5/2022,swedish massage,60.0,145,383
+Paid,9/19/2022,deep tissue massage,60.0,165,361
+Cancelled,9/12/2022,back & shoulder massage,30.0,0,291
+Cancelled,9/30/2022,deep tissue massage,60.0,0,384
+Paid,9/30/2022,cbd massage,60.0,110,385
+Paid,8/5/2022,back & shoulder massage,30.0,60,386
+Paid,8/29/2022,swedish massage,60.0,105,387
+Paid,8/6/2022,back & shoulder massage,30.0,60,388
+Cancelled,8/5/2022,back & shoulder massage,30.0,0,388
+Paid,9/5/2022,deep tissue massage,60.0,165,206
+Paid,10/3/2022,deep tissue massage,60.0,165,127
+Paid,8/8/2022,deep tissue massage,60.0,115,389
+Paid,8/5/2022,cbd massage,60.0,110,89
+Paid,9/16/2022,deep tissue massage,60.0,115,390
+Paid,9/23/2022,deep tissue massage,60.0,165,391
+Paid,8/6/2022,swedish massage,60.0,105,364
+Paid,8/6/2022,prenatal massage,60.0,110,392
+Paid,8/6/2022,deep tissue massage,60.0,115,393
+Paid,8/6/2022,swedish massage,60.0,105,394
+Paid,9/5/2022,deep tissue massage,60.0,165,255
+Cancelled,8/26/2022,back & shoulder massage,30.0,0,395
+Paid,8/1/2022,deep tissue massage,60.0,115,137
+Paid,7/29/2022,deep tissue massage,60.0,165,255
+Paid,7/29/2022,swedish massage,60.0,145,396
+Cancelled,7/29/2022,deep tissue massage,60.0,0,397
+Cancelled,9/9/2022,hot stone massage,90.0,0,328
+Paid,7/29/2022,swedish massage,60.0,105,398
+Paid,7/29/2022,deep tissue massage,60.0,115,399
+Paid,7/25/2022,deep tissue massage,60.0,115,400
+Cancelled,9/16/2022,swedish massage,60.0,0,401
+Paid,8/29/2022,swedish massage,60.0,145,178
+Paid,8/22/2022,swedish massage,60.0,145,402
+Cancelled,9/9/2022,deep tissue massage,60.0,0,221
+Paid,9/9/2022,swedish massage,60.0,105,364
+Paid,7/22/2022,deep tissue massage,60.0,115,403
+Paid,7/15/2022,deep tissue massage,60.0,115,404
+Cancelled,8/26/2022,swedish massage,60.0,0,83
+Paid,7/22/2022,cbd massage,60.0,110,405
+Paid,7/18/2022,back & shoulder massage,30.0,60,406
+Paid,7/16/2022,swedish massage,60.0,105,34
+Paid,7/15/2022,back & shoulder massage,30.0,60,407
+Paid,8/19/2022,deep tissue massage,60.0,115,314
+No Show,7/25/2022,swedish massage,60.0,0,14
+Cancelled,7/11/2022,deep tissue massage,60.0,0,408
+Cancelled,9/23/2022,aromatherapy massage,60.0,0,362
+Paid,8/19/2022,aromatherapy massage,60.0,160,362
+Cancelled,10/14/2022,deep tissue massage,60.0,0,409
+Cancelled,8/15/2022,swedish massage,60.0,0,393
+Paid,7/9/2022,swedish massage,60.0,105,410
+Paid,7/9/2022,swedish massage,60.0,105,411
+Paid,7/9/2022,deep tissue massage,60.0,115,393
+Cancelled,7/9/2022,prenatal massage,60.0,0,392
+Cancelled,7/8/2022,swedish massage,60.0,0,410
+Paid,8/26/2022,swedish massage,60.0,105,48
+Cancelled,7/15/2022,hot stone massage,90.0,0,412
+Cancelled,7/29/2022,cbd massage,60.0,0,280
+Cancelled,8/8/2022,prenatal massage,60.0,0,413
+Cancelled,8/26/2022,prenatal massage,60.0,0,414
+Paid,9/12/2022,deep tissue massage,60.0,165,127
+Paid,8/29/2022,deep tissue massage,60.0,165,127
+Paid,8/15/2022,deep tissue massage,60.0,165,127
+Cancelled,11/11/2022,deep tissue massage,60.0,0,198
+Cancelled,10/7/2022,deep tissue massage,60.0,0,198
+Paid,8/12/2022,hot stone massage,90.0,165,143
+Cancelled,9/9/2022,deep tissue massage,60.0,0,198
+Cancelled,8/1/2022,deep tissue massage,60.0,0,137
+Cancelled,8/5/2022,deep tissue massage,60.0,0,390
+Paid,7/1/2022,swedish massage,60.0,105,374
+Cancelled,7/29/2022,back & shoulder massage,30.0,0,282
+No Show,8/5/2022,swedish massage,60.0,0,375
+Paid,8/1/2022,deep tissue massage,60.0,165,206
+Cancelled,8/12/2022,swedish massage,60.0,0,415
+Cancelled,7/22/2022,deep tissue massage,60.0,0,416
+Paid,6/24/2022,deep tissue massage,60.0,115,417
+Paid,8/8/2022,deep tissue massage,60.0,115,418
+Cancelled,7/15/2022,back & shoulder massage,30.0,0,291
+Paid,6/24/2022,back & shoulder massage,30.0,60,291
+Cancelled,7/29/2022,swedish massage,60.0,0,183
+Paid,8/1/2022,deep tissue massage,60.0,165,127
+Paid,7/16/2022,swedish massage,60.0,145,419
+Paid,8/29/2022,cbd massage,60.0,110,1
+Cancelled,8/22/2022,cbd massage,60.0,0,1
+Paid,8/15/2022,cbd massage,60.0,110,1
+No Show,8/8/2022,cbd massage,60.0,0,1
+Paid,8/1/2022,cbd massage,60.0,110,1
+Paid,6/17/2022,deep tissue massage,60.0,165,187
+Paid,7/18/2022,swedish massage,60.0,105,420
+Paid,9/16/2022,deep tissue massage,60.0,165,409
+Cancelled,8/12/2022,deep tissue massage,60.0,0,409
+Paid,8/5/2022,deep tissue massage,60.0,115,384
+Paid,7/16/2022,swedish massage,60.0,145,421
+Paid,8/8/2022,swedish massage,60.0,145,361
+Paid,6/10/2022,deep tissue massage,60.0,115,422
+Paid,6/11/2022,deep tissue massage,60.0,115,150
+Paid,7/15/2022,swedish massage,60.0,145,68
+Paid,8/26/2022,deep tissue massage,60.0,115,423
+Cancelled,7/29/2022,deep tissue massage,60.0,0,72
+Cancelled,7/22/2022,deep tissue massage,60.0,0,424
+Paid,6/3/2022,deep tissue massage,60.0,115,425
+Cancelled,7/25/2022,cbd massage,60.0,0,1
+Paid,7/18/2022,cbd massage,60.0,110,1
+Paid,7/16/2022,back & shoulder massage,30.0,60,426
+Cancelled,6/11/2022,deep tissue massage,60.0,0,187
+Cancelled,6/11/2022,swedish massage,60.0,0,427
+Paid,7/25/2022,deep tissue massage,60.0,115,428
+No Show,6/3/2022,swedish massage,60.0,0,429
+Paid,10/28/2022,deep tissue massage,60.0,115,430
+Cancelled,10/14/2022,deep tissue massage,60.0,0,430
+No Show,9/30/2022,deep tissue massage,60.0,0,430
+Cancelled,9/16/2022,deep tissue massage,60.0,0,430
+Cancelled,9/2/2022,deep tissue massage,60.0,0,430
+Cancelled,8/5/2022,deep tissue massage,60.0,0,430
+Paid,7/22/2022,deep tissue massage,60.0,115,430
+Paid,7/22/2022,deep tissue massage,60.0,165,431
+Cancelled,7/29/2022,prenatal massage,60.0,0,413
+Paid,7/22/2022,prenatal massage,60.0,110,413
+Paid,5/21/2022,deep tissue massage,60.0,165,431
+Paid,7/11/2022,swedish massage,60.0,105,314
+Paid,5/20/2022,deep tissue massage,60.0,115,432
+Paid,8/12/2022,swedish massage,60.0,145,433
+Paid,7/11/2022,swedish massage,60.0,145,127
+Cancelled,6/10/2022,back & shoulder massage,30.0,0,291
+Paid,7/18/2022,cbd massage,60.0,110,126
+Paid,8/19/2022,swedish massage,60.0,145,68
+Paid,8/5/2022,swedish massage,60.0,105,68
+Cancelled,5/21/2022,swedish massage,60.0,0,145
+No Show,7/15/2022,deep tissue massage,60.0,0,83
+Paid,6/3/2022,deep tissue massage,60.0,115,83
+Cancelled,6/24/2022,deep tissue massage,60.0,0,434
+Paid,5/13/2022,deep tissue massage,60.0,165,187
+Cancelled,7/18/2022,deep tissue massage,60.0,0,87
+Paid,7/9/2022,deep tissue massage,60.0,165,409
+Cancelled,7/18/2022,swedish massage,60.0,0,435
+Cancelled,7/29/2022,deep tissue massage,60.0,0,9
+Paid,7/9/2022,deep tissue massage,60.0,115,9
+Paid,6/17/2022,swedish massage,60.0,105,9
+,7/8/2022,deep tissue massage,60.0,165,436
+Cancelled,7/8/2022,swedish massage,60.0,0,48
+Paid,8/19/2022,deep tissue massage,60.0,165,131
+Paid,7/25/2022,deep tissue massage,60.0,165,131
+Paid,6/24/2022,deep tissue massage,60.0,165,131
+Cancelled,4/30/2022,swedish massage,60.0,0,145
+Paid,5/7/2022,foot and leg therapy,30.0,75,437
+Paid,6/24/2022,deep tissue massage,60.0,165,24
+Paid,4/30/2022,foot and leg therapy,30.0,75,438
+Cancelled,8/22/2022,deep tissue massage,60.0,0,439
+Cancelled,7/25/2022,deep tissue massage,60.0,0,439
+Paid,7/15/2022,deep tissue massage,60.0,165,439
+Cancelled,6/24/2022,swedish massage,60.0,0,440
+Cancelled,6/17/2022,deep tissue massage,60.0,0,441
+Paid,6/17/2022,prenatal massage,60.0,110,137
+Paid,4/23/2022,prenatal massage,60.0,110,442
+Paid,4/22/2022,swedish massage,60.0,105,443
+Paid,4/23/2022,foot and leg therapy,30.0,75,444
+Cancelled,7/25/2022,swedish massage,60.0,0,215
+Paid,6/17/2022,swedish massage,60.0,105,215
+Paid,5/7/2022,back & shoulder massage,30.0,60,445
+Paid,4/23/2022,back & shoulder massage,30.0,60,446
+No Show,4/25/2022,back & shoulder massage,30.0,0,447
+Cancelled,6/17/2022,deep tissue massage,60.0,0,448
+Paid,4/29/2022,deep tissue massage,60.0,165,229
+Cancelled,4/23/2022,deep tissue massage,60.0,0,449
+Cancelled,5/28/2022,swedish massage,60.0,0,120
+Paid,4/22/2022,deep tissue massage,60.0,115,450
+Cancelled,4/23/2022,back & shoulder massage,30.0,0,451
+Cancelled,7/1/2022,deep tissue massage,60.0,0,430
+No Show,6/17/2022,deep tissue massage,60.0,0,430
+Paid,6/11/2022,deep tissue massage,60.0,115,430
+Paid,4/23/2022,deep tissue massage,60.0,115,430
+Paid,4/23/2022,cbd massage,60.0,100,452
+Paid,4/15/2022,deep tissue massage,60.0,115,453
+Paid,4/22/2022,deep tissue massage,60.0,115,248
+Paid,4/16/2022,back & shoulder massage,30.0,60,291
+Paid,4/18/2022,swedish massage,60.0,105,454
+Paid,4/18/2022,hot stone massage,90.0,165,455
+Paid,4/18/2022,hot stone massage,90.0,165,456
+Paid,4/22/2022,deep tissue massage,60.0,115,457
+Paid,4/22/2022,deep tissue massage,60.0,165,458
+Paid,6/10/2022,deep tissue massage,60.0,115,384
+Cancelled,7/11/2022,deep tissue massage,60.0,0,418
+Paid,7/1/2022,deep tissue massage,60.0,165,206
+Paid,6/3/2022,deep tissue massage,60.0,165,206
+Cancelled,4/11/2022,deep tissue massage,60.0,0,246
+Cancelled,8/8/2022,swedish massage,60.0,0,250
+Paid,6/10/2022,deep tissue massage,60.0,165,361
+Paid,4/9/2022,deep tissue massage,60.0,165,418
+Paid,4/16/2022,swedish massage,60.0,145,459
+Paid,6/3/2022,deep tissue massage,60.0,115,423
+Cancelled,7/15/2022,swedish massage,60.0,0,145
+Paid,7/1/2022,swedish massage,60.0,145,460
+Cancelled,5/21/2022,deep tissue massage,60.0,0,54
+Paid,6/10/2022,hot stone massage,90.0,165,461
+Paid,5/13/2022,deep tissue massage,60.0,115,434
+No Show,5/20/2022,cbd massage,60.0,0,462
+Paid,6/24/2022,swedish massage,60.0,145,415
+Paid,4/1/2022,deep tissue massage,60.0,115,266
+Cancelled,6/10/2022,deep tissue massage,60.0,0,55
+Paid,4/8/2022,deep tissue massage,60.0,165,463
+Paid,4/29/2022,swedish massage,60.0,105,464
+Cancelled,4/9/2022,swedish massage,60.0,0,465
+Cancelled,5/2/2022,swedish massage,60.0,0,310
+Cancelled,5/9/2022,cbd massage,60.0,0,1
+Cancelled,5/20/2022,cbd massage,60.0,0,466
+Paid,5/20/2022,deep tissue massage,60.0,165,446
+Paid,4/2/2022,deep tissue massage,60.0,115,434
+Paid,3/26/2022,deep tissue massage,60.0,115,467
+Paid,3/26/2022,swedish massage,60.0,105,468
+Paid,5/13/2022,swedish massage,60.0,145,469
+Paid,3/25/2022,back & shoulder massage,30.0,60,470
+No Show,5/20/2022,deep tissue massage,60.0,0,471
+Paid,4/4/2022,back & shoulder massage,30.0,60,472
+Paid,5/6/2022,swedish massage,60.0,105,473
+Cancelled,4/29/2022,deep tissue massage,60.0,0,55
+Cancelled,5/21/2022,cbd massage,60.0,0,474
+Paid,6/11/2022,swedish massage,60.0,105,420
+Cancelled,5/9/2022,swedish massage,60.0,0,420
+Paid,4/25/2022,swedish massage,60.0,105,420
+Paid,4/30/2022,swedish massage,60.0,105,475
+Cancelled,3/26/2022,deep tissue massage,60.0,0,476
+Cancelled,3/19/2022,deep tissue massage,60.0,0,453
+Cancelled,5/27/2022,deep tissue massage,60.0,0,477
+Paid,5/13/2022,deep tissue massage,60.0,115,477
+Paid,4/29/2022,deep tissue massage,60.0,115,477
+Paid,3/28/2022,deep tissue massage,60.0,115,477
+Paid,4/29/2022,swedish massage,60.0,145,178
+Paid,4/15/2022,deep tissue massage,60.0,115,55
+Paid,3/21/2022,back & shoulder massage,30.0,60,478
+Paid,3/28/2022,deep tissue massage,60.0,115,479
+Cancelled,3/26/2022,deep tissue massage,60.0,0,480
+Cancelled,3/26/2022,swedish massage,60.0,0,481
+Paid,3/25/2022,deep tissue massage,60.0,115,482
+Paid,6/11/2022,swedish massage,60.0,145,409
+Paid,5/7/2022,deep tissue massage,60.0,165,409
+Paid,4/8/2022,swedish massage,60.0,105,409
+Paid,3/14/2022,deep tissue massage,60.0,165,409
+Paid,3/12/2022,swedish massage,60.0,145,483
+Paid,3/12/2022,deep tissue massage,60.0,165,484
+Paid,4/1/2022,swedish massage,60.0,105,485
+Paid,3/11/2022,deep tissue massage,60.0,165,380
+Paid,5/6/2022,swedish massage,60.0,145,215
+Cancelled,4/8/2022,swedish massage,60.0,0,215
+Paid,5/21/2022,hot stone massage,90.0,165,486
+Paid,3/25/2022,cbd massage,60.0,100,126
+Paid,5/6/2022,deep tissue massage,60.0,115,435
+Paid,3/12/2022,deep tissue massage,60.0,115,487
+Paid,3/5/2022,deep tissue massage,60.0,165,203
+Paid,4/25/2022,swedish massage,60.0,105,110
+Paid,4/4/2022,deep tissue massage,60.0,165,488
+Paid,4/4/2022,swedish massage,60.0,145,132
+Cancelled,6/11/2022,swedish massage,60.0,0,145
+Paid,4/30/2022,hot stone massage,90.0,165,489
+No Show,4/15/2022,swedish massage,60.0,0,490
+Cancelled,5/7/2022,back & shoulder massage,30.0,0,491
+Paid,3/26/2022,back & shoulder massage,30.0,60,491
+Paid,3/12/2022,back & shoulder massage,30.0,60,491
+Paid,2/25/2022,deep tissue massage,60.0,115,150
+Paid,4/15/2022,deep tissue massage,60.0,165,187
+Paid,2/26/2022,back & shoulder massage,30.0,60,491
+Paid,2/25/2022,deep tissue massage,60.0,165,492
+Cancelled,4/15/2022,deep tissue massage,60.0,0,493
+Cancelled,3/14/2022,swedish massage,60.0,0,487
+Cancelled,5/7/2022,swedish massage,60.0,0,145
+Paid,4/1/2022,swedish massage,60.0,145,415
+Cancelled,3/28/2022,deep tissue massage,60.0,0,472
+Paid,2/28/2022,back & shoulder massage,30.0,60,494
+Paid,3/28/2022,swedish massage,60.0,145,310
+Cancelled,5/2/2022,cbd massage,60.0,0,1
+Paid,4/25/2022,cbd massage,60.0,110,1
+Paid,4/11/2022,cbd massage,60.0,110,1
+Paid,4/4/2022,cbd massage,60.0,110,1
+Paid,3/21/2022,cbd massage,60.0,110,1
+Cancelled,4/16/2022,deep tissue massage,60.0,0,495
+Cancelled,2/28/2022,deep tissue massage,60.0,0,266
+Paid,4/2/2022,swedish massage,60.0,105,496
+Paid,3/21/2022,prenatal massage,60.0,110,497
+Cancelled,3/25/2022,swedish massage,60.0,0,469
+Paid,3/25/2022,swedish massage,60.0,105,477
+Paid,4/16/2022,deep tissue massage,60.0,115,107
+Paid,2/19/2022,deep tissue massage,60.0,115,498
+Paid,3/19/2022,swedish massage,60.0,105,499
+No Show,3/21/2022,swedish massage,60.0,0,36
+Cancelled,2/28/2022,deep tissue massage,60.0,0,246
+Paid,4/11/2022,deep tissue massage,60.0,115,384
+Paid,4/1/2022,hot stone massage,90.0,165,500
+Paid,4/8/2022,swedish massage,60.0,145,361
+Paid,2/18/2022,cbd massage,60.0,100,481
+Cancelled,4/1/2022,swedish massage,60.0,0,481
+Paid,4/8/2022,deep tissue massage,60.0,165,120
+Cancelled,2/28/2022,swedish massage,60.0,0,297
+Paid,6/4/2022,swedish massage,60.0,145,68
+Paid,5/14/2022,swedish massage,60.0,105,68
+Paid,4/30/2022,swedish massage,60.0,105,68
+Paid,4/9/2022,swedish massage,60.0,145,68
+Paid,3/26/2022,swedish massage,60.0,105,68
+Paid,2/12/2022,back & shoulder massage,30.0,60,501
+Cancelled,4/1/2022,hot stone massage,90.0,0,500
+Cancelled,4/15/2022,back & shoulder massage,30.0,0,289
+Paid,4/1/2022,back & shoulder massage,30.0,60,289
+Paid,3/14/2022,back & shoulder massage,30.0,60,289
+Cancelled,2/11/2022,back & shoulder massage,30.0,0,289
+Paid,2/11/2022,swedish massage,60.0,105,48
+Cancelled,3/26/2022,deep tissue massage,60.0,0,251
+Paid,3/18/2022,deep tissue massage,60.0,115,502
+Paid,4/9/2022,deep tissue massage,60.0,165,206
+Cancelled,3/14/2022,foot and leg therapy,30.0,0,503
+Paid,3/11/2022,deep tissue massage,60.0,165,203
+Paid,2/18/2022,deep tissue massage,60.0,115,203
+Paid,2/25/2022,swedish massage,60.0,145,504
+Paid,5/14/2022,swedish massage,60.0,105,505
+Paid,5/14/2022,swedish massage,60.0,105,505
+Paid,2/7/2022,deep tissue massage,60.0,115,506
+Cancelled,3/14/2022,deep tissue massage,60.0,0,418
+Paid,2/12/2022,deep tissue massage,60.0,115,507
+Paid,3/18/2022,cbd massage,60.0,100,508
+Cancelled,4/25/2022,swedish massage,60.0,0,509
+Paid,3/7/2022,back & shoulder massage,30.0,60,509
+Cancelled,6/10/2022,swedish massage,60.0,0,302
+Cancelled,5/16/2022,deep tissue massage,60.0,0,443
+Paid,2/11/2022,back & shoulder massage,30.0,60,289
+Paid,3/11/2022,deep tissue massage,60.0,165,431
+Paid,3/26/2022,deep tissue massage,60.0,165,206
+Paid,3/25/2022,swedish massage,60.0,145,510
+Paid,4/2/2022,swedish massage,60.0,145,511
+Paid,3/7/2022,swedish massage,60.0,145,215
+Paid,1/28/2022,deep tissue massage,60.0,115,206
+Paid,2/28/2022,deep tissue massage,60.0,115,512
+Cancelled,6/4/2022,swedish massage,60.0,0,513
+Paid,3/4/2022,swedish massage,60.0,105,339
+Cancelled,2/18/2022,cbd massage,60.0,0,291
+Cancelled,4/9/2022,swedish massage,60.0,0,145
+Paid,3/5/2022,deep tissue massage,60.0,115,351
+Cancelled,2/7/2022,deep tissue massage,60.0,0,514
+Paid,3/18/2022,hot stone massage,90.0,165,515
+Paid,2/25/2022,swedish massage,60.0,105,183
+Paid,1/31/2022,back & shoulder massage,30.0,60,516
+Cancelled,4/30/2022,deep tissue massage,60.0,0,337
+Cancelled,3/19/2022,swedish massage,60.0,0,337
+Paid,3/19/2022,deep tissue massage,60.0,165,517
+Paid,2/21/2022,cbd massage,60.0,100,518
+Paid,2/25/2022,swedish massage,60.0,105,519
+Cancelled,3/12/2022,deep tissue massage,60.0,0,520
+Cancelled,2/25/2022,deep tissue massage,60.0,0,521
+Cancelled,5/27/2022,deep tissue massage,60.0,0,83
+Paid,5/20/2022,deep tissue massage,60.0,115,83
+Paid,5/13/2022,deep tissue massage,60.0,115,83
+Paid,5/6/2022,deep tissue massage,60.0,115,83
+Paid,4/29/2022,deep tissue massage,60.0,115,83
+Cancelled,4/22/2022,deep tissue massage,60.0,0,83
+Paid,4/15/2022,deep tissue massage,60.0,115,83
+Paid,3/18/2022,deep tissue massage,60.0,115,83
+Paid,3/4/2022,deep tissue massage,60.0,115,83
+Paid,2/18/2022,deep tissue massage,60.0,115,83
+Paid,2/18/2022,aromatherapy massage,60.0,160,151
+Paid,1/21/2022,deep tissue massage,60.0,115,522
+Paid,2/18/2022,deep tissue massage,60.0,165,187
+Cancelled,2/18/2022,deep tissue massage,60.0,0,522
+Cancelled,2/11/2022,swedish massage,60.0,0,48
+Cancelled,2/12/2022,foot and leg therapy,30.0,0,503
+Cancelled,2/11/2022,aromatherapy massage,60.0,0,503
+Paid,1/31/2022,swedish massage,60.0,105,523
+Paid,2/21/2022,swedish massage,60.0,145,524
+Paid,2/14/2022,swedish massage,60.0,145,304
+No Show,2/7/2022,deep tissue massage,60.0,0,434
+Paid,2/21/2022,deep tissue massage,60.0,165,310
+Cancelled,2/7/2022,cbd massage,60.0,0,525
+Cancelled,4/16/2022,swedish massage,60.0,0,474
+Paid,3/19/2022,cbd massage,60.0,100,474
+Paid,5/21/2022,swedish massage,60.0,105,526
+Paid,3/11/2022,swedish massage,60.0,105,380
+Paid,1/21/2022,back & shoulder massage,30.0,60,266
+Paid,2/4/2022,back & shoulder massage,30.0,60,509
+Paid,1/17/2022,deep tissue massage,60.0,115,514
+Paid,2/11/2022,swedish massage,60.0,145,14
+Paid,2/12/2022,aromatherapy massage,60.0,160,527
+Paid,3/7/2022,aromatherapy massage,60.0,160,528
+Paid,3/4/2022,deep tissue massage,60.0,115,203
+Paid,2/11/2022,deep tissue massage,60.0,165,203
+Paid,1/14/2022,back & shoulder massage,30.0,60,529
+Cancelled,2/12/2022,deep tissue massage,60.0,0,374
+Paid,1/28/2022,back & shoulder massage,30.0,60,291
+Paid,3/4/2022,deep tissue massage,60.0,165,435
+Paid,1/10/2022,deep tissue massage,60.0,115,530
+Cancelled,2/26/2022,swedish massage,60.0,0,531
+Cancelled,2/4/2022,swedish massage,60.0,0,531
+Paid,2/11/2022,swedish massage,60.0,105,532
+Cancelled,2/4/2022,swedish massage,60.0,0,532
+Paid,1/7/2022,back & shoulder massage,30.0,60,291
+Cancelled,2/25/2022,deep tissue massage,60.0,0,533
+Paid,3/28/2022,cbd massage,60.0,110,1
+Cancelled,3/14/2022,cbd massage,60.0,0,1
+Paid,2/28/2022,cbd massage,60.0,110,1
+Paid,2/26/2022,hot stone massage,90.0,165,534
+No Show,2/19/2022,deep tissue massage,60.0,0,535
+Paid,1/8/2022,cbd massage,60.0,100,536
+Cancelled,2/7/2022,deep tissue massage,60.0,0,203
+Cancelled,2/4/2022,swedish massage,60.0,0,537
+Paid,2/19/2022,swedish massage,60.0,105,138
+Paid,2/4/2022,cbd massage,60.0,100,280
+Paid,2/21/2022,cbd massage,60.0,110,1
+Paid,2/7/2022,cbd massage,60.0,110,1
+Paid,1/31/2022,cbd massage,60.0,110,1
+Paid,2/5/2022,deep tissue massage,60.0,115,538
+Paid,3/7/2022,deep tissue massage,60.0,165,99
+Paid,1/24/2022,deep tissue massage,60.0,115,539
+Paid,2/4/2022,cbd massage,60.0,100,508
+Cancelled,1/17/2022,deep tissue massage,60.0,0,203
+Paid,1/7/2022,aromatherapy massage,60.0,160,389
+Paid,2/14/2022,deep tissue massage,60.0,165,361
+Paid,2/14/2022,deep tissue massage,60.0,165,384
+Paid,1/28/2022,swedish massage,60.0,105,215
+Cancelled,1/31/2022,swedish massage,60.0,0,540
+Paid,1/21/2022,deep tissue massage,60.0,165,541
+Paid,2/5/2022,deep tissue massage,60.0,165,542
+Paid,1/21/2022,deep tissue massage,60.0,165,521
+Cancelled,1/10/2022,deep tissue massage,60.0,0,282
+Paid,1/24/2022,deep tissue massage,60.0,165,514
+Paid,1/17/2022,deep tissue massage,60.0,115,543
+Cancelled,6/4/2022,deep tissue massage,60.0,0,72
+Paid,5/7/2022,deep tissue massage,60.0,165,72
+Paid,4/2/2022,deep tissue massage,60.0,165,72
+Cancelled,3/12/2022,deep tissue massage,60.0,0,72
+Paid,2/4/2022,deep tissue massage,60.0,165,72
+Cancelled,6/27/2022,deep tissue massage,60.0,0,246
+Cancelled,12/19/2022,deep tissue massage,60.0,0,246
+Paid,11/7/2022,deep tissue massage,60.0,115,246
+Paid,9/26/2022,deep tissue massage,60.0,115,246
+Cancelled,8/15/2022,deep tissue massage,60.0,0,246
+Cancelled,5/23/2022,deep tissue massage,60.0,0,246
+Paid,1/14/2022,back & shoulder massage,30.0,60,509
+Paid,1/28/2022,aromatherapy massage,60.0,160,544
+Paid,2/26/2022,swedish massage,60.0,145,68
+Paid,1/10/2022,swedish massage,60.0,105,68
+Paid,2/12/2022,swedish massage,60.0,105,68
+Paid,1/31/2022,swedish massage,60.0,145,68
+Paid,1/17/2022,deep tissue massage,60.0,165,310
+Cancelled,1/10/2022,swedish massage,60.0,0,514
+Cancelled,3/5/2022,deep tissue massage,60.0,0,409
+Paid,2/5/2022,deep tissue massage,60.0,165,409
+Paid,1/22/2022,deep tissue massage,60.0,165,545
+Paid,1/21/2022,swedish massage,60.0,145,381
+Cancelled,1/28/2022,swedish massage,60.0,0,364
+Paid,1/31/2022,swedish massage,60.0,145,546
+Paid,1/28/2022,deep tissue massage,60.0,165,55
+Paid,3/4/2022,swedish massage,60.0,145,36
+Paid,1/10/2022,swedish massage,60.0,145,36
+Cancelled,1/14/2022,swedish massage,60.0,0,547
+Paid,1/14/2022,cbd massage,60.0,110,548
+Paid,1/3/2022,deep tissue massage,60.0,115,549
+Paid,1/17/2022,deep tissue massage,60.0,165,380
+Cancelled,1/13/2022,deep tissue massage,60.0,0,434
+Paid,1/3/2022,deep tissue massage,60.0,115,550
+Cancelled,1/20/2022,swedish massage,60.0,0,551
+Paid,4/16/2022,swedish massage,60.0,145,552
+Paid,2/19/2022,aromatherapy massage,60.0,160,474
+Cancelled,1/29/2022,swedish massage,60.0,0,553
+Paid,1/10/2022,deep tissue massage,60.0,165,554
+Cancelled,1/21/2022,swedish massage,60.0,0,9
+Paid,1/3/2022,cbd massage,60.0,110,1
+Cancelled,6/3/2022,deep tissue massage,60.0,0,198
+Paid,7/1/2022,deep tissue massage,60.0,165,198
+Cancelled,5/2/2022,deep tissue massage,60.0,0,198
+Paid,4/11/2022,deep tissue massage,60.0,165,198
+Cancelled,1/29/2022,hot stone massage,90.0,0,555
+Cancelled,1/29/2022,hot stone massage,90.0,0,555
+Paid,1/14/2022,swedish massage,60.0,145,481
+Paid,1/8/2022,swedish massage,60.0,105,244
+Paid,3/5/2022,hot stone massage,90.0,165,556
+Paid,1/14/2022,swedish massage,60.0,145,402
+Cancelled,1/24/2022,swedish massage,60.0,0,557
+Cancelled,1/24/2022,swedish massage,60.0,0,557
+Cancelled,1/24/2022,cbd massage,60.0,0,557
+Cancelled,1/7/2022,deep tissue massage,60.0,0,558
+Cancelled,1/22/2022,swedish massage,60.0,0,513
+Cancelled,3/12/2022,aromatherapy massage,60.0,0,559
+Paid,1/7/2022,swedish massage,60.0,105,560
+Paid,1/22/2022,swedish massage,60.0,145,337
+Paid,1/15/2022,hot stone massage,90.0,165,561
+Paid,1/15/2022,hot stone massage,90.0,165,561
+Paid,1/15/2022,hot stone massage,90.0,165,561
+Paid,1/7/2022,deep tissue massage,60.0,115,435
+Paid,1/24/2022,deep tissue massage,60.0,165,562
+Cancelled,1/8/2022,deep tissue massage,60.0,0,409
+Cancelled,2/7/2022,deep tissue massage,60.0,0,99
+Cancelled,1/3/2022,deep tissue massage,60.0,0,99
+Paid,1/3/2022,deep tissue massage,60.0,165,418
+Cancelled,1/8/2022,swedish massage,60.0,0,337
+Paid,3/5/2022,swedish massage,60.0,105,420
+Cancelled,2/19/2022,swedish massage,60.0,0,420
+No Show,2/5/2022,swedish massage,60.0,0,420
+No Show,1/22/2022,swedish massage,60.0,0,420
+Paid,1/8/2022,swedish massage,60.0,105,420
+Cancelled,1/22/2022,swedish massage,60.0,0,271
+Paid,1/24/2022,deep tissue massage,60.0,165,246
+Paid,10/25/2024,back & shoulder massage,30.0,60,563
+,10/28/2024,swedish massage,60.0,145,564
+,10/28/2024,deep tissue massage,60.0,165,565
+Paid,10/18/2024,deep tissue massage,60.0,115,566
+Paid,10/14/2024,deep tissue massage,60.0,115,567
+Cancelled,10/25/2024,back & shoulder massage,30.0,0,568
+Paid,10/22/2024,deep tissue massage,60.0,115,568
+Paid,10/18/2024,back & shoulder massage,30.0,60,568
+Cancelled,10/15/2024,back & shoulder massage,30.0,0,568
+Paid,10/21/2024,swedish massage,60.0,105,569
+Paid,10/11/2024,cbd body knead,,0,570
+Paid,10/22/2024,swedish massage,60.0,105,571
+Paid,10/11/2024,back & shoulder massage,30.0,60,572
+Cancelled,10/18/2024,back & shoulder massage,30.0,0,573
+Paid,10/21/2024,swedish massage,60.0,145,20
+Paid,10/21/2024,deep tissue massage,60.0,165,574
+Paid,10/4/2024,back & shoulder massage,30.0,60,573
+Cancelled,10/25/2024,deep tissue massage,60.0,0,159
+Cancelled,10/18/2024,swedish massage,60.0,0,575
+Paid,10/14/2024,deep tissue massage,60.0,115,576
+Cancelled,10/14/2024,swedish massage,60.0,0,577
+Paid,9/27/2024,back & shoulder massage,30.0,60,578
+Paid,10/15/2024,swedish massage,60.0,105,579
+Paid,10/25/2024,swedish massage,60.0,145,580
+Paid,10/7/2024,swedish massage,60.0,105,581
+Paid,10/14/2024,swedish massage,60.0,145,581
+Paid,10/15/2024,hot stone massage,90.0,165,253
+Paid,9/24/2024,cbd massage,60.0,100,126
+Paid,9/20/2024,back & shoulder massage,30.0,60,227
+Paid,9/23/2024,deep tissue massage,60.0,115,582
+Paid,10/14/2024,swedish massage,60.0,145,55
+Paid,10/7/2024,swedish massage,60.0,145,55
+Cancelled,10/25/2024,swedish massage,60.0,0,55
+Paid,10/1/2024,swedish massage,60.0,145,55
+Paid,9/16/2024,swedish massage,60.0,105,55
+Paid,10/4/2024,deep tissue massage,60.0,165,583
+Paid,10/18/2024,deep tissue massage,60.0,165,584
+Paid,9/13/2024,swedish massage,60.0,105,585
+Cancelled,9/23/2024,deep tissue massage,60.0,0,81
+Paid,10/11/2024,deep tissue massage,60.0,115,73
+Cancelled,9/17/2024,back & shoulder massage,30.0,0,432
+Paid,10/1/2024,hot stone massage,90.0,165,586
+Paid,9/30/2024,deep tissue massage,60.0,165,587
+Paid,9/23/2024,swedish massage,60.0,145,588
+Paid,9/24/2024,aromatherapy massage,60.0,160,363
+Paid,9/9/2024,swedish massage,60.0,105,589
+Paid,10/7/2024,deep tissue massage,60.0,115,81
+Paid,9/27/2024,swedish massage,60.0,105,590
+Paid,9/13/2024,cbd massage,60.0,100,584
+Paid,10/1/2024,deep tissue massage,60.0,165,591
+Paid,10/4/2024,swedish massage,60.0,105,592
+Cancelled,9/17/2024,deep tissue massage,60.0,0,81
+Paid,10/22/2024,deep tissue massage,60.0,165,593
+Cancelled,9/16/2024,back & shoulder massage,30.0,0,525
+Paid,9/10/2024,deep tissue massage,60.0,165,594
+Paid,9/16/2024,cbd body knead,,0,466
+Paid,9/16/2024,deep tissue massage,60.0,115,13
+Cancelled,10/25/2024,swedish massage,60.0,0,171
+Cancelled,10/25/2024,swedish massage,60.0,0,145
+Cancelled,9/17/2024,swedish massage,60.0,0,595
+Paid,9/9/2024,deep tissue massage,60.0,115,589
+Paid,9/30/2024,swedish massage,60.0,145,596
+Paid,9/23/2024,swedish massage,60.0,105,597
+Paid,9/20/2024,swedish massage,60.0,145,581
+Paid,9/9/2024,swedish massage,60.0,145,92
+Cancelled,9/3/2024,deep tissue massage,60.0,0,160
+Paid,9/3/2024,deep tissue massage,60.0,115,81
+Cancelled,9/9/2024,swedish massage,60.0,0,145
+Cancelled,9/9/2024,swedish massage,60.0,0,171
+Paid,9/6/2024,swedish massage,60.0,105,598
+Paid,9/13/2024,swedish massage,60.0,105,599
+Paid,9/10/2024,swedish massage,60.0,145,20
+Paid,9/3/2024,deep tissue massage,60.0,165,593
+Paid,8/26/2024,deep tissue massage,60.0,115,600
+Paid,8/27/2024,back & shoulder massage,30.0,60,601
+Paid,10/15/2024,deep tissue massage,60.0,165,127
+Paid,9/24/2024,deep tissue massage,60.0,165,127
+Paid,9/6/2024,deep tissue massage,60.0,165,127
+Paid,8/20/2024,swedish massage,60.0,105,55
+Paid,9/3/2024,prenatal massage,60.0,110,40
+Paid,9/10/2024,deep tissue massage,60.0,115,602
+Paid,9/24/2024,cbd massage,60.0,110,89
+Cancelled,9/17/2024,cbd massage,60.0,0,89
+Paid,8/27/2024,swedish massage,60.0,145,13
+Cancelled,10/14/2024,hot stone massage,90.0,0,1
+Paid,8/19/2024,swedish massage,60.0,105,603
+Paid,8/30/2024,deep tissue massage,60.0,115,604
+Cancelled,8/23/2024,deep tissue massage,60.0,0,605
+Paid,8/9/2024,back & shoulder massage,30.0,60,601
+Paid,8/13/2024,deep tissue massage,60.0,115,606
+Paid,8/16/2024,deep tissue massage,60.0,165,168
+Paid,8/23/2024,prenatal massage,60.0,110,40
+Paid,10/18/2024,swedish massage,60.0,105,607
+Paid,8/26/2024,deep tissue massage,60.0,165,53
+Cancelled,8/19/2024,deep tissue massage,60.0,0,53
+Paid,10/25/2024,cbd massage,60.0,110,1
+Cancelled,10/18/2024,cbd massage,60.0,0,1
+Paid,10/11/2024,cbd massage,60.0,110,1
+Paid,10/4/2024,cbd massage,60.0,110,1
+Paid,9/27/2024,cbd massage,60.0,110,1
+Paid,9/20/2024,cbd massage,60.0,110,1
+Paid,9/13/2024,cbd massage,60.0,110,1
+Paid,9/6/2024,hot stone massage,90.0,165,1
+,10/28/2024,hot stone massage,90.0,165,1
+Cancelled,10/21/2024,hot stone massage,90.0,0,1
+Paid,10/7/2024,hot stone massage,90.0,165,1
+Paid,9/30/2024,hot stone massage,90.0,165,1
+Paid,9/23/2024,hot stone massage,90.0,165,1
+Paid,9/16/2024,hot stone massage,90.0,165,1
+Paid,9/9/2024,hot stone massage,90.0,165,1
+Paid,8/5/2024,back & shoulder massage,30.0,60,572
+Paid,8/9/2024,deep tissue massage,60.0,115,608
+Paid,8/2/2024,swedish massage,60.0,105,609
+Paid,8/27/2024,swedish massage,60.0,145,610
+Paid,8/2/2024,swedish massage,60.0,105,611
+Paid,8/26/2024,swedish massage,60.0,145,596
+Paid,8/13/2024,deep tissue massage,60.0,165,127
+Paid,8/13/2024,deep tissue massage,60.0,115,612
+Paid,8/19/2024,aromatherapy massage,60.0,160,613
+Cancelled,7/30/2024,swedish massage,60.0,0,230
+Paid,8/2/2024,swedish massage,60.0,105,496
+Paid,8/6/2024,prenatal massage,60.0,110,40
+Paid,7/30/2024,deep tissue massage,60.0,115,614
+Paid,8/6/2024,swedish massage,60.0,145,615
+Paid,7/30/2024,swedish massage,60.0,105,616
+Paid,7/26/2024,cbd massage,60.0,100,126
+Cancelled,8/2/2024,swedish massage,60.0,0,103
+Paid,7/29/2024,deep tissue massage,60.0,115,617
+Paid,10/25/2024,swedish massage,60.0,105,83
+Paid,10/18/2024,swedish massage,60.0,105,83
+Paid,10/11/2024,swedish massage,60.0,105,83
+Paid,10/4/2024,swedish massage,60.0,105,83
+Paid,9/27/2024,swedish massage,60.0,105,83
+Paid,9/20/2024,swedish massage,60.0,105,83
+Paid,9/13/2024,swedish massage,60.0,105,83
+Paid,7/22/2024,deep tissue massage,60.0,115,618
+Paid,8/16/2024,swedish massage,60.0,105,83
+Paid,8/6/2024,swedish massage,60.0,145,55
+Paid,7/26/2024,deep tissue massage,60.0,115,383
+Paid,7/29/2024,back & shoulder massage,30.0,60,619
+Paid,8/20/2024,deep tissue massage,60.0,165,620
+Paid,7/26/2024,deep tissue massage,60.0,115,17
+Paid,7/23/2024,deep tissue massage,60.0,115,403
+Paid,7/22/2024,swedish massage,60.0,145,87
+Paid,7/23/2024,deep tissue massage,60.0,115,621
+Paid,8/5/2024,swedish massage,60.0,105,581
+Cancelled,7/17/2024,deep tissue massage,60.0,0,20
+Paid,7/19/2024,cbd body knead,,0,622
+Cancelled,7/16/2024,deep tissue massage,60.0,0,623
+Paid,8/20/2024,aromatherapy massage,60.0,160,624
+Paid,8/26/2024,swedish massage,60.0,105,625
+Cancelled,8/9/2024,swedish massage,60.0,0,626
+Paid,8/12/2024,swedish massage,60.0,145,627
+Paid,7/12/2024,deep tissue massage,60.0,115,205
+Paid,7/23/2024,deep tissue massage,60.0,165,628
+Paid,7/19/2024,swedish massage,60.0,145,55
+Paid,7/12/2024,swedish massage,60.0,105,629
+Paid,9/27/2024,cbd massage,60.0,100,89
+Paid,9/20/2024,cbd massage,60.0,100,89
+Cancelled,8/13/2024,cbd massage,60.0,0,89
+Paid,8/27/2024,cbd massage,60.0,100,89
+Paid,8/20/2024,cbd massage,60.0,100,89
+Paid,7/22/2024,swedish massage,60.0,105,630
+Cancelled,7/22/2024,swedish massage,60.0,0,230
+Paid,7/12/2024,deep tissue massage,60.0,115,576
+Cancelled,7/12/2024,foot and leg therapy,30.0,0,20
+Paid,8/30/2024,deep tissue massage,60.0,115,227
+Paid,8/12/2024,deep tissue massage,60.0,165,53
+Paid,8/5/2024,deep tissue massage,60.0,165,53
+Cancelled,7/30/2024,deep tissue massage,60.0,0,137
+Cancelled,7/16/2024,deep tissue massage,60.0,0,628
+Cancelled,7/17/2024,deep tissue massage,60.0,0,631
+Paid,7/9/2024,back & shoulder massage,30.0,60,227
+Cancelled,8/2/2024,swedish massage,60.0,0,615
+Paid,8/2/2024,swedish massage,60.0,145,222
+Cancelled,7/17/2024,swedish massage,60.0,0,581
+Paid,7/8/2024,swedish massage,60.0,105,632
+Paid,7/8/2024,deep tissue massage,60.0,115,628
+Paid,7/2/2024,swedish massage,60.0,145,19
+Paid,7/2/2024,back & shoulder massage,30.0,60,24
+Paid,6/28/2024,deep tissue massage,60.0,165,633
+Paid,7/1/2024,deep tissue massage,60.0,115,118
+Paid,6/28/2024,deep tissue massage,60.0,115,54
+Paid,7/29/2024,deep tissue massage,60.0,165,143
+Paid,7/29/2024,swedish massage,60.0,145,596
+Paid,7/8/2024,deep tissue massage,60.0,115,634
+Cancelled,7/29/2024,deep tissue massage,60.0,0,143
+Paid,8/30/2024,hot stone massage,90.0,165,635
+Paid,7/5/2024,swedish massage,60.0,105,636
+Paid,7/5/2024,swedish massage,60.0,105,636
+Cancelled,6/25/2024,swedish massage,60.0,0,98
+Paid,8/9/2024,swedish massage,60.0,105,98
+Paid,7/1/2024,hot stone massage,90.0,165,637
+Cancelled,6/28/2024,deep tissue massage,60.0,0,587
+Paid,6/25/2024,swedish massage,60.0,105,40
+Cancelled,7/26/2024,swedish massage,60.0,0,638
+Cancelled,7/26/2024,swedish massage,60.0,0,638
+Paid,7/2/2024,deep tissue massage,60.0,115,187
+Paid,6/18/2024,back & shoulder massage,30.0,60,639
+Paid,6/18/2024,back & shoulder massage,30.0,60,639
+Paid,6/18/2024,back & shoulder massage,30.0,60,640
+Paid,6/18/2024,back & shoulder massage,30.0,60,640
+Cancelled,7/5/2024,deep tissue massage,60.0,0,227
+Paid,6/17/2024,deep tissue massage,60.0,115,473
+No Show,8/9/2024,cbd massage,60.0,0,215
+Paid,9/6/2024,cbd massage,60.0,100,215
+Paid,6/18/2024,deep tissue massage,60.0,165,20
+Cancelled,7/12/2024,deep tissue massage,60.0,0,124
+Paid,6/18/2024,cbd massage,60.0,100,641
+Paid,7/1/2024,swedish massage,60.0,105,642
+Paid,7/30/2024,swedish massage,60.0,145,591
+Cancelled,6/14/2024,deep tissue massage,60.0,0,81
+Paid,6/17/2024,deep tissue massage,60.0,115,643
+Cancelled,8/30/2024,cbd massage,60.0,0,89
+Paid,8/23/2024,cbd massage,60.0,100,89
+Paid,8/16/2024,cbd massage,60.0,100,89
+Cancelled,7/16/2024,cbd massage,60.0,0,89
+Paid,6/21/2024,cbd body knead,,0,644
+Paid,6/17/2024,swedish massage,60.0,105,581
+Paid,6/24/2024,deep tissue massage,60.0,165,645
+Paid,6/14/2024,deep tissue massage,60.0,165,646
+Paid,6/14/2024,deep tissue massage,60.0,115,349
+Cancelled,6/17/2024,cbd body knead,,0,644
+Cancelled,6/21/2024,cbd body knead,,0,644
+Cancelled,6/25/2024,swedish massage,60.0,0,55
+Paid,6/4/2024,deep tissue massage,60.0,115,647
+Cancelled,6/18/2024,back & shoulder massage,30.0,0,171
+Cancelled,6/18/2024,back & shoulder massage,30.0,0,171
+Cancelled,6/18/2024,back & shoulder massage,30.0,0,171
+Cancelled,6/18/2024,back & shoulder massage,30.0,0,171
+Cancelled,6/18/2024,swedish massage,60.0,0,145
+Cancelled,6/18/2024,swedish massage,60.0,0,171
+Cancelled,6/18/2024,swedish massage,60.0,0,171
+Cancelled,6/18/2024,swedish massage,60.0,0,171
+Cancelled,6/18/2024,swedish massage,60.0,0,171
+Paid,6/21/2024,foot and leg therapy,30.0,75,648
+Paid,6/4/2024,swedish massage,60.0,105,649
+Paid,6/3/2024,deep tissue massage,60.0,115,594
+Paid,6/21/2024,deep tissue massage,60.0,115,650
+Cancelled,6/25/2024,deep tissue massage,60.0,0,651
+Paid,6/24/2024,swedish massage,60.0,145,596
+Cancelled,6/3/2024,swedish massage,60.0,0,627
+Paid,5/27/2024,back & shoulder massage,30.0,60,652
+Paid,5/28/2024,swedish massage,60.0,105,65
+Paid,6/4/2024,swedish massage,60.0,145,55
+Paid,5/31/2024,swedish massage,60.0,145,203
+Cancelled,6/18/2024,deep tissue massage,60.0,0,653
+Paid,5/24/2024,deep tissue massage,60.0,115,654
+Paid,5/31/2024,hot stone massage,90.0,165,655
+Paid,5/20/2024,deep tissue massage,60.0,165,656
+Paid,5/28/2024,deep tissue massage,60.0,115,227
+Paid,5/17/2024,deep tissue massage,60.0,165,55
+Paid,5/24/2024,swedish massage,60.0,145,55
+Paid,5/20/2024,deep tissue massage,60.0,115,657
+Paid,5/21/2024,swedish massage,60.0,105,496
+Paid,5/27/2024,swedish massage,60.0,145,658
+Cancelled,5/21/2024,swedish massage,60.0,0,65
+Paid,5/20/2024,deep tissue massage,60.0,115,248
+Paid,6/17/2024,aromatherapy massage,60.0,160,659
+Cancelled,5/31/2024,deep tissue massage,60.0,0,392
+Paid,5/14/2024,back & shoulder massage,30.0,60,456
+Paid,5/14/2024,hot stone massage,90.0,165,456
+Cancelled,5/21/2024,deep tissue massage,60.0,0,137
+Cancelled,5/10/2024,deep tissue massage,60.0,0,660
+Cancelled,5/27/2024,deep tissue massage,60.0,0,661
+Cancelled,5/28/2024,cbd massage,60.0,0,662
+Paid,5/14/2024,swedish massage,60.0,105,104
+Paid,5/28/2024,swedish massage,60.0,105,596
+Cancelled,5/14/2024,deep tissue massage,60.0,0,171
+Cancelled,5/14/2024,hot stone massage,90.0,0,663
+Paid,6/24/2024,deep tissue massage,60.0,115,143
+Cancelled,5/13/2024,hot stone massage,90.0,0,34
+Paid,5/13/2024,deep tissue massage,60.0,165,205
+Cancelled,5/7/2024,swedish massage,60.0,0,596
+Paid,6/14/2024,cbd massage,60.0,100,215
+Paid,5/7/2024,deep tissue massage,60.0,115,664
+Cancelled,6/17/2024,cbd massage,60.0,0,665
+Paid,7/12/2024,cbd massage,60.0,110,89
+Paid,7/9/2024,cbd massage,60.0,110,89
+Paid,7/5/2024,cbd massage,60.0,110,89
+Paid,7/2/2024,cbd massage,60.0,110,89
+Paid,6/28/2024,cbd massage,60.0,110,89
+Paid,5/14/2024,prenatal massage,60.0,110,150
+Paid,5/6/2024,hot stone massage,90.0,165,34
+Paid,5/13/2024,deep tissue massage,60.0,115,666
+Paid,5/21/2024,swedish massage,60.0,105,592
+Cancelled,6/18/2024,swedish massage,60.0,0,171
+Cancelled,5/20/2024,deep tissue massage,60.0,0,667
+Paid,4/29/2024,deep tissue massage,60.0,115,668
+Paid,7/1/2024,swedish massage,60.0,105,669
+Paid,8/30/2024,hot stone massage,90.0,165,1
+Cancelled,8/26/2024,cbd massage,60.0,0,1
+Paid,8/23/2024,cbd massage,60.0,110,1
+Paid,8/19/2024,cbd massage,60.0,110,1
+Paid,8/16/2024,cbd massage,60.0,110,1
+Paid,8/12/2024,hot stone massage,90.0,165,1
+Paid,8/9/2024,cbd massage,60.0,110,1
+Paid,8/5/2024,cbd massage,60.0,110,1
+Cancelled,7/29/2024,cbd massage,60.0,0,1
+Cancelled,7/26/2024,cbd massage,60.0,0,1
+Cancelled,7/22/2024,cbd massage,60.0,0,1
+Paid,7/19/2024,cbd massage,60.0,110,1
+Cancelled,7/15/2024,cbd massage,60.0,0,1
+Cancelled,7/12/2024,cbd massage,60.0,0,1
+Paid,7/8/2024,cbd massage,60.0,110,1
+Paid,7/5/2024,cbd massage,60.0,110,1
+Cancelled,7/1/2024,cbd massage,60.0,0,1
+Cancelled,6/28/2024,cbd massage,60.0,0,1
+Paid,6/21/2024,cbd massage,60.0,110,1
+Cancelled,6/7/2024,cbd massage,60.0,0,1
+Paid,6/24/2024,cbd massage,60.0,110,1
+Paid,6/3/2024,cbd massage,60.0,110,1
+Paid,5/27/2024,cbd massage,60.0,110,1
+Paid,5/24/2024,cbd massage,60.0,110,1
+Paid,5/20/2024,cbd massage,60.0,110,1
+Paid,5/17/2024,cbd massage,60.0,110,1
+Paid,5/13/2024,cbd massage,60.0,110,1
+Paid,5/10/2024,cbd massage,60.0,110,1
+Paid,5/6/2024,cbd massage,60.0,110,1
+Paid,5/3/2024,cbd massage,60.0,110,1
+Paid,4/26/2024,prenatal massage,60.0,110,150
+Cancelled,5/10/2024,cbd massage,60.0,0,670
+Cancelled,5/21/2024,swedish massage,60.0,0,671
+Cancelled,4/26/2024,back & shoulder massage,30.0,0,631
+Paid,5/10/2024,swedish massage,60.0,105,581
+Paid,4/23/2024,deep tissue massage,60.0,115,649
+Paid,5/6/2024,deep tissue massage,60.0,115,23
+Cancelled,5/17/2024,deep tissue massage,60.0,0,9
+Paid,4/30/2024,swedish massage,60.0,105,592
+Paid,4/19/2024,deep tissue massage,60.0,165,73
+Paid,4/22/2024,swedish massage,60.0,105,581
+Cancelled,6/7/2024,swedish massage,60.0,0,672
+Paid,5/3/2024,cbd massage,60.0,100,215
+Paid,4/23/2024,deep tissue massage,60.0,165,673
+Cancelled,7/26/2024,swedish massage,60.0,0,83
+Paid,7/19/2024,swedish massage,60.0,105,83
+Cancelled,7/12/2024,swedish massage,60.0,0,83
+Cancelled,7/5/2024,swedish massage,60.0,0,83
+Cancelled,6/28/2024,swedish massage,60.0,0,83
+Paid,6/21/2024,swedish massage,60.0,105,83
+Cancelled,6/14/2024,swedish massage,60.0,0,83
+Cancelled,6/7/2024,swedish massage,60.0,0,83
+Paid,5/31/2024,swedish massage,60.0,105,83
+Paid,5/24/2024,swedish massage,60.0,105,83
+Paid,5/17/2024,swedish massage,60.0,105,83
+Paid,5/10/2024,swedish massage,60.0,105,83
+Paid,5/17/2024,deep tissue massage,60.0,115,674
+Cancelled,4/26/2024,cbd massage,60.0,0,675
+Paid,4/29/2024,swedish massage,60.0,145,14
+Paid,4/30/2024,deep tissue massage,60.0,165,676
+Paid,4/23/2024,swedish massage,60.0,145,671
+Paid,4/9/2024,deep tissue massage,60.0,115,677
+Paid,4/8/2024,swedish massage,60.0,145,678
+Cancelled,4/8/2024,swedish massage,60.0,0,349
+Paid,5/3/2024,deep tissue massage,60.0,115,679
+Cancelled,4/23/2024,swedish massage,60.0,0,680
+Paid,4/5/2024,swedish massage,60.0,145,588
+Paid,4/9/2024,swedish massage,60.0,105,676
+Paid,4/9/2024,deep tissue massage,60.0,115,137
+Paid,4/22/2024,deep tissue massage,60.0,115,19
+Paid,4/22/2024,swedish massage,60.0,145,68
+Cancelled,5/24/2024,cbd massage,60.0,0,681
+Paid,9/7/2024,hot stone massage,90.0,165,226
+Paid,4/9/2024,swedish massage,60.0,105,682
+Paid,4/2/2024,swedish massage,60.0,145,683
+Paid,4/2/2024,deep tissue massage,60.0,165,684
+Paid,4/8/2024,swedish massage,60.0,105,685
+Paid,4/8/2024,cbd massage,60.0,100,107
+Paid,4/19/2024,hot stone massage,90.0,165,686
+Cancelled,4/19/2024,hot stone massage,90.0,0,145
+Paid,5/7/2024,cbd massage,60.0,100,662
+Paid,4/5/2024,swedish massage,60.0,105,687
+Cancelled,4/5/2024,deep tissue massage,60.0,0,688
+Paid,5/7/2024,cbd massage,60.0,110,89
+Paid,4/5/2024,deep tissue massage,60.0,115,689
+Paid,4/19/2024,swedish massage,60.0,105,9
+Paid,3/26/2024,swedish massage,60.0,105,20
+Cancelled,4/26/2024,cbd massage,60.0,0,690
+Paid,3/22/2024,deep tissue massage,60.0,115,227
+Paid,3/25/2024,deep tissue massage,60.0,165,691
+Paid,3/25/2024,deep tissue massage,60.0,115,48
+Paid,4/2/2024,swedish massage,60.0,105,680
+Cancelled,2/23/2024,swedish massage,60.0,0,597
+Cancelled,4/1/2024,cbd massage,60.0,0,692
+Paid,3/29/2024,swedish massage,60.0,105,597
+Paid,3/29/2024,swedish massage,60.0,105,581
+Cancelled,5/6/2024,cbd massage,60.0,0,89
+Paid,5/3/2024,cbd massage,60.0,110,89
+Paid,4/30/2024,cbd massage,60.0,110,89
+Paid,5/28/2024,deep tissue massage,60.0,165,651
+Cancelled,5/7/2024,deep tissue massage,60.0,0,651
+Paid,3/19/2024,swedish massage,60.0,145,680
+Paid,5/21/2024,deep tissue massage,60.0,165,653
+Cancelled,4/29/2024,deep tissue massage,60.0,0,653
+Cancelled,4/8/2024,deep tissue massage,60.0,0,653
+Cancelled,3/18/2024,back & shoulder massage,30.0,0,268
+Paid,3/11/2024,back & shoulder massage,30.0,60,165
+Paid,3/26/2024,cbd massage,60.0,100,662
+Paid,3/18/2024,cbd massage,60.0,110,89
+Paid,3/12/2024,swedish massage,60.0,145,680
+Paid,3/12/2024,cbd massage,60.0,110,89
+Paid,4/26/2024,cbd massage,60.0,110,1
+Paid,4/19/2024,cbd massage,60.0,110,1
+Cancelled,4/29/2024,cbd massage,60.0,0,1
+Paid,4/22/2024,cbd massage,60.0,110,1
+Paid,4/8/2024,cbd massage,60.0,110,1
+Cancelled,3/26/2024,cbd massage,60.0,0,1
+Cancelled,3/19/2024,cbd massage,60.0,0,1
+Paid,4/5/2024,cbd massage,60.0,110,1
+Paid,3/11/2024,swedish massage,60.0,145,693
+Paid,3/5/2024,deep tissue massage,60.0,115,694
+Paid,3/5/2024,deep tissue massage,60.0,115,40
+Paid,3/5/2024,cbd massage,60.0,100,662
+Paid,3/25/2024,deep tissue massage,60.0,165,651
+Cancelled,3/11/2024,back & shoulder massage,30.0,0,165
+Paid,3/29/2024,cbd massage,60.0,110,695
+Cancelled,4/19/2024,swedish massage,60.0,0,696
+Cancelled,4/9/2024,swedish massage,60.0,0,696
+Paid,3/11/2024,swedish massage,60.0,145,696
+Paid,3/18/2024,hot stone massage,90.0,165,174
+Paid,3/1/2024,deep tissue massage,60.0,115,697
+Paid,3/15/2024,deep tissue massage,60.0,165,206
+Cancelled,3/11/2024,deep tissue massage,60.0,0,40
+Paid,2/27/2024,swedish massage,60.0,105,40
+Paid,3/26/2024,prenatal massage,60.0,110,221
+Paid,2/27/2024,deep tissue massage,60.0,115,698
+Paid,3/22/2024,deep tissue massage,60.0,165,39
+Paid,2/26/2024,back & shoulder massage,30.0,60,699
+Paid,2/23/2024,foot and leg therapy,30.0,75,700
+Paid,3/19/2024,deep tissue massage,60.0,165,653
+Paid,3/4/2024,cbd massage,60.0,100,701
+Paid,2/27/2024,deep tissue massage,60.0,115,124
+Cancelled,2/27/2024,back & shoulder massage,30.0,0,698
+Paid,3/5/2024,swedish massage,60.0,145,696
+Paid,3/1/2024,swedish massage,60.0,105,696
+Paid,2/27/2024,swedish massage,60.0,145,696
+Paid,2/23/2024,cbd massage,60.0,100,702
+Paid,2/26/2024,deep tissue massage,60.0,165,646
+Paid,4/1/2024,deep tissue massage,60.0,115,19
+Paid,2/26/2024,deep tissue massage,60.0,165,703
+Paid,5/6/2024,swedish massage,60.0,105,704
+Paid,2/20/2024,deep tissue massage,60.0,165,653
+Cancelled,3/1/2024,deep tissue massage,60.0,0,705
+Cancelled,2/20/2024,deep tissue massage,60.0,0,24
+Paid,3/8/2024,swedish massage,60.0,145,706
+Paid,2/23/2024,swedish massage,60.0,105,581
+Paid,2/23/2024,swedish massage,60.0,105,581
+Cancelled,3/4/2024,deep tissue massage,60.0,0,705
+Cancelled,2/27/2024,deep tissue massage,60.0,0,705
+Paid,2/13/2024,back & shoulder massage,30.0,60,191
+Cancelled,3/29/2024,cbd massage,60.0,0,1
+Paid,3/22/2024,cbd massage,60.0,110,1
+Paid,3/15/2024,cbd massage,60.0,110,1
+Paid,3/8/2024,cbd massage,60.0,110,1
+Paid,3/1/2024,cbd massage,60.0,110,1
+Paid,3/25/2024,cbd massage,60.0,110,1
+Paid,3/18/2024,cbd massage,60.0,110,1
+Paid,3/11/2024,cbd massage,60.0,110,1
+Paid,3/4/2024,cbd massage,60.0,110,1
+Paid,2/26/2024,cbd massage,60.0,110,1
+Paid,3/4/2024,hot stone massage,90.0,165,151
+Paid,2/20/2024,deep tissue massage,60.0,115,705
+Cancelled,2/12/2024,swedish massage,60.0,0,171
+Cancelled,4/5/2024,deep tissue massage,60.0,0,707
+Cancelled,2/13/2024,deep tissue massage,60.0,0,227
+Paid,3/22/2024,cbd massage,60.0,110,89
+Paid,3/15/2024,cbd massage,60.0,110,89
+Paid,3/8/2024,cbd massage,60.0,110,89
+Paid,3/1/2024,back & shoulder massage,30.0,60,24
+Cancelled,3/5/2024,swedish massage,60.0,0,91
+Paid,2/9/2024,swedish massage,60.0,105,708
+Cancelled,2/5/2024,deep tissue massage,60.0,0,707
+Cancelled,2/2/2024,swedish massage,60.0,0,203
+Paid,2/13/2024,cbd massage,60.0,110,709
+Paid,2/12/2024,deep tissue massage,60.0,115,683
+Paid,2/12/2024,deep tissue massage,60.0,165,53
+Cancelled,2/20/2024,deep tissue massage,60.0,0,171
+Paid,2/5/2024,deep tissue massage,60.0,165,710
+Paid,2/23/2024,cbd massage,60.0,110,1
+Paid,2/19/2024,cbd massage,60.0,110,1
+Paid,2/12/2024,cbd massage,60.0,110,1
+Paid,2/5/2024,cbd massage,60.0,110,1
+Paid,2/6/2024,back & shoulder massage,30.0,60,24
+Paid,2/19/2024,swedish massage,60.0,145,290
+Paid,1/29/2024,cbd massage,60.0,110,1
+Cancelled,2/6/2024,swedish massage,60.0,0,711
+Cancelled,2/6/2024,deep tissue massage,60.0,0,712
+Paid,2/9/2024,hot stone massage,90.0,165,713
+Cancelled,2/9/2024,hot stone massage,90.0,0,713
+Paid,2/16/2024,deep tissue massage,60.0,115,714
+Paid,1/23/2024,swedish massage,60.0,105,581
+Paid,1/30/2024,deep tissue massage,60.0,115,715
+Cancelled,2/5/2024,deep tissue massage,60.0,0,381
+Paid,1/29/2024,deep tissue massage,60.0,165,646
+Paid,1/26/2024,cbd massage,60.0,110,1
+Paid,1/23/2024,cbd massage,60.0,110,1
+Paid,2/16/2024,deep tissue massage,60.0,115,19
+Paid,1/30/2024,cbd massage,60.0,100,107
+Paid,1/23/2024,deep tissue massage,60.0,115,716
+Paid,1/26/2024,deep tissue massage,60.0,115,48
+Paid,1/29/2024,swedish massage,60.0,145,55
+Paid,1/19/2024,deep tissue massage,60.0,115,55
+Paid,1/30/2024,deep tissue massage,60.0,115,717
+Paid,1/26/2024,swedish massage,60.0,105,718
+Cancelled,1/26/2024,swedish massage,60.0,0,718
+Cancelled,1/26/2024,swedish massage,60.0,0,718
+Paid,1/19/2024,deep tissue massage,60.0,115,719
+Cancelled,1/29/2024,deep tissue massage,60.0,0,720
+Paid,1/15/2024,swedish massage,60.0,105,721
+Paid,1/15/2024,swedish massage,60.0,105,722
+Paid,1/23/2024,deep tissue massage,60.0,165,349
+Paid,2/16/2024,aromatherapy massage,60.0,160,723
+Paid,1/30/2024,hot stone massage,90.0,165,724
+Paid,1/15/2024,deep tissue massage,60.0,165,725
+Cancelled,1/19/2024,swedish massage,60.0,0,726
+Paid,2/19/2024,deep tissue massage,60.0,165,664
+Paid,3/19/2024,deep tissue massage,60.0,165,73
+Cancelled,4/29/2024,deep tissue massage,60.0,0,127
+Cancelled,4/1/2024,deep tissue massage,60.0,0,127
+Paid,3/4/2024,deep tissue massage,60.0,165,127
+Paid,2/5/2024,deep tissue massage,60.0,165,127
+Paid,2/6/2024,cbd massage,60.0,110,91
+Paid,1/22/2024,swedish massage,60.0,105,17
+Paid,2/6/2024,swedish massage,60.0,145,68
+Cancelled,1/12/2024,back & shoulder massage,30.0,0,22
+Cancelled,2/2/2024,swedish massage,60.0,0,353
+Cancelled,1/12/2024,swedish massage,60.0,0,727
+Paid,1/12/2024,cbd massage,60.0,110,1
+Paid,2/13/2024,swedish massage,60.0,145,579
+Paid,1/19/2024,swedish massage,60.0,105,728
+Paid,1/15/2024,swedish massage,60.0,145,337
+Paid,1/9/2024,deep tissue massage,60.0,165,664
+Paid,1/5/2024,swedish massage,60.0,105,353
+Paid,1/9/2024,deep tissue massage,60.0,165,439
+Cancelled,1/15/2024,swedish massage,60.0,0,222
+Paid,2/9/2024,cbd massage,60.0,110,89
+Paid,1/2/2024,prenatal massage,60.0,110,729
+Paid,1/2/2024,deep tissue massage,60.0,165,409
+Paid,1/5/2024,swedish massage,60.0,145,61
+Cancelled,1/26/2024,swedish massage,60.0,0,9
+Paid,1/5/2024,cbd massage,60.0,110,730
+Paid,1/8/2024,swedish massage,60.0,105,17
+Cancelled,1/22/2024,swedish massage,60.0,0,39
+Paid,1/2/2024,cbd massage,60.0,110,1
+Paid,1/19/2024,deep tissue massage,60.0,115,19
+Paid,1/22/2024,swedish massage,60.0,145,14
+Paid,1/8/2024,deep tissue massage,60.0,165,73
+Paid,1/8/2024,deep tissue massage,60.0,115,91
+Paid,2/5/2024,cbd massage,60.0,110,89
+Cancelled,1/2/2024,cbd massage,60.0,0,89
+Paid,3/29/2024,swedish massage,60.0,105,83
+Cancelled,3/22/2024,swedish massage,60.0,0,83
+Paid,3/15/2024,swedish massage,60.0,105,83
+Paid,3/8/2024,swedish massage,60.0,105,266
+Paid,3/1/2024,swedish massage,60.0,105,83
+Cancelled,2/23/2024,swedish massage,60.0,0,83
+Paid,2/16/2024,swedish massage,60.0,105,83
+Paid,2/9/2024,swedish massage,60.0,105,83
+Cancelled,2/2/2024,swedish massage,60.0,0,83
+Paid,1/26/2024,swedish massage,60.0,105,83
+Paid,1/19/2024,swedish massage,60.0,105,83
+Paid,1/12/2024,swedish massage,60.0,105,83
+Paid,1/5/2024,swedish massage,60.0,105,83
+Cancelled,1/5/2024,cbd massage,60.0,0,89
+Paid,1/8/2024,deep tissue massage,60.0,165,127
+Paid,12/29/2021,swedish massage,60.0,105,731
+Paid,12/29/2021,back & shoulder massage,30.0,60,374
+Paid,12/29/2021,swedish massage,60.0,105,732
+Cancelled,12/29/2021,swedish massage,60.0,0,732
+Paid,12/29/2021,back & shoulder massage,30.0,60,733
+Cancelled,12/29/2021,swedish massage,60.0,0,731
+Paid,12/18/2021,deep tissue massage,60.0,165,734
+No Show,12/17/2021,deep tissue massage,60.0,0,482
+Paid,12/13/2021,deep tissue massage,60.0,165,246
+Paid,12/20/2021,back & shoulder massage,30.0,60,735
+Paid,12/3/2021,deep tissue massage,60.0,115,264
+Paid,12/4/2021,deep tissue massage,60.0,115,120
+Paid,12/3/2021,swedish massage,60.0,105,364
+Paid,12/4/2021,deep tissue massage,60.0,165,556
+Paid,12/17/2021,deep tissue massage,60.0,165,203
+Paid,11/27/2021,cbd massage,60.0,100,736
+Paid,11/20/2021,deep tissue massage,60.0,165,187
+Paid,11/29/2021,back & shoulder massage,30.0,60,737
+Paid,12/10/2021,back & shoulder massage,30.0,60,470
+Paid,11/15/2021,deep tissue massage,60.0,115,738
+Paid,12/18/2021,swedish massage,60.0,105,540
+Paid,11/13/2021,deep tissue massage,60.0,115,495
+Paid,11/13/2021,deep tissue massage,60.0,165,739
+Paid,12/17/2021,deep tissue massage,60.0,115,558
+Paid,11/12/2021,back & shoulder massage,30.0,60,470
+Paid,11/27/2021,aromatherapy massage,60.0,160,151
+Paid,12/18/2021,swedish massage,60.0,105,339
+Cancelled,12/27/2021,swedish massage,60.0,0,77
+Cancelled,12/27/2021,swedish massage,60.0,0,77
+Cancelled,12/27/2021,swedish massage,60.0,0,77
+Cancelled,12/27/2021,swedish massage,60.0,0,77
+Paid,12/17/2021,deep tissue massage,60.0,165,740
+Paid,11/13/2021,deep tissue massage,60.0,115,54
+Cancelled,12/18/2021,deep tissue massage,60.0,0,294
+Paid,12/17/2021,deep tissue massage,60.0,115,48
+Cancelled,12/17/2021,swedish massage,60.0,0,741
+Paid,11/15/2021,back & shoulder massage,30.0,60,737
+Paid,11/5/2021,deep tissue massage,60.0,165,447
+Paid,12/10/2021,back & shoulder massage,30.0,60,742
+Paid,12/3/2021,deep tissue massage,60.0,115,743
+Cancelled,11/19/2021,deep tissue massage,60.0,0,54
+Paid,12/20/2021,deep tissue massage,60.0,165,361
+Cancelled,12/13/2021,deep tissue massage,60.0,0,744
+Cancelled,11/19/2021,deep tissue massage,60.0,0,745
+Paid,12/18/2021,swedish massage,60.0,105,9
+Cancelled,12/11/2021,swedish massage,60.0,0,9
+Paid,12/20/2021,deep tissue massage,60.0,165,384
+Cancelled,12/11/2021,cbd massage,60.0,0,1
+Paid,11/19/2021,cbd massage,60.0,110,1
+Cancelled,12/13/2021,swedish massage,60.0,0,327
+Paid,11/1/2021,aromatherapy massage,60.0,160,746
+Paid,12/6/2021,deep tissue massage,60.0,165,310
+Paid,12/10/2021,cbd massage,60.0,100,747
+Cancelled,11/1/2021,hot stone massage,90.0,0,748
+Paid,10/30/2021,deep tissue massage,60.0,165,749
+Cancelled,10/25/2021,deep tissue massage,60.0,0,749
+Paid,12/6/2021,swedish massage,60.0,145,68
+Paid,11/5/2021,back & shoulder massage,30.0,60,68
+Cancelled,11/22/2021,swedish massage,60.0,0,68
+Paid,12/3/2021,swedish massage,60.0,145,381
+Paid,12/10/2021,back & shoulder massage,30.0,60,509
+Paid,11/5/2021,back & shoulder massage,30.0,60,737
+Paid,11/5/2021,swedish massage,60.0,105,741
+Paid,10/22/2021,deep tissue massage,60.0,115,750
+Paid,10/23/2021,swedish massage,60.0,105,751
+Paid,10/22/2021,deep tissue massage,60.0,115,436
+Paid,10/23/2021,back & shoulder massage,30.0,60,68
+Paid,12/13/2021,deep tissue massage,60.0,115,198
+Cancelled,12/17/2021,deep tissue massage,60.0,0,198
+Cancelled,12/4/2021,aromatherapy massage,60.0,0,387
+Paid,11/29/2021,deep tissue massage,60.0,165,380
+Paid,11/29/2021,deep tissue massage,60.0,165,434
+Paid,11/1/2021,deep tissue massage,60.0,115,303
+Paid,11/22/2021,deep tissue massage,60.0,115,752
+Paid,10/18/2021,swedish massage,60.0,145,215
+Paid,10/18/2021,back & shoulder massage,30.0,60,303
+Cancelled,11/19/2021,swedish massage,60.0,0,150
+Paid,11/19/2021,deep tissue massage,60.0,165,14
+Paid,11/15/2021,deep tissue massage,60.0,115,550
+Cancelled,10/22/2021,deep tissue massage,60.0,0,54
+Paid,11/6/2021,deep tissue massage,60.0,115,294
+Cancelled,10/18/2021,back & shoulder massage,30.0,0,203
+Paid,11/22/2021,deep tissue massage,60.0,165,203
+Paid,10/16/2021,cbd massage,60.0,110,753
+Paid,10/16/2021,back & shoulder massage,30.0,60,303
+No Show,12/11/2021,deep tissue massage,60.0,0,72
+Paid,10/9/2021,swedish massage,60.0,105,9
+Cancelled,12/18/2021,deep tissue massage,60.0,0,745
+Cancelled,12/4/2021,deep tissue massage,60.0,0,745
+Cancelled,10/25/2021,deep tissue massage,60.0,0,303
+Cancelled,11/15/2021,foot and leg therapy,30.0,0,754
+Paid,11/12/2021,aromatherapy massage,60.0,160,402
+Paid,10/18/2021,swedish massage,60.0,145,514
+Paid,12/10/2021,back & shoulder massage,30.0,60,755
+Paid,12/10/2021,back & shoulder massage,30.0,60,755
+Cancelled,12/10/2021,back & shoulder massage,30.0,0,755
+Paid,11/27/2021,deep tissue massage,60.0,165,120
+Paid,10/25/2021,deep tissue massage,60.0,115,532
+Cancelled,11/5/2021,deep tissue massage,60.0,0,131
+Cancelled,11/5/2021,deep tissue massage,60.0,0,131
+Paid,10/4/2021,deep tissue massage,60.0,165,131
+Paid,11/22/2021,swedish massage,60.0,145,756
+Paid,10/22/2021,swedish massage,60.0,105,381
+Cancelled,10/1/2021,swedish massage,60.0,0,381
+Cancelled,10/1/2021,swedish massage,60.0,0,381
+Cancelled,11/6/2021,swedish massage,60.0,0,757
+Cancelled,11/8/2021,swedish massage,60.0,0,146
+Paid,11/20/2021,deep tissue massage,60.0,115,553
+Paid,11/15/2021,deep tissue massage,60.0,115,553
+Paid,10/29/2021,cbd massage,60.0,110,1
+Cancelled,10/29/2021,deep tissue massage,60.0,0,145
+Paid,12/4/2021,swedish massage,60.0,105,758
+Cancelled,10/25/2021,swedish massage,60.0,0,759
+Cancelled,10/11/2021,deep tissue massage,60.0,0,760
+Cancelled,11/27/2021,swedish massage,60.0,0,9
+Paid,11/19/2021,swedish massage,60.0,105,9
+Paid,11/12/2021,swedish massage,60.0,105,9
+Paid,11/5/2021,swedish massage,60.0,105,9
+Paid,10/29/2021,swedish massage,60.0,105,9
+Cancelled,11/27/2021,hot stone massage,90.0,0,474
+Paid,12/6/2021,deep tissue massage,60.0,165,99
+Cancelled,10/15/2021,back & shoulder massage,30.0,0,761
+Paid,10/15/2021,swedish massage,60.0,145,150
+Cancelled,11/12/2021,cbd massage,60.0,0,762
+Paid,11/12/2021,cbd massage,60.0,100,701
+Cancelled,11/5/2021,hot stone massage,90.0,0,701
+Paid,12/10/2021,foot and leg therapy,30.0,75,763
+Paid,12/10/2021,swedish massage,60.0,105,763
+Cancelled,12/10/2021,swedish massage,60.0,0,763
+Cancelled,12/10/2021,back & shoulder massage,30.0,0,763
+Cancelled,11/13/2021,swedish massage,60.0,0,337
+Paid,11/1/2021,deep tissue massage,60.0,165,361
+Paid,10/30/2021,deep tissue massage,60.0,165,744
+Paid,9/27/2021,back & shoulder massage,30.0,60,529
+Paid,9/25/2021,back & shoulder massage,30.0,60,764
+Cancelled,10/22/2021,swedish massage,60.0,0,523
+Paid,10/8/2021,cbd massage,60.0,100,89
+Paid,11/29/2021,swedish massage,60.0,145,58
+Cancelled,10/18/2021,deep tissue massage,60.0,0,310
+Cancelled,11/6/2021,deep tissue massage,60.0,0,765
+Paid,10/22/2021,deep tissue massage,60.0,165,434
+Cancelled,10/25/2021,deep tissue massage,60.0,0,248
+Paid,11/20/2021,deep tissue massage,60.0,165,554
+Paid,11/8/2021,deep tissue massage,60.0,115,436
+Cancelled,11/1/2021,deep tissue massage,60.0,0,436
+Paid,10/29/2021,deep tissue massage,60.0,165,436
+Paid,10/23/2021,cbd massage,60.0,100,494
+Cancelled,10/15/2021,deep tissue massage,60.0,0,72
+Cancelled,10/22/2021,swedish massage,60.0,0,766
+Paid,10/22/2021,deep tissue massage,60.0,115,435
+Paid,9/17/2021,cbd massage,60.0,100,447
+Paid,10/2/2021,deep tissue massage,60.0,165,187
+Paid,10/15/2021,deep tissue massage,60.0,115,266
+Paid,9/17/2021,deep tissue massage,60.0,165,767
+Paid,9/17/2021,back & shoulder massage,30.0,60,768
+Paid,10/23/2021,swedish massage,60.0,145,10
+,10/11/2021,deep tissue massage,60.0,165,769
+Paid,9/25/2021,swedish massage,60.0,105,770
+Cancelled,10/22/2021,swedish massage,60.0,0,771
+Paid,10/15/2021,swedish massage,60.0,145,14
+Paid,10/8/2021,foot and leg therapy,30.0,75,754
+Cancelled,10/11/2021,deep tissue massage,60.0,0,772
+Paid,12/11/2021,swedish massage,60.0,105,420
+No Show,11/27/2021,swedish massage,60.0,0,420
+Cancelled,11/13/2021,swedish massage,60.0,0,420
+Paid,10/30/2021,swedish massage,60.0,105,420
+Paid,10/16/2021,swedish massage,60.0,105,420
+Paid,12/4/2021,deep tissue massage,60.0,165,409
+Paid,11/6/2021,deep tissue massage,60.0,165,409
+Paid,10/29/2021,deep tissue massage,60.0,115,384
+Paid,10/4/2021,deep tissue massage,60.0,165,131
+Paid,9/3/2021,foot and leg therapy,30.0,75,131
+Cancelled,12/3/2021,swedish massage,60.0,0,773
+Cancelled,12/18/2021,swedish massage,60.0,0,271
+No Show,12/20/2021,swedish massage,60.0,0,271
+Cancelled,11/12/2021,swedish massage,60.0,0,271
+Paid,10/8/2021,swedish massage,60.0,145,774
+Cancelled,9/25/2021,cbd massage,60.0,0,775
+Cancelled,10/16/2021,deep tissue massage,60.0,0,765
+Paid,10/1/2021,deep tissue massage,60.0,115,553
+Cancelled,9/25/2021,back & shoulder massage,30.0,0,553
+Cancelled,11/6/2021,deep tissue massage,60.0,0,145
+Paid,11/6/2021,deep tissue massage,60.0,165,776
+Cancelled,10/11/2021,deep tissue massage,60.0,0,229
+Paid,9/6/2021,foot and leg therapy,30.0,75,754
+Cancelled,10/30/2021,swedish massage,60.0,0,777
+Paid,8/30/2021,cbd massage,60.0,100,778
+Paid,11/19/2021,deep tissue massage,60.0,165,55
+Paid,10/4/2021,deep tissue massage,60.0,165,120
+Cancelled,8/30/2021,deep tissue massage,60.0,0,120
+Paid,8/27/2021,deep tissue massage,60.0,115,779
+Cancelled,9/17/2021,swedish massage,60.0,0,364
+Paid,11/8/2021,aromatherapy massage,60.0,160,160
+Paid,10/1/2021,cbd massage,60.0,110,1
+Paid,9/27/2021,swedish massage,60.0,105,780
+Paid,10/8/2021,deep tissue massage,60.0,165,781
+Paid,10/18/2021,swedish massage,60.0,105,477
+Paid,10/1/2021,deep tissue massage,60.0,115,477
+Paid,9/24/2021,hot stone massage,90.0,165,160
+Paid,9/24/2021,swedish massage,60.0,145,782
+Paid,9/25/2021,swedish massage,60.0,145,337
+Paid,10/15/2021,swedish massage,60.0,145,783
+Paid,9/18/2021,swedish massage,60.0,105,178
+Cancelled,10/2/2021,deep tissue massage,60.0,0,187
+Paid,10/9/2021,prenatal massage,60.0,110,784
+Cancelled,9/17/2021,deep tissue massage,60.0,0,54
+Cancelled,9/17/2021,swedish massage,60.0,0,9
+Paid,10/9/2021,deep tissue massage,60.0,165,765
+Cancelled,9/25/2021,deep tissue massage,60.0,0,765
+Paid,8/30/2021,foot and leg therapy,30.0,75,754
+Paid,8/20/2021,foot and leg therapy,30.0,75,754
+Paid,8/21/2021,swedish massage,60.0,145,785
+Cancelled,9/25/2021,deep tissue massage,60.0,0,765
+Paid,9/20/2021,deep tissue massage,60.0,115,248
+Paid,8/23/2021,deep tissue massage,60.0,165,786
+Paid,9/3/2021,back & shoulder massage,30.0,60,787
+Paid,9/16/2021,deep tissue massage,60.0,165,294
+Paid,8/19/2021,deep tissue massage,60.0,165,788
+Paid,9/25/2021,deep tissue massage,60.0,165,418
+Paid,8/16/2021,deep tissue massage,60.0,115,789
+Cancelled,10/22/2021,deep tissue massage,60.0,0,186
+Paid,10/1/2021,swedish massage,60.0,105,381
+Paid,9/24/2021,swedish massage,60.0,145,361
+Paid,9/20/2021,deep tissue massage,60.0,165,24
+Cancelled,8/20/2021,back & shoulder massage,30.0,0,145
+Cancelled,9/24/2021,deep tissue massage,60.0,0,779
+Paid,8/12/2021,back & shoulder massage,30.0,60,790
+Paid,8/13/2021,back & shoulder massage,30.0,60,787
+Paid,9/20/2021,deep tissue massage,60.0,165,246
+Paid,8/9/2021,deep tissue massage,60.0,165,791
+Paid,10/16/2021,swedish massage,60.0,145,792
+Paid,10/29/2021,prenatal massage,60.0,110,146
+Paid,10/1/2021,prenatal massage,60.0,110,146
+Cancelled,9/17/2021,deep tissue massage,60.0,0,439
+Cancelled,8/6/2021,swedish massage,60.0,0,793
+Paid,9/16/2021,deep tissue massage,60.0,115,794
+Paid,9/17/2021,deep tissue massage,60.0,165,435
+Paid,9/6/2021,deep tissue massage,60.0,115,772
+Paid,8/28/2021,swedish massage,60.0,105,339
+Paid,8/26/2021,swedish massage,60.0,105,364
+Paid,9/24/2021,aromatherapy massage,60.0,160,795
+Cancelled,8/13/2021,foot and leg therapy,30.0,0,796
+Paid,8/6/2021,swedish massage,60.0,145,797
+Paid,9/6/2021,swedish massage,60.0,105,794
+Paid,8/23/2021,back & shoulder massage,30.0,60,494
+Cancelled,8/6/2021,aromatherapy massage,60.0,0,798
+Paid,9/18/2021,deep tissue massage,60.0,115,799
+Paid,8/7/2021,back & shoulder massage,30.0,60,800
+Paid,9/6/2021,deep tissue massage,60.0,165,11
+Cancelled,10/11/2021,swedish massage,60.0,0,801
+Cancelled,9/27/2021,swedish massage,60.0,0,801
+Cancelled,9/16/2021,swedish massage,60.0,0,801
+Paid,8/2/2021,deep tissue massage,60.0,165,11
+Paid,8/6/2021,deep tissue massage,60.0,115,745
+Paid,10/2/2021,deep tissue massage,60.0,165,409
+Paid,9/18/2021,swedish massage,60.0,105,470
+Paid,8/26/2021,swedish massage,60.0,105,802
+Cancelled,8/6/2021,deep tissue massage,60.0,0,794
+No Show,9/3/2021,deep tissue massage,60.0,0,131
+Paid,9/20/2021,deep tissue massage,60.0,165,434
+Cancelled,9/6/2021,prenatal massage,60.0,0,476
+Paid,8/27/2021,deep tissue massage,60.0,165,131
+Paid,9/3/2021,deep tissue massage,60.0,115,399
+Cancelled,8/7/2021,back & shoulder massage,30.0,0,11
+Paid,10/30/2021,deep tissue massage,60.0,115,745
+Paid,10/9/2021,deep tissue massage,60.0,115,745
+Paid,9/18/2021,deep tissue massage,60.0,115,745
+Paid,8/27/2021,deep tissue massage,60.0,115,745
+Paid,8/19/2021,swedish massage,60.0,145,803
+Cancelled,8/19/2021,deep tissue massage,60.0,0,788
+Paid,8/12/2021,deep tissue massage,60.0,115,804
+Cancelled,8/27/2021,cbd massage,60.0,0,805
+Paid,7/29/2021,back & shoulder massage,30.0,60,805
+Cancelled,8/20/2021,prenatal massage,60.0,0,806
+Paid,9/3/2021,aromatherapy massage,60.0,160,463
+Paid,8/13/2021,swedish massage,60.0,105,381
+Cancelled,8/13/2021,swedish massage,60.0,0,559
+Cancelled,9/18/2021,swedish massage,60.0,0,807
+Cancelled,8/30/2021,swedish massage,60.0,0,808
+Cancelled,7/26/2021,back & shoulder massage,30.0,0,809
+Paid,9/4/2021,swedish massage,60.0,105,420
+Paid,9/18/2021,swedish massage,60.0,105,48
+Cancelled,8/16/2021,deep tissue massage,60.0,0,54
+Cancelled,7/23/2021,back & shoulder massage,30.0,0,145
+Paid,7/24/2021,swedish massage,60.0,105,420
+Paid,8/20/2021,aromatherapy massage,60.0,160,380
+Cancelled,8/16/2021,cbd massage,60.0,0,810
+Paid,9/16/2021,swedish massage,60.0,145,811
+Paid,8/2/2021,deep tissue massage,60.0,165,812
+Cancelled,7/22/2021,back & shoulder massage,30.0,0,145
+Paid,7/22/2021,back & shoulder massage,30.0,60,813
+Paid,7/22/2021,deep tissue massage,60.0,115,814
+Paid,7/22/2021,deep tissue massage,60.0,165,815
+Paid,8/20/2021,deep tissue massage,60.0,165,816
+Paid,8/21/2021,prenatal massage,60.0,110,784
+Paid,7/24/2021,deep tissue massage,60.0,115,817
+Paid,8/20/2021,deep tissue massage,60.0,165,187
+Paid,9/4/2021,deep tissue massage,60.0,165,187
+Paid,8/30/2021,deep tissue massage,60.0,165,229
+Paid,8/16/2021,deep tissue massage,60.0,165,229
+Paid,8/6/2021,deep tissue massage,60.0,115,794
+Cancelled,7/24/2021,cbd massage,60.0,0,818
+Paid,8/21/2021,swedish massage,60.0,105,9
+Paid,9/3/2021,deep tissue massage,60.0,115,384
+Paid,7/30/2021,deep tissue massage,60.0,165,814
+Paid,8/26/2021,cbd body knead,,0,280
+Paid,7/29/2021,cbd massage,60.0,100,582
+Paid,8/21/2021,swedish massage,90.0,0,178
+Paid,8/7/2021,deep tissue massage,60.0,165,819
+Paid,9/4/2021,cbd massage,60.0,100,820
+Paid,8/14/2021,swedish massage,60.0,145,821
+Cancelled,11/25/2021,swedish massage,60.0,0,822
+Paid,8/19/2021,swedish massage,60.0,145,822
+Paid,8/5/2021,deep tissue massage,60.0,165,435
+Paid,7/23/2021,deep tissue massage,60.0,165,477
+Cancelled,8/27/2021,swedish massage,90.0,0,355
+Paid,7/31/2021,deep tissue massage,60.0,165,745
+Paid,8/16/2021,swedish massage,60.0,105,823
+Paid,8/27/2021,deep tissue massage,90.0,0,87
+Paid,8/12/2021,swedish massage,90.0,0,801
+Paid,7/12/2021,deep tissue massage,60.0,165,782
+Cancelled,11/18/2021,deep tissue massage,90.0,0,198
+Cancelled,10/21/2021,deep tissue massage,90.0,0,198
+Paid,7/22/2021,deep tissue massage,60.0,165,198
+Paid,7/16/2021,cbd massage,60.0,100,351
+Paid,7/29/2021,deep tissue massage,90.0,0,434
+Cancelled,7/15/2021,back & shoulder massage,30.0,0,824
+Paid,7/23/2021,deep tissue massage,60.0,165,825
+Cancelled,8/21/2021,swedish massage,90.0,0,771
+Paid,9/17/2021,deep tissue massage,90.0,0,198
+Paid,8/26/2021,deep tissue massage,60.0,165,198
+Cancelled,8/26/2021,deep tissue massage,90.0,0,826
+Paid,8/12/2021,deep tissue massage,90.0,0,826
+Cancelled,8/6/2021,deep tissue massage,90.0,0,198
+Paid,8/19/2021,swedish massage,60.0,145,827
+Paid,8/2/2021,deep tissue massage,60.0,165,54
+Paid,8/5/2021,swedish massage,60.0,145,364
+Paid,8/2/2021,swedish massage,60.0,145,828
+Paid,7/12/2021,deep tissue massage,60.0,165,829
+Paid,8/6/2021,deep tissue massage,60.0,165,169
+Paid,7/10/2021,deep tissue massage,60.0,165,826
+Paid,8/5/2021,deep tissue massage,60.0,165,772
+Paid,8/13/2021,deep tissue massage,90.0,0,186
+Cancelled,7/8/2021,swedish massage,60.0,0,145
+Paid,7/19/2021,back & shoulder massage,30.0,60,830
+Paid,8/5/2021,deep tissue massage,90.0,0,831
+Paid,7/30/2021,deep tissue massage,60.0,165,794
+Paid,8/12/2021,prenatal massage,60.0,110,832
+Cancelled,8/24/2021,prenatal massage,60.0,0,832
+Paid,7/15/2021,swedish massage,90.0,0,143
+Cancelled,8/2/2021,deep tissue massage,90.0,0,815
+Paid,7/31/2021,swedish massage,60.0,145,833
+Paid,8/28/2021,hot stone massage,90.0,165,834
+Paid,8/28/2021,swedish massage,60.0,145,834
+Cancelled,8/9/2021,swedish massage,60.0,0,98
+Paid,8/14/2021,swedish massage,90.0,0,355
+Paid,7/9/2021,back & shoulder massage,30.0,60,835
+Cancelled,7/29/2021,swedish massage,90.0,0,771
+Paid,9/4/2021,swedish massage,90.0,0,409
+Cancelled,7/8/2021,back & shoulder massage,30.0,0,836
+Paid,7/5/2021,swedish massage,60.0,145,442
+Paid,7/24/2021,swedish massage,60.0,145,48
+Cancelled,7/24/2021,cbd body knead,,0,216
+Cancelled,7/12/2021,back & shoulder massage,30.0,0,830
+Cancelled,7/16/2021,back & shoulder massage,30.0,0,830
+Paid,8/5/2021,back & shoulder massage,30.0,60,830
+Paid,7/9/2021,back & shoulder massage,30.0,60,837
+Paid,8/13/2021,swedish massage,60.0,145,838
+Cancelled,7/23/2021,deep tissue massage,60.0,0,145
+Paid,7/8/2021,foot and leg therapy,30.0,75,839
+Paid,8/9/2021,swedish massage,90.0,0,840
+Paid,7/5/2021,swedish massage,60.0,145,794
+Cancelled,7/22/2021,swedish massage,90.0,0,841
+Cancelled,10/25/2021,deep tissue massage,90.0,0,99
+Paid,9/27/2021,deep tissue massage,90.0,0,99
+Paid,8/23/2021,deep tissue massage,90.0,0,99
+Paid,7/26/2021,deep tissue massage,90.0,0,99
+Paid,8/13/2021,deep tissue massage,90.0,0,842
+Paid,7/12/2021,swedish massage,60.0,145,801
+Paid,7/30/2021,aromatherapy massage,60.0,160,843
+Paid,7/15/2021,swedish massage,60.0,145,844
+Cancelled,8/23/2021,deep tissue massage,90.0,0,845
+Paid,8/23/2021,deep tissue massage,90.0,0,782
+Paid,8/9/2021,deep tissue massage,90.0,0,782
+Paid,7/26/2021,deep tissue massage,90.0,0,845
+Paid,7/26/2021,deep tissue massage,90.0,0,782
+Cancelled,7/1/2021,back & shoulder massage,30.0,0,846
+Paid,7/23/2021,hot stone massage,90.0,165,847
+Paid,6/28/2021,swedish massage,60.0,145,848
+Paid,7/1/2021,swedish massage,60.0,145,849
+Paid,7/19/2021,deep tissue massage,90.0,0,229
+Cancelled,7/15/2021,swedish massage,60.0,0,143
+Paid,7/19/2021,swedish massage,90.0,0,483
+Cancelled,7/1/2021,swedish massage,60.0,0,828
+Paid,6/25/2021,swedish massage,90.0,0,850
+Paid,8/14/2021,deep tissue massage,90.0,0,851
+Paid,8/14/2021,back & shoulder massage,30.0,60,851
+Cancelled,8/2/2021,aromatherapy massage,60.0,0,802
+Cancelled,7/5/2021,deep tissue massage,60.0,0,187
+Paid,6/25/2021,back & shoulder massage,30.0,60,846
+Paid,7/22/2021,swedish massage,60.0,145,852
+Paid,6/21/2021,deep tissue massage,60.0,165,54
+Paid,7/19/2021,deep tissue massage,90.0,0,853
+Paid,7/29/2021,deep tissue massage,60.0,165,131
+Paid,7/16/2021,back & shoulder massage,30.0,60,271
+Paid,7/24/2021,deep tissue massage,60.0,165,854
+Paid,7/24/2021,deep tissue massage,60.0,165,854
+Paid,6/19/2021,back & shoulder massage,30.0,60,271
+Cancelled,7/1/2021,deep tissue massage,60.0,0,855
+Paid,8/28/2021,swedish massage,60.0,145,856
+Paid,7/10/2021,deep tissue massage,90.0,0,296
+Paid,7/5/2021,hot stone massage,90.0,165,857
+Paid,7/8/2021,deep tissue massage,60.0,165,532
+Paid,7/15/2021,swedish massage,60.0,145,289
+Paid,6/19/2021,back & shoulder massage,30.0,60,289
+Paid,7/9/2021,deep tissue massage,90.0,0,72
+Paid,6/17/2021,cbd body knead,,0,858
+Paid,7/16/2021,swedish massage,60.0,145,859
+Paid,7/5/2021,deep tissue massage,60.0,165,860
+Cancelled,7/1/2021,deep tissue massage,60.0,0,861
+Cancelled,6/25/2021,swedish massage,60.0,0,271
+Cancelled,7/12/2021,deep tissue massage,60.0,0,54
+Paid,7/2/2021,hot stone massage,90.0,165,862
+Paid,7/2/2021,swedish massage,90.0,0,863
+Paid,6/24/2021,deep tissue massage,60.0,165,864
+Cancelled,6/26/2021,swedish massage,60.0,0,844
+Paid,7/3/2021,cbd body knead,,0,126
+Paid,6/18/2021,deep tissue massage,60.0,165,865
+Paid,7/9/2021,deep tissue massage,60.0,165,169
+Paid,7/9/2021,swedish massage,60.0,145,364
+Paid,6/13/2021,back & shoulder massage,30.0,60,768
+Paid,6/13/2021,cbd massage,60.0,100,747
+Paid,6/28/2021,deep tissue massage,90.0,0,99
+Cancelled,7/15/2021,swedish massage,60.0,0,866
+Paid,6/24/2021,deep tissue massage,60.0,165,867
+Paid,6/27/2021,deep tissue massage,90.0,0,187
+Paid,6/27/2021,swedish massage,90.0,0,868
+Paid,6/26/2021,deep tissue massage,90.0,0,782
+Paid,7/12/2021,deep tissue massage,90.0,0,845
+Paid,6/13/2021,cbd body knead,,0,869
+Paid,7/16/2021,deep tissue massage,90.0,0,870
+Paid,7/23/2021,prenatal massage,60.0,110,783
+Paid,7/23/2021,swedish massage,60.0,145,783
+Cancelled,7/23/2021,prenatal massage,60.0,0,145
+Paid,6/27/2021,swedish massage,60.0,145,871
+Paid,7/30/2021,swedish massage,90.0,0,554
+Paid,6/20/2021,deep tissue massage,90.0,0,872
+Paid,6/24/2021,deep tissue massage,90.0,0,229
+Paid,6/12/2021,back & shoulder massage,30.0,60,873
+Cancelled,6/18/2021,deep tissue massage,60.0,0,282
+Paid,7/31/2021,deep tissue massage,90.0,0,409
+Paid,6/28/2021,swedish massage,90.0,0,801
+Paid,7/15/2021,deep tissue massage,90.0,0,874
+Paid,6/14/2021,deep tissue massage,60.0,165,875
+Paid,6/7/2021,deep tissue massage,60.0,165,876
+Paid,7/10/2021,swedish massage,60.0,145,877
+Paid,6/20/2021,deep tissue massage,90.0,0,853
+Paid,6/6/2021,cbd massage,60.0,100,878
+Paid,6/11/2021,deep tissue massage,60.0,165,879
+Paid,6/24/2021,swedish massage,90.0,0,880
+Paid,6/10/2021,swedish massage,90.0,0,881
+Cancelled,6/10/2021,swedish massage,90.0,0,882
+Paid,6/6/2021,swedish massage,90.0,0,408
+Paid,7/29/2021,swedish massage,60.0,145,822
+Cancelled,6/13/2021,swedish massage,60.0,0,883
+Cancelled,6/21/2021,swedish massage,90.0,0,145
+Paid,7/3/2021,swedish massage,90.0,0,771
+Paid,6/12/2021,deep tissue massage,60.0,165,884
+Paid,6/14/2021,swedish massage,60.0,145,218
+Paid,6/10/2021,swedish massage,60.0,145,885
+Paid,6/21/2021,deep tissue massage,60.0,165,264
+Paid,6/12/2021,deep tissue massage,90.0,0,765
+Paid,6/11/2021,swedish massage,60.0,145,886
+Paid,6/19/2021,swedish massage,90.0,0,887
+Paid,7/30/2021,swedish massage,60.0,145,470
+Paid,6/20/2021,deep tissue massage,90.0,0,888
+Cancelled,6/28/2021,cbd body knead,,0,749
+Paid,6/7/2021,deep tissue massage,60.0,165,889
+Cancelled,6/25/2021,deep tissue massage,90.0,0,890
+Paid,5/29/2021,deep tissue massage,60.0,165,891
+Cancelled,6/10/2021,aromatherapy massage,60.0,0,892
+Paid,6/4/2021,deep tissue massage,60.0,165,875
+Paid,6/17/2021,deep tissue massage,90.0,0,804
+Cancelled,6/21/2021,swedish massage,90.0,0,178
+Paid,6/17/2021,deep tissue massage,90.0,0,120
+Paid,6/21/2021,back & shoulder massage,30.0,60,508
+Cancelled,7/12/2021,swedish massage,60.0,0,822
+Paid,6/14/2021,swedish massage,60.0,145,822
+Cancelled,6/7/2021,deep tissue massage,60.0,0,54
+Paid,6/3/2021,back & shoulder massage,30.0,60,893
+Paid,5/28/2021,deep tissue massage,60.0,165,864
+Paid,6/7/2021,deep tissue massage,90.0,0,894
+Paid,7/8/2021,deep tissue massage,60.0,165,772
+Paid,5/24/2021,swedish massage,60.0,145,895
+Paid,6/4/2021,swedish massage,60.0,145,896
+Paid,5/27/2021,deep tissue massage,60.0,165,200
+Paid,5/31/2021,swedish massage,60.0,145,897
+Paid,5/31/2021,swedish massage,60.0,145,898
+Paid,5/31/2021,deep tissue massage,60.0,165,266
+Paid,5/22/2021,back & shoulder massage,30.0,60,200
+Paid,5/22/2021,deep tissue massage,90.0,0,899
+Paid,6/19/2021,swedish massage,60.0,145,900
+Paid,6/6/2021,swedish massage,60.0,145,901
+Cancelled,6/6/2021,swedish massage,60.0,0,902
+Paid,7/16/2021,deep tissue massage,60.0,165,384
+Paid,5/23/2021,swedish massage,90.0,0,903
+Cancelled,5/30/2021,deep tissue massage,60.0,0,296
+Paid,5/30/2021,swedish massage,90.0,0,904
+Paid,6/13/2021,deep tissue massage,60.0,165,905
+Paid,5/20/2021,deep tissue massage,90.0,0,906
+Paid,8/7/2021,swedish massage,60.0,145,907
+Paid,8/7/2021,swedish massage,60.0,145,907
+Paid,6/3/2021,deep tissue massage,90.0,0,908
+Cancelled,6/6/2021,cbd body knead,,0,909
+Paid,5/30/2021,swedish massage,90.0,0,910
+Paid,6/4/2021,swedish massage,90.0,0,801
+Paid,5/29/2021,swedish massage,60.0,145,470
+Paid,6/13/2021,cbd massage,60.0,100,474
+Paid,5/28/2021,swedish massage,90.0,0,911
+Paid,5/21/2021,back & shoulder massage,30.0,60,912
+Paid,5/27/2021,swedish massage,90.0,0,913
+Paid,5/15/2021,deep tissue massage,60.0,165,477
+Paid,5/27/2021,swedish massage,90.0,0,914
+Paid,6/7/2021,swedish massage,90.0,0,554
+Cancelled,6/17/2021,deep tissue massage,90.0,0,831
+Paid,7/1/2021,deep tissue massage,60.0,165,477
+Paid,6/17/2021,deep tissue massage,60.0,165,477
+Paid,6/3/2021,deep tissue massage,60.0,165,477
+Paid,5/24/2021,deep tissue massage,60.0,165,477
+Cancelled,6/4/2021,deep tissue massage,60.0,0,397
+Cancelled,5/23/2021,swedish massage,90.0,0,789
+Paid,6/12/2021,deep tissue massage,60.0,165,169
+Paid,5/13/2021,deep tissue massage,60.0,165,915
+Paid,7/31/2021,swedish massage,60.0,145,916
+Cancelled,5/23/2021,swedish massage,90.0,0,917
+Paid,5/24/2021,deep tissue massage,90.0,0,918
+Cancelled,7/2/2021,swedish massage,90.0,0,919
+Cancelled,6/25/2021,swedish massage,90.0,0,145
+Cancelled,7/1/2021,swedish massage,90.0,0,145
+Cancelled,7/1/2021,total detox massage and wrap,,0,145
+Paid,5/15/2021,hot stone massage,90.0,165,563
+Paid,5/24/2021,deep tissue massage,60.0,165,198
+Paid,5/20/2021,swedish massage,90.0,0,480
+Paid,5/29/2021,deep tissue massage,60.0,165,920
+Paid,7/3/2021,deep tissue massage,90.0,0,409
+Paid,6/6/2021,deep tissue massage,90.0,0,409
+Paid,5/16/2021,deep tissue massage,90.0,0,535
+Cancelled,5/13/2021,deep tissue massage,60.0,0,921
+Paid,6/25/2021,hot stone massage,90.0,165,922
+Paid,5/22/2021,cbd body knead,,0,804
+Paid,5/10/2021,deep tissue massage,60.0,165,923
+Paid,5/8/2021,deep tissue massage,90.0,0,924
+Cancelled,5/8/2021,deep tissue massage,60.0,0,925
+Paid,5/10/2021,deep tissue massage,60.0,165,54
+Paid,5/17/2021,deep tissue massage,60.0,165,926
+Paid,7/1/2021,deep tissue massage,60.0,165,926
+Paid,5/22/2021,deep tissue massage,60.0,165,533
+Cancelled,5/22/2021,deep tissue massage,90.0,0,533
+Paid,6/18/2021,deep tissue massage,90.0,0,198
+Paid,5/10/2021,deep tissue massage,60.0,165,198
+Paid,6/26/2021,aromatherapy massage,60.0,160,927
+Paid,5/17/2021,swedish massage,60.0,145,928
+Paid,5/29/2021,swedish massage,60.0,145,929
+Paid,5/13/2021,swedish massage,60.0,145,436
+Paid,6/18/2021,swedish massage,60.0,145,930
+Cancelled,5/22/2021,swedish massage,60.0,0,931
+Paid,5/14/2021,deep tissue massage,60.0,165,932
+Paid,6/11/2021,deep tissue massage,90.0,0,87
+Paid,5/2/2021,back & shoulder massage,30.0,60,933
+Cancelled,5/22/2021,back & shoulder massage,30.0,0,934
+Paid,5/2/2021,deep tissue massage,60.0,165,935
+Paid,5/2/2021,swedish massage,90.0,0,936
+Paid,6/11/2021,swedish massage,60.0,145,364
+Paid,5/7/2021,deep tissue massage,90.0,0,937
+Paid,5/7/2021,deep tissue massage,90.0,0,791
+Paid,5/10/2021,cbd massage,60.0,100,91
+Paid,5/3/2021,deep tissue massage,90.0,0,482
+Cancelled,4/30/2021,deep tissue massage,60.0,0,938
+Cancelled,5/14/2021,cbd massage,60.0,0,91
+Paid,5/9/2021,deep tissue massage,90.0,0,939
+Paid,4/29/2021,deep tissue massage,60.0,165,482
+Cancelled,5/20/2021,swedish massage,90.0,0,940
+Paid,5/21/2021,swedish massage,90.0,0,941
+Paid,5/21/2021,swedish massage,60.0,145,900
+Cancelled,4/30/2021,deep tissue massage,60.0,0,70
+Paid,6/10/2021,deep tissue massage,90.0,0,942
+Paid,5/9/2021,aromatherapy massage,60.0,160,167
+Paid,4/29/2021,deep tissue massage,60.0,165,447
+Paid,4/26/2021,back & shoulder massage,30.0,60,447
+Cancelled,5/3/2021,swedish massage,90.0,0,943
+Paid,5/13/2021,deep tissue massage,60.0,165,831
+Cancelled,6/10/2021,swedish massage,60.0,0,944
+Paid,5/3/2021,swedish massage,60.0,145,945
+Paid,5/9/2021,hot stone massage,90.0,165,911
+Paid,4/26/2021,deep tissue massage,60.0,165,879
+Paid,4/30/2021,swedish massage,60.0,145,946
+Cancelled,5/15/2021,back & shoulder massage,30.0,0,947
+Paid,6/3/2021,deep tissue massage,60.0,165,198
+Paid,5/14/2021,deep tissue massage,90.0,0,948
+Paid,4/29/2021,cbd massage,60.0,100,91
+Paid,5/13/2021,prenatal massage,60.0,110,554
+Paid,5/8/2021,deep tissue massage,60.0,165,925
+Paid,4/23/2021,back & shoulder massage,30.0,60,146
+Cancelled,5/6/2021,deep tissue massage,60.0,0,198
+Paid,4/26/2021,hot stone massage,90.0,165,160
+Paid,5/2/2021,hot stone massage,90.0,165,949
+Paid,4/25/2021,deep tissue massage,90.0,0,950
+Paid,4/25/2021,deep tissue massage,90.0,0,740
+Paid,4/22/2021,deep tissue massage,60.0,165,951
+Paid,4/24/2021,swedish massage,90.0,0,952
+Cancelled,5/28/2021,swedish massage,60.0,0,953
+Paid,5/28/2021,deep tissue massage,60.0,165,953
+Paid,5/1/2021,swedish massage,60.0,145,954
+Cancelled,4/19/2021,aromatherapy massage,60.0,0,145
+Paid,4/19/2021,deep tissue massage,60.0,165,198
+Paid,5/3/2021,deep tissue massage,90.0,0,955
+Paid,5/7/2021,deep tissue massage,60.0,165,933
+Cancelled,4/23/2021,swedish massage,60.0,0,956
+Paid,4/18/2021,deep tissue massage,60.0,165,957
+Paid,5/1/2021,cbd massage,60.0,100,137
+Paid,4/26/2021,back & shoulder massage,30.0,60,859
+Paid,4/18/2021,deep tissue massage,90.0,0,955
+Paid,6/21/2021,swedish massage,90.0,0,958
+Cancelled,8/14/2021,swedish massage,90.0,0,145
+Paid,4/17/2021,swedish massage,60.0,145,959
+Cancelled,4/30/2021,aromatherapy massage,60.0,0,960
+Paid,4/18/2021,deep tissue massage,60.0,165,957
+Paid,6/10/2021,swedish massage,90.0,0,434
+Paid,4/16/2021,back & shoulder massage,30.0,60,961
+Paid,4/19/2021,back & shoulder massage,30.0,60,873
+Paid,4/25/2021,deep tissue massage,60.0,165,831
+Paid,5/16/2021,hot stone massage,90.0,165,962
+Paid,4/23/2021,deep tissue massage,90.0,0,963
+Cancelled,4/15/2021,deep tissue massage,60.0,0,964
+Cancelled,4/15/2021,deep tissue massage,60.0,0,965
+Paid,4/16/2021,swedish massage,90.0,0,966
+Paid,4/16/2021,deep tissue massage,60.0,165,477
+Paid,4/22/2021,swedish massage,60.0,145,967
+Paid,5/8/2021,deep tissue massage,90.0,0,409
+Paid,5/16/2021,hot stone massage,90.0,165,474
+Paid,4/18/2021,swedish massage,60.0,145,819
+Paid,4/26/2021,swedish massage,60.0,145,485
+Paid,4/10/2021,hot stone massage,90.0,165,563
+Paid,4/9/2021,back & shoulder massage,30.0,60,525
+Paid,6/5/2021,swedish massage,60.0,145,968
+Paid,6/5/2021,swedish massage,60.0,145,968
+Cancelled,6/5/2021,swedish massage,60.0,0,145
+Cancelled,6/5/2021,swedish massage,60.0,0,969
+Paid,5/14/2021,swedish massage,90.0,0,970
+Paid,4/9/2021,prenatal massage,60.0,110,182
+Cancelled,5/2/2021,deep tissue massage,60.0,0,971
+Paid,4/29/2021,deep tissue massage,90.0,0,972
+Paid,4/24/2021,cbd massage,60.0,100,946
+Paid,4/10/2021,swedish massage,90.0,0,973
+Paid,4/8/2021,back & shoulder massage,30.0,60,974
+Paid,4/11/2021,swedish massage,60.0,145,819
+Paid,4/11/2021,aromatherapy massage,60.0,160,474
+Paid,4/9/2021,deep tissue massage,90.0,0,92
+Paid,4/11/2021,deep tissue massage,90.0,0,169
+Paid,7/8/2021,swedish massage,60.0,145,465
+Cancelled,11/1/2021,deep tissue massage,60.0,0,246
+Paid,8/9/2021,deep tissue massage,60.0,165,246
+Paid,6/28/2021,deep tissue massage,60.0,165,246
+Paid,5/17/2021,deep tissue massage,60.0,165,246
+Paid,4/5/2021,deep tissue massage,60.0,165,864
+Paid,4/15/2021,swedish massage,60.0,145,975
+Paid,4/16/2021,deep tissue massage,90.0,0,72
+Paid,5/27/2021,swedish massage,60.0,145,822
+Paid,4/12/2021,aromatherapy massage,60.0,160,976
+Paid,5/28/2021,deep tissue massage,90.0,0,890
+Paid,4/17/2021,deep tissue massage,60.0,165,977
+Cancelled,5/1/2021,swedish massage,60.0,0,145
+Cancelled,5/1/2021,swedish massage,60.0,0,145
+Paid,4/9/2021,swedish massage,90.0,0,613
+Paid,5/17/2021,swedish massage,90.0,0,801
+Paid,4/3/2021,back & shoulder massage,30.0,60,890
+Paid,4/8/2021,back & shoulder massage,30.0,60,978
+Paid,4/5/2021,deep tissue massage,90.0,0,11
+Cancelled,4/5/2021,swedish massage,60.0,0,979
+Paid,4/2/2021,deep tissue massage,60.0,165,791
+Paid,4/1/2021,swedish massage,60.0,145,980
+Paid,5/1/2021,swedish massage,60.0,145,981
+Paid,4/3/2021,hot stone massage,90.0,165,977
+Paid,4/3/2021,swedish massage,60.0,145,982
+Paid,3/29/2021,back & shoulder massage,30.0,60,983
+Paid,4/5/2021,deep tissue massage,60.0,165,984
+Cancelled,4/2/2021,swedish massage,60.0,0,985
+Paid,3/29/2021,back & shoulder massage,30.0,60,986
+Paid,3/29/2021,back & shoulder massage,30.0,60,987
+Paid,3/27/2021,deep tissue massage,90.0,0,988
+Paid,3/28/2021,back & shoulder massage,30.0,60,165
+Paid,3/28/2021,swedish massage,90.0,0,480
+Cancelled,4/18/2021,deep tissue massage,90.0,0,24
+Paid,4/22/2021,prenatal massage,60.0,110,554
+Paid,4/17/2021,swedish massage,90.0,0,989
+Paid,4/2/2021,swedish massage,90.0,0,767
+Paid,4/1/2021,swedish massage,60.0,145,990
+Paid,3/25/2021,deep tissue massage,60.0,165,991
+Cancelled,3/28/2021,swedish massage,90.0,0,992
+Paid,4/23/2021,deep tissue massage,90.0,0,80
+Paid,3/22/2021,swedish massage,60.0,145,993
+Cancelled,3/28/2021,deep tissue massage,90.0,0,994
+Cancelled,4/17/2021,swedish massage,60.0,0,145
+Cancelled,4/17/2021,swedish massage,60.0,0,145
+Cancelled,4/17/2021,swedish massage,60.0,0,145
+Paid,5/21/2021,deep tissue massage,60.0,165,384
+Paid,4/2/2021,swedish massage,90.0,0,801
+Paid,3/21/2021,deep tissue massage,60.0,165,103
+Paid,3/19/2021,back & shoulder massage,30.0,60,995
+Paid,3/25/2021,deep tissue massage,90.0,0,791
+Paid,4/1/2021,swedish massage,90.0,0,14
+Cancelled,3/18/2021,back & shoulder massage,30.0,0,302
+Paid,3/19/2021,deep tissue massage,60.0,165,203
+Cancelled,3/22/2021,deep tissue massage,90.0,0,203
+Paid,3/27/2021,deep tissue massage,90.0,0,996
+Paid,3/18/2021,deep tissue massage,60.0,165,997
+Paid,3/18/2021,hot stone massage,90.0,165,11
+Paid,3/15/2021,swedish massage,90.0,0,959
+Paid,3/20/2021,swedish massage,90.0,0,903
+Paid,3/25/2021,prenatal massage,60.0,110,554
+Paid,3/14/2021,prenatal massage,60.0,110,182
+Paid,3/13/2021,back & shoulder massage,30.0,60,998
+Paid,3/13/2021,swedish massage,60.0,145,999
+Cancelled,3/21/2021,deep tissue massage,60.0,0,1000
+Paid,3/13/2021,deep tissue massage,60.0,165,1000
+Cancelled,4/30/2021,swedish massage,60.0,0,145
+Paid,3/11/2021,deep tissue massage,60.0,165,997
+Paid,3/21/2021,swedish massage,90.0,0,1001
+Paid,3/13/2021,prenatal massage,60.0,110,554
+Paid,3/8/2021,back & shoulder massage,30.0,60,1002
+Paid,3/15/2021,deep tissue massage,60.0,165,1003
+Paid,3/19/2021,swedish massage,90.0,0,801
+Paid,3/7/2021,deep tissue massage,90.0,0,1004
+Paid,3/6/2021,deep tissue massage,60.0,165,1005
+Paid,3/7/2021,deep tissue massage,90.0,0,294
+Paid,3/6/2021,swedish massage,60.0,145,441
+Paid,3/5/2021,swedish massage,90.0,0,1006
+Paid,3/6/2021,aromatherapy massage,60.0,160,1007
+Paid,3/12/2021,swedish massage,60.0,145,1008
+Paid,3/20/2021,deep tissue massage,90.0,0,1009
+Paid,3/20/2021,deep tissue massage,90.0,0,1010
+Cancelled,3/20/2021,swedish massage,90.0,0,145
+Cancelled,3/20/2021,swedish massage,90.0,0,145
+Cancelled,3/5/2021,deep tissue massage,90.0,0,487
+Paid,3/5/2021,deep tissue massage,90.0,0,203
+Cancelled,3/5/2021,deep tissue massage,60.0,0,203
+Paid,3/11/2021,deep tissue massage,90.0,0,791
+Paid,3/8/2021,aromatherapy massage,60.0,160,1011
+Paid,3/4/2021,hot stone massage,90.0,165,151
+Cancelled,3/15/2021,deep tissue massage,90.0,0,826
+Paid,4/8/2021,swedish massage,60.0,145,970
+Paid,2/25/2021,deep tissue massage,60.0,165,932
+Paid,3/8/2021,cbd massage,60.0,100,709
+Paid,2/28/2021,swedish massage,90.0,0,1012
+Paid,2/28/2021,deep tissue massage,90.0,0,1013
+Cancelled,3/5/2021,hot stone massage,90.0,0,1014
+Paid,2/26/2021,back & shoulder massage,30.0,60,1015
+Paid,3/11/2021,swedish massage,60.0,145,1016
+Cancelled,3/11/2021,swedish massage,60.0,0,145
+Cancelled,3/11/2021,swedish massage,60.0,0,145
+Paid,2/26/2021,deep tissue massage,90.0,0,1017
+Paid,4/5/2021,deep tissue massage,60.0,165,246
+Paid,2/21/2021,swedish massage,60.0,145,745
+Paid,2/21/2021,swedish massage,60.0,145,1018
+Cancelled,2/21/2021,swedish massage,60.0,0,145
+Paid,3/19/2021,deep tissue massage,60.0,165,384
+Paid,2/21/2021,deep tissue massage,90.0,0,1019
+Paid,2/18/2021,deep tissue massage,90.0,0,532
+Paid,2/25/2021,deep tissue massage,60.0,165,1020
+Paid,3/1/2021,deep tissue massage,60.0,165,1021
+Paid,2/19/2021,deep tissue massage,60.0,165,477
+Paid,3/15/2021,swedish massage,60.0,145,1022
+Cancelled,2/22/2021,back & shoulder massage,30.0,0,1023
+Cancelled,2/15/2021,deep tissue massage,90.0,0,1004
+Cancelled,2/12/2021,deep tissue massage,60.0,0,1004
+,2/13/2021,swedish massage,60.0,145,1024
+Paid,2/19/2021,swedish massage,90.0,0,36
+Paid,2/12/2021,deep tissue massage,60.0,165,477
+Cancelled,2/11/2021,swedish massage,60.0,0,145
+Paid,2/25/2021,swedish massage,60.0,145,970
+Cancelled,2/14/2021,deep tissue massage,90.0,0,72
+Paid,3/5/2021,swedish massage,90.0,0,801
+Paid,2/19/2021,deep tissue massage,60.0,165,384
+Paid,2/15/2021,deep tissue massage,60.0,165,1025
+,2/13/2021,deep tissue massage,90.0,0,1026
+Paid,3/14/2021,deep tissue massage,90.0,0,1027
+Paid,3/4/2021,deep tissue massage,90.0,0,788
+Paid,2/5/2021,deep tissue massage,90.0,0,791
+Paid,2/12/2021,swedish massage,90.0,0,1028
+Paid,2/26/2021,deep tissue massage,90.0,0,826
+Paid,2/7/2021,deep tissue massage,90.0,0,1027
+Paid,2/5/2021,deep tissue massage,90.0,0,1029
+Paid,2/7/2021,aromatherapy massage,60.0,160,366
+Cancelled,2/13/2021,swedish massage,60.0,0,1030
+Cancelled,3/22/2021,deep tissue massage,60.0,0,137
+Paid,2/7/2021,swedish massage,90.0,0,1031
+Paid,2/1/2021,deep tissue massage,60.0,165,1032
+Paid,2/1/2021,deep tissue massage,60.0,165,54
+Paid,2/4/2021,deep tissue massage,90.0,0,921
+Paid,2/15/2021,swedish massage,90.0,0,1033
+Cancelled,2/11/2021,deep tissue massage,90.0,0,1034
+Paid,2/8/2021,swedish massage,60.0,145,1035
+Paid,2/8/2021,swedish massage,60.0,145,1035
+Cancelled,2/8/2021,swedish massage,60.0,0,145
+Cancelled,2/8/2021,swedish massage,60.0,0,145
+Cancelled,2/8/2021,swedish massage,60.0,0,145
+Cancelled,2/8/2021,swedish massage,60.0,0,145
+Paid,1/31/2021,swedish massage,90.0,0,1036
+Paid,1/31/2021,aromatherapy massage,60.0,160,1037
+Paid,1/29/2021,swedish massage,90.0,0,886
+Paid,4/3/2021,deep tissue massage,60.0,165,477
+Paid,1/25/2021,swedish massage,90.0,0,870
+Paid,2/4/2021,deep tissue massage,60.0,165,874
+Cancelled,1/25/2021,deep tissue massage,60.0,0,145
+Paid,1/24/2021,hot stone massage,90.0,165,664
+Paid,1/24/2021,deep tissue massage,60.0,165,193
+Paid,1/29/2021,deep tissue massage,90.0,0,1034
+Paid,2/4/2021,deep tissue massage,90.0,0,826
+Cancelled,2/12/2021,total detox massage and wrap,,0,1038
+Cancelled,1/25/2021,swedish massage,90.0,0,809
+Paid,1/31/2021,swedish massage,60.0,145,1039
+Paid,1/21/2021,deep tissue massage,90.0,0,826
+Paid,1/22/2021,swedish massage,90.0,0,1040
+Cancelled,2/5/2021,swedish massage,90.0,0,1041
+Paid,1/22/2021,swedish massage,60.0,145,1006
+Paid,1/17/2021,deep tissue massage,90.0,0,1042
+Paid,1/18/2021,deep tissue massage,90.0,0,1043
+Paid,1/15/2021,swedish massage,60.0,145,1044
+Paid,1/24/2021,swedish massage,60.0,145,48
+Paid,1/18/2021,deep tissue massage,60.0,165,1045
+Cancelled,1/17/2021,deep tissue massage,90.0,0,439
+Cancelled,1/17/2021,deep tissue massage,90.0,0,439
+Paid,1/15/2021,deep tissue massage,60.0,165,1046
+Paid,1/17/2021,deep tissue massage,90.0,0,72
+Paid,2/1/2021,deep tissue massage,60.0,165,137
+Paid,2/22/2021,deep tissue massage,60.0,165,246
+Cancelled,1/15/2021,swedish massage,90.0,0,917
+Paid,1/11/2021,deep tissue massage,60.0,165,137
+Paid,1/11/2021,deep tissue massage,60.0,165,246
+Paid,7/17/2021,deep tissue massage,90.0,0,1047
+Paid,7/17/2021,deep tissue massage,90.0,0,1048
+Paid,7/17/2021,deep tissue massage,90.0,0,1049
+Paid,7/17/2021,deep tissue massage,90.0,0,1050
+Paid,11/21/2024,back & shoulder massage,30.0,60,1051
+Paid,11/21/2024,deep tissue massage,60.0,165,1052
+Booked,11/21/2024,deep tissue massage,60.0,165,1053
+Paid,11/21/2024,deep tissue massage,60.0,165,593
+Paid,11/7/2024,deep tissue massage,60.0,115,198
+Paid,10/17/2024,deep tissue massage,60.0,115,1054
+Paid,10/31/2024,deep tissue massage,60.0,165,1055
+Cancelled,10/24/2024,swedish massage,60.0,0,1055
+Paid,11/7/2024,swedish massage,60.0,105,627
+Paid,10/24/2024,deep tissue massage,60.0,115,81
+Paid,11/7/2024,deep tissue massage,60.0,115,1056
+Paid,10/17/2024,deep tissue massage,60.0,115,1057
+Paid,10/24/2024,deep tissue massage,60.0,165,1058
+Paid,10/10/2024,cbd body knead,,0,772
+Paid,10/31/2024,hot stone massage,90.0,165,1059
+Paid,10/31/2024,hot stone massage,90.0,165,1059
+Paid,10/10/2024,deep tissue massage,60.0,115,1060
+Paid,10/3/2024,deep tissue massage,60.0,165,574
+Paid,9/26/2024,deep tissue massage,60.0,165,1061
+Paid,10/17/2024,deep tissue massage,60.0,165,646
+Paid,9/26/2024,back & shoulder massage,30.0,60,347
+Paid,10/3/2024,back & shoulder massage,30.0,60,1062
+Paid,9/26/2024,deep tissue massage,60.0,115,82
+Cancelled,9/19/2024,back & shoulder massage,30.0,0,966
+Paid,9/12/2024,deep tissue massage,60.0,115,17
+Paid,9/19/2024,deep tissue massage,60.0,165,646
+Cancelled,10/17/2024,deep tissue massage,60.0,0,1063
+Paid,10/3/2024,deep tissue massage,60.0,165,1058
+Cancelled,11/7/2024,deep tissue massage,60.0,0,1064
+Cancelled,10/10/2024,deep tissue massage,60.0,0,1064
+Paid,9/5/2024,deep tissue massage,60.0,165,1063
+Cancelled,9/26/2024,deep tissue massage,60.0,0,81
+Paid,9/12/2024,deep tissue massage,60.0,115,81
+Cancelled,9/5/2024,deep tissue massage,60.0,0,81
+Cancelled,9/26/2024,back & shoulder massage,30.0,0,572
+Paid,9/19/2024,back & shoulder massage,30.0,60,572
+Cancelled,9/12/2024,back & shoulder massage,30.0,0,572
+Paid,8/29/2024,back & shoulder massage,30.0,60,81
+Cancelled,9/26/2024,hot stone massage,90.0,0,626
+Paid,9/5/2024,deep tissue massage,60.0,165,1065
+Paid,9/5/2024,cbd massage,60.0,100,359
+Paid,8/29/2024,swedish massage,60.0,105,581
+Cancelled,8/29/2024,deep tissue massage,60.0,0,160
+Paid,9/12/2024,deep tissue massage,60.0,165,73
+Paid,9/19/2024,deep tissue massage,60.0,165,620
+Paid,8/29/2024,deep tissue massage,60.0,115,689
+Paid,8/15/2024,deep tissue massage,60.0,115,89
+Cancelled,8/22/2024,back & shoulder massage,30.0,0,89
+Cancelled,8/15/2024,swedish massage,60.0,0,1064
+Paid,8/22/2024,deep tissue massage,60.0,165,160
+Paid,8/8/2024,back & shoulder massage,30.0,60,1066
+Paid,8/8/2024,back & shoulder massage,30.0,60,1067
+Cancelled,8/15/2024,swedish massage,60.0,0,1068
+Paid,8/8/2024,deep tissue massage,60.0,115,1069
+Paid,8/22/2024,deep tissue massage,60.0,165,133
+Paid,8/8/2024,swedish massage,60.0,145,626
+Paid,8/15/2024,deep tissue massage,60.0,165,1070
+Paid,7/25/2024,swedish massage,60.0,105,1071
+Paid,8/29/2024,cbd massage,60.0,100,89
+Paid,8/29/2024,swedish massage,60.0,105,83
+Paid,8/22/2024,deep tissue massage,60.0,165,73
+Cancelled,8/8/2024,swedish massage,60.0,0,120
+Paid,7/17/2024,swedish massage,60.0,105,581
+Paid,7/17/2024,deep tissue massage,60.0,165,631
+Paid,7/17/2024,deep tissue massage,60.0,165,20
+Paid,8/15/2024,deep tissue massage,60.0,165,1072
+Paid,8/1/2024,swedish massage,60.0,145,610
+Cancelled,7/18/2024,deep tissue massage,60.0,0,17
+Paid,7/18/2024,deep tissue massage,60.0,165,264
+Paid,8/1/2024,swedish massage,60.0,145,1073
+Cancelled,7/25/2024,swedish massage,60.0,0,1073
+Paid,9/12/2024,deep tissue massage,60.0,165,120
+Cancelled,7/18/2024,deep tissue massage,60.0,0,620
+Paid,8/1/2024,prenatal massage,60.0,110,480
+Cancelled,7/25/2024,swedish massage,60.0,0,1074
+Paid,6/27/2024,swedish massage,60.0,105,1074
+Paid,6/20/2024,swedish massage,60.0,145,55
+Paid,6/20/2024,swedish massage,60.0,145,1075
+Paid,6/27/2024,swedish massage,60.0,105,496
+Paid,6/27/2024,swedish massage,60.0,105,139
+Paid,7/11/2024,deep tissue massage,60.0,165,120
+Paid,7/18/2024,deep tissue massage,60.0,165,73
+Paid,6/13/2024,deep tissue massage,60.0,115,1076
+Paid,7/18/2024,cbd massage,60.0,110,89
+Cancelled,7/25/2024,deep tissue massage,60.0,0,1077
+Cancelled,7/18/2024,swedish massage,60.0,0,171
+Cancelled,6/13/2024,back & shoulder massage,30.0,0,171
+Paid,7/11/2024,swedish massage,60.0,145,627
+Paid,6/13/2024,deep tissue massage,60.0,165,1078
+Paid,6/5/2024,deep tissue massage,60.0,165,1079
+Paid,6/20/2024,deep tissue massage,60.0,165,1079
+Paid,6/5/2024,swedish massage,60.0,145,627
+Cancelled,6/12/2024,deep tissue massage,60.0,0,1080
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/20/2024,swedish massage,60.0,0,171
+Cancelled,6/12/2024,swedish massage,60.0,0,55
+Paid,7/11/2024,deep tissue massage,60.0,165,1081
+Cancelled,5/23/2024,swedish massage,60.0,0,203
+Paid,5/30/2024,deep tissue massage,60.0,165,1082
+Paid,6/13/2024,deep tissue massage,60.0,165,73
+Paid,5/16/2024,swedish massage,60.0,145,55
+Paid,5/30/2024,prenatal massage,60.0,110,1083
+Paid,5/9/2024,back & shoulder massage,30.0,60,1084
+Cancelled,5/16/2024,prenatal massage,60.0,0,45
+Paid,5/9/2024,hot stone massage,90.0,165,748
+Paid,5/23/2024,deep tissue massage,60.0,165,1085
+Cancelled,5/9/2024,deep tissue massage,60.0,0,590
+Cancelled,5/23/2024,deep tissue massage,60.0,0,1064
+Paid,5/2/2024,cbd massage,60.0,100,1086
+Paid,5/2/2024,deep tissue massage,60.0,115,1087
+Cancelled,5/23/2024,cbd massage,60.0,0,1088
+Cancelled,5/23/2024,cbd massage,60.0,0,1088
+Cancelled,5/9/2024,swedish massage,60.0,0,1089
+Cancelled,5/9/2024,hot stone massage,90.0,0,663
+Paid,5/16/2024,deep tissue massage,60.0,165,73
+Paid,4/25/2024,cbd massage,60.0,100,1090
+Paid,4/4/2024,swedish massage,60.0,105,55
+Paid,4/4/2024,hot stone massage,90.0,165,1091
+Paid,4/25/2024,deep tissue massage,60.0,165,1092
+Paid,5/9/2024,cbd massage,60.0,110,89
+Paid,3/28/2024,deep tissue massage,60.0,165,55
+Cancelled,5/30/2024,deep tissue massage,60.0,0,1093
+Paid,5/16/2024,deep tissue massage,60.0,165,1093
+Paid,5/2/2024,deep tissue massage,60.0,165,1093
+Cancelled,4/18/2024,deep tissue massage,60.0,0,1093
+Cancelled,3/28/2024,swedish massage,60.0,0,19
+Cancelled,4/18/2024,deep tissue massage,60.0,0,73
+Cancelled,4/4/2024,deep tissue massage,60.0,0,171
+Cancelled,4/18/2024,deep tissue massage,60.0,0,651
+Paid,3/28/2024,deep tissue massage,60.0,165,1053
+Paid,3/21/2024,deep tissue massage,60.0,115,1094
+Paid,3/14/2024,back & shoulder massage,30.0,60,1094
+Paid,3/14/2024,swedish massage,60.0,105,1095
+Cancelled,3/14/2024,back & shoulder massage,30.0,0,1096
+Paid,3/14/2024,swedish massage,60.0,145,1097
+Paid,2/29/2024,deep tissue massage,60.0,165,1098
+Paid,2/29/2024,back & shoulder massage,30.0,60,1096
+Paid,4/4/2024,deep tissue massage,60.0,165,1093
+Paid,3/21/2024,deep tissue massage,60.0,165,1093
+Paid,3/7/2024,deep tissue massage,60.0,115,1093
+Cancelled,3/7/2024,cbd massage,60.0,0,662
+Paid,3/14/2024,deep tissue massage,60.0,115,1099
+Paid,2/29/2024,deep tissue massage,60.0,165,651
+Paid,3/7/2024,swedish massage,60.0,145,1100
+Paid,3/7/2024,deep tissue massage,60.0,165,1101
+Paid,2/22/2024,cbd massage,60.0,100,662
+Paid,2/8/2024,cbd massage,60.0,100,662
+Paid,2/22/2024,deep tissue massage,60.0,165,1072
+Cancelled,2/8/2024,deep tissue massage,60.0,0,707
+Paid,2/22/2024,deep tissue massage,60.0,165,1093
+Paid,2/1/2024,hot stone massage,90.0,165,1072
+Paid,2/1/2024,swedish massage,60.0,145,87
+Paid,1/16/2024,back & shoulder massage,30.0,60,719
+Cancelled,1/18/2024,swedish massage,60.0,0,177
+Paid,11/2/2023,swedish massage,60.0,145,1102
+Paid,10/26/2023,deep tissue massage,60.0,165,206
+Paid,10/26/2023,deep tissue massage,60.0,115,1103
+Paid,10/26/2023,back & shoulder massage,30.0,60,282
+Paid,11/2/2023,cbd massage,60.0,110,89
+Cancelled,12/21/2023,prenatal massage,60.0,0,1104
+Paid,10/19/2023,deep tissue massage,60.0,115,1082
+Paid,10/19/2023,cbd massage,60.0,110,1
+Cancelled,10/19/2023,deep tissue massage,60.0,0,349
+Paid,10/5/2023,swedish massage,60.0,145,850
+Paid,10/5/2023,prenatal massage,60.0,110,43
+Paid,10/19/2023,swedish massage,60.0,145,55
+Paid,10/5/2023,swedish massage,60.0,105,55
+Paid,9/28/2023,deep tissue massage,60.0,115,55
+Paid,10/5/2023,deep tissue massage,60.0,165,95
+Cancelled,10/5/2023,swedish massage,60.0,0,1105
+Paid,9/28/2023,prenatal massage,60.0,110,1106
+Paid,9/21/2023,deep tissue massage,60.0,115,1107
+Cancelled,10/12/2023,prenatal massage,60.0,0,108
+Paid,9/14/2023,deep tissue massage,60.0,115,772
+Paid,9/14/2023,deep tissue massage,60.0,115,55
+Paid,9/21/2023,deep tissue massage,60.0,165,120
+Cancelled,10/12/2023,swedish massage,60.0,0,1108
+Paid,9/7/2023,prenatal massage,60.0,110,43
+Cancelled,9/7/2023,deep tissue massage,60.0,0,55
+Paid,9/7/2023,deep tissue massage,60.0,165,435
+Paid,9/7/2023,swedish massage,60.0,105,1109
+Paid,9/28/2023,deep tissue massage,60.0,115,1110
+Cancelled,11/2/2023,aromatherapy massage,60.0,0,145
+Cancelled,11/2/2023,aromatherapy massage,60.0,0,145
+Paid,9/14/2023,deep tissue massage,60.0,165,1111
+Paid,8/31/2023,deep tissue massage,60.0,165,55
+Paid,8/24/2023,swedish massage,60.0,105,1112
+Paid,8/31/2023,deep tissue massage,60.0,165,1113
+Paid,8/24/2023,prenatal massage,60.0,110,55
+Paid,9/7/2023,swedish massage,60.0,105,1114
+Cancelled,8/24/2023,deep tissue massage,60.0,0,72
+Paid,8/17/2023,foot and leg therapy,30.0,75,130
+Paid,8/15/2023,cbd massage,60.0,110,50
+Paid,8/15/2023,deep tissue massage,60.0,115,124
+Paid,8/15/2023,deep tissue massage,60.0,165,143
+Paid,8/3/2023,swedish massage,60.0,145,1097
+Paid,8/3/2023,deep tissue massage,60.0,165,1115
+Paid,8/17/2023,deep tissue massage,60.0,115,141
+Paid,8/3/2023,deep tissue massage,60.0,115,281
+Cancelled,8/10/2023,cbd massage,60.0,0,1116
+,7/27/2023,back & shoulder massage,30.0,60,1117
+Cancelled,7/20/2023,swedish massage,60.0,0,206
+Booked,7/27/2023,swedish massage,60.0,145,55
+Cancelled,7/19/2023,cbd massage,60.0,0,89
+Paid,8/10/2023,swedish massage,60.0,145,337
+Paid,7/13/2023,swedish massage,60.0,105,1118
+Paid,8/2/2023,deep tissue massage,60.0,115,135
+Paid,7/12/2023,deep tissue massage,60.0,115,135
+Paid,7/12/2023,deep tissue massage,60.0,115,1119
+Paid,7/13/2023,deep tissue massage,60.0,165,20
+Paid,7/13/2023,deep tissue massage,60.0,165,739
+Paid,8/24/2023,hot stone massage,90.0,165,1120
+Cancelled,8/24/2023,hot stone massage,90.0,0,171
+Cancelled,8/2/2023,swedish massage,60.0,0,14
+Cancelled,7/27/2023,cbd massage,60.0,0,138
+Cancelled,8/2/2023,swedish massage,60.0,0,137
+Paid,7/13/2023,cbd massage,60.0,110,89
+Paid,6/29/2023,back & shoulder massage,30.0,60,165
+Cancelled,7/19/2023,deep tissue massage,60.0,0,337
+Paid,7/6/2023,back & shoulder massage,30.0,60,165
+Cancelled,6/28/2023,swedish massage,60.0,0,1114
+Paid,7/5/2023,swedish massage,60.0,105,137
+Paid,7/6/2023,swedish massage,60.0,145,178
+Paid,6/21/2023,deep tissue massage,60.0,115,708
+Paid,6/21/2023,swedish massage,60.0,145,1121
+Cancelled,6/15/2023,back & shoulder massage,30.0,0,1122
+Paid,7/5/2023,deep tissue massage,60.0,165,1123
+Cancelled,6/15/2023,cbd massage,60.0,0,1124
+Cancelled,6/21/2023,swedish massage,60.0,0,1125
+Cancelled,6/15/2023,hot stone massage,90.0,0,1126
+Paid,7/12/2023,deep tissue massage,60.0,165,39
+Paid,6/14/2023,cbd massage,60.0,110,215
+Paid,6/29/2023,swedish massage,60.0,145,110
+Paid,7/6/2023,swedish massage,60.0,105,1056
+Paid,7/6/2023,deep tissue massage,60.0,115,1056
+Paid,7/5/2023,cbd massage,60.0,110,89
+Cancelled,6/28/2023,foot and leg therapy,30.0,0,1127
+Cancelled,6/28/2023,back & shoulder massage,30.0,0,1127
+Paid,6/8/2023,deep tissue massage,60.0,115,1128
+Paid,6/21/2023,swedish massage,60.0,145,178
+Cancelled,7/27/2023,deep tissue massage,60.0,0,124
+Paid,6/7/2023,deep tissue massage,60.0,165,1129
+Paid,6/7/2023,swedish massage,60.0,105,1130
+Paid,6/8/2023,prenatal massage,60.0,110,1131
+Cancelled,6/28/2023,swedish massage,60.0,0,1132
+Paid,6/8/2023,deep tissue massage,60.0,165,1133
+Cancelled,6/1/2023,swedish massage,60.0,0,1134
+Cancelled,6/15/2023,swedish massage,60.0,0,20
+Paid,5/31/2023,swedish massage,60.0,105,1132
+Paid,6/7/2023,cbd massage,60.0,110,89
+Paid,5/24/2023,deep tissue massage,60.0,115,1135
+Paid,5/24/2023,cbd massage,60.0,110,1136
+Paid,6/29/2023,cbd massage,60.0,110,1137
+Paid,5/24/2023,swedish massage,60.0,145,1138
+Paid,6/1/2023,swedish massage,60.0,105,216
+Cancelled,5/17/2023,deep tissue massage,60.0,0,182
+Paid,7/12/2023,cbd massage,60.0,100,107
+Paid,5/17/2023,aromatherapy massage,60.0,160,278
+Paid,5/18/2023,cbd massage,60.0,100,1139
+Cancelled,5/17/2023,hot stone massage,90.0,0,171
+Paid,6/14/2023,deep tissue massage,60.0,115,1140
+Cancelled,6/22/2023,back & shoulder massage,30.0,0,213
+Paid,5/18/2023,deep tissue massage,60.0,165,1141
+Cancelled,6/1/2023,swedish massage,60.0,0,1142
+Paid,5/18/2023,swedish massage,60.0,145,1063
+Paid,5/17/2023,deep tissue massage,60.0,115,1143
+Paid,4/27/2023,cbd massage,60.0,110,1
+Paid,4/27/2023,cbd massage,60.0,100,130
+Paid,4/5/2023,back & shoulder massage,30.0,60,1144
+Cancelled,4/13/2023,deep tissue massage,60.0,0,72
+Paid,4/5/2023,cbd massage,60.0,100,1145
+Cancelled,4/13/2023,swedish massage,60.0,0,171
+Paid,4/27/2023,cbd massage,60.0,110,89
+Paid,4/5/2023,back & shoulder massage,30.0,60,213
+Cancelled,3/23/2023,hot stone massage,90.0,0,1146
+Cancelled,3/23/2023,cbd massage,60.0,0,216
+Cancelled,3/23/2023,aromatherapy massage,60.0,0,278
+Paid,3/15/2023,cbd massage,60.0,100,1077
+Paid,3/16/2023,swedish massage,60.0,105,1147
+Cancelled,3/23/2023,back & shoulder massage,30.0,0,213
+Cancelled,3/15/2023,deep tissue massage,60.0,0,1148
+Paid,3/15/2023,cbd massage,60.0,110,1149
+Cancelled,5/3/2023,deep tissue massage,60.0,0,198
+Cancelled,3/21/2023,deep tissue massage,60.0,0,349
+Paid,3/8/2023,swedish massage,60.0,105,1150
+Cancelled,3/9/2023,deep tissue massage,60.0,0,180
+Paid,3/9/2023,cbd massage,60.0,100,1151
+Cancelled,3/9/2023,foot and leg therapy,30.0,0,130
+Paid,3/2/2023,prenatal massage,60.0,110,1004
+Paid,3/8/2023,deep tissue massage,60.0,165,349
+Paid,3/2/2023,swedish massage,60.0,105,1152
+Paid,3/2/2023,deep tissue massage,60.0,115,1119
+Paid,3/1/2023,deep tissue massage,60.0,165,1153
+Paid,3/1/2023,deep tissue massage,60.0,115,1154
+Paid,2/23/2023,deep tissue massage,60.0,115,1155
+Paid,2/15/2023,swedish massage,60.0,145,1156
+,2/15/2023,swedish massage,60.0,105,1156
+Paid,2/22/2023,cbd massage,60.0,110,89
+Paid,2/15/2023,deep tissue massage,60.0,165,1157
+Paid,3/1/2023,cbd massage,60.0,110,89
+Paid,2/15/2023,cbd massage,60.0,100,1158
+Cancelled,4/20/2023,cbd massage,60.0,0,107
+Paid,3/1/2023,cbd massage,60.0,110,277
+Paid,2/22/2023,deep tissue massage,60.0,165,206
+Cancelled,2/16/2023,back & shoulder massage,30.0,0,145
+Paid,2/8/2023,deep tissue massage,60.0,115,277
+Paid,2/8/2023,cbd massage,60.0,110,34
+Cancelled,3/1/2023,deep tissue massage,60.0,0,1159
+Paid,3/9/2023,swedish massage,60.0,145,8
+Paid,2/2/2023,swedish massage,60.0,145,1160
+Paid,2/9/2023,swedish massage,60.0,145,20
+Paid,2/23/2023,aromatherapy massage,60.0,160,337
+Paid,2/2/2023,deep tissue massage,60.0,115,310
+Cancelled,2/8/2023,deep tissue massage,60.0,0,1161
+Paid,2/9/2023,deep tissue massage,60.0,165,1162
+Paid,2/1/2023,hot stone massage,90.0,165,1072
+Paid,3/2/2023,deep tissue massage,60.0,115,254
+Paid,2/23/2023,back & shoulder massage,30.0,60,1163
+Paid,2/22/2023,back & shoulder massage,30.0,60,1164
+Paid,2/22/2023,deep tissue massage,60.0,165,39
+Cancelled,3/23/2023,deep tissue massage,60.0,0,274
+Paid,2/8/2023,cbd massage,60.0,110,1
+Cancelled,1/25/2023,deep tissue massage,60.0,0,255
+Cancelled,2/2/2023,deep tissue massage,60.0,0,72
+Paid,2/1/2023,swedish massage,60.0,105,8
+Cancelled,2/1/2023,deep tissue massage,60.0,0,1165
+Paid,1/25/2023,swedish massage,60.0,145,1165
+Paid,2/9/2023,swedish massage,60.0,145,110
+Paid,1/18/2023,prenatal massage,60.0,110,45
+Paid,1/25/2023,foot and leg therapy,30.0,75,1166
+Cancelled,1/19/2023,back & shoulder massage,30.0,0,347
+Paid,1/18/2023,aromatherapy massage,60.0,160,823
+Paid,3/16/2023,cbd massage,60.0,100,107
+Paid,1/19/2023,cbd massage,60.0,110,1167
+Paid,1/18/2023,cbd massage,60.0,110,1168
+Paid,2/2/2023,deep tissue massage,60.0,115,285
+Cancelled,1/11/2023,deep tissue massage,60.0,0,1161
+Paid,2/9/2023,cbd massage,60.0,100,107
+Paid,1/11/2023,hot stone massage,90.0,165,917
+Paid,1/19/2023,cbd massage,60.0,100,1136
+No Show,1/11/2023,deep tissue massage,60.0,0,43
+Paid,2/2/2023,deep tissue massage,60.0,165,1159
+Paid,1/19/2023,deep tissue massage,60.0,115,334
+Paid,1/25/2023,deep tissue massage,60.0,115,39
+Paid,1/4/2023,deep tissue massage,60.0,115,1169
+Cancelled,2/1/2023,swedish massage,60.0,0,249
+Paid,12/29/2022,back & shoulder massage,30.0,60,1170
+Cancelled,4/13/2023,cbd massage,60.0,0,138
+Paid,12/28/2022,swedish massage,60.0,105,1171
+Paid,12/29/2022,swedish massage,60.0,105,287
+Paid,1/4/2023,aromatherapy massage,60.0,160,1172
+Cancelled,12/29/2022,deep tissue massage,60.0,0,145
+Paid,12/22/2022,deep tissue massage,60.0,115,1173
+Cancelled,12/28/2022,deep tissue massage,60.0,0,1174
+Paid,12/29/2022,swedish massage,60.0,105,1175
+Paid,12/29/2022,deep tissue massage,60.0,165,1176
+Cancelled,1/18/2023,cbd massage,60.0,0,291
+Cancelled,12/28/2022,deep tissue massage,60.0,0,291
+Paid,12/28/2022,cbd massage,60.0,110,138
+Paid,1/11/2023,cbd massage,60.0,100,107
+Paid,12/28/2022,deep tissue massage,60.0,165,55
+Paid,12/21/2022,deep tissue massage,60.0,115,1177
+Paid,12/14/2022,swedish massage,60.0,145,20
+Cancelled,1/25/2023,swedish massage,60.0,0,20
+Paid,12/21/2022,deep tissue massage,60.0,115,1178
+Paid,12/29/2022,swedish massage,60.0,145,249
+Paid,12/14/2022,swedish massage,60.0,105,1179
+Paid,12/14/2022,back & shoulder massage,30.0,60,573
+Cancelled,12/14/2022,swedish massage,60.0,0,1180
+Cancelled,1/4/2023,deep tissue massage,60.0,0,270
+Cancelled,12/22/2022,prenatal massage,60.0,0,6
+Paid,12/21/2022,deep tissue massage,60.0,165,1181
+Paid,12/28/2022,swedish massage,60.0,145,108
+Paid,12/7/2022,deep tissue massage,60.0,165,270
+Paid,12/7/2022,deep tissue massage,60.0,165,1182
+Paid,12/7/2022,cbd massage,60.0,110,1183
+Cancelled,12/22/2022,swedish massage,60.0,0,998
+Paid,12/14/2022,back & shoulder massage,30.0,60,998
+Paid,12/7/2022,deep tissue massage,60.0,115,1184
+Paid,11/30/2022,swedish massage,60.0,105,1185
+Paid,12/22/2022,aromatherapy massage,60.0,160,1186
+Cancelled,11/30/2022,deep tissue massage,60.0,0,294
+Paid,11/30/2022,deep tissue massage,60.0,115,1187
+Paid,11/23/2022,deep tissue massage,60.0,115,169
+Paid,12/14/2022,swedish massage,60.0,105,1188
+Paid,11/23/2022,cbd massage,60.0,100,825
+Cancelled,12/14/2022,deep tissue massage,60.0,0,314
+Paid,11/16/2022,deep tissue massage,60.0,165,1189
+Paid,11/17/2022,swedish massage,60.0,105,1190
+Cancelled,11/16/2022,deep tissue massage,60.0,0,198
+Paid,12/14/2022,cbd massage,60.0,100,107
+Paid,11/17/2022,cbd massage,60.0,100,107
+Paid,11/16/2022,back & shoulder massage,30.0,60,1191
+Paid,11/9/2022,back & shoulder massage,30.0,60,1191
+Paid,11/10/2022,cbd massage,60.0,100,1192
+Cancelled,11/9/2022,swedish massage,60.0,0,1190
+Cancelled,11/16/2022,deep tissue massage,60.0,0,277
+Paid,11/9/2022,swedish massage,60.0,105,1179
+Paid,11/3/2022,back & shoulder massage,30.0,60,130
+Paid,11/2/2022,swedish massage,60.0,145,20
+Paid,11/3/2022,aromatherapy massage,60.0,160,1193
+Cancelled,11/3/2022,deep tissue massage,60.0,0,1194
+Paid,11/3/2022,cbd massage,60.0,100,89
+Paid,11/3/2022,hot stone massage,90.0,165,1195
+Paid,11/9/2022,swedish massage,60.0,105,1196
+Cancelled,12/29/2022,prenatal massage,60.0,0,1197
+Paid,1/4/2023,deep tissue massage,60.0,165,349
+Cancelled,12/14/2022,deep tissue massage,60.0,0,349
+Paid,11/23/2022,deep tissue massage,60.0,165,349
+Paid,4/5/2023,deep tissue massage,60.0,115,772
+Paid,11/2/2022,prenatal massage,60.0,110,45
+Paid,10/26/2022,swedish massage,60.0,145,850
+Cancelled,10/19/2022,deep tissue massage,60.0,0,772
+Cancelled,12/21/2022,deep tissue massage,60.0,0,292
+Cancelled,12/22/2022,deep tissue massage,60.0,0,120
+Paid,11/23/2022,deep tissue massage,60.0,165,120
+Paid,10/26/2022,deep tissue massage,60.0,165,767
+Paid,11/17/2022,deep tissue massage,60.0,165,314
+Paid,11/9/2022,cbd massage,60.0,100,1198
+Paid,11/3/2022,deep tissue massage,60.0,115,277
+Paid,11/2/2022,deep tissue massage,60.0,165,1199
+Paid,10/20/2022,deep tissue massage,60.0,165,349
+Paid,10/27/2022,swedish massage,60.0,145,1200
+Paid,10/12/2022,back & shoulder massage,30.0,60,347
+Paid,10/27/2022,swedish massage,60.0,145,20
+Cancelled,10/19/2022,swedish massage,60.0,0,1201
+Paid,10/20/2022,hot stone massage,90.0,165,1202
+Cancelled,10/26/2022,aromatherapy massage,60.0,0,334
+Paid,10/13/2022,back & shoulder massage,30.0,60,130
+Paid,10/13/2022,hot stone massage,90.0,165,1203
+Paid,10/13/2022,deep tissue massage,60.0,165,482
+Paid,10/5/2022,deep tissue massage,60.0,115,1204
+Paid,10/26/2022,cbd massage,60.0,110,89
+Paid,10/12/2022,deep tissue massage,60.0,115,277
+Paid,10/12/2022,deep tissue massage,60.0,115,1178
+Paid,10/6/2022,swedish massage,60.0,145,1012
+Cancelled,10/5/2022,deep tissue massage,60.0,0,1205
+Paid,10/5/2022,aromatherapy massage,60.0,160,1206
+Paid,11/2/2022,cbd massage,60.0,110,89
+Cancelled,11/10/2022,swedish massage,60.0,0,107
+Paid,10/13/2022,swedish massage,60.0,105,107
+Paid,11/17/2022,swedish massage,60.0,145,274
+Paid,10/20/2022,deep tissue massage,60.0,165,1207
+Cancelled,10/20/2022,swedish massage,60.0,0,145
+Cancelled,10/20/2022,swedish massage,60.0,0,145
+Paid,10/27/2022,aromatherapy massage,60.0,160,278
+Cancelled,10/6/2022,aromatherapy massage,60.0,0,278
+Cancelled,10/20/2022,swedish massage,60.0,0,160
+Cancelled,10/12/2022,deep tissue massage,60.0,0,1208
+Cancelled,11/1/2022,deep tissue massage,60.0,0,270
+Paid,9/14/2022,back & shoulder massage,30.0,60,270
+Cancelled,10/19/2022,swedish massage,60.0,0,20
+Paid,9/29/2022,foot and leg therapy,30.0,75,20
+Cancelled,11/17/2022,swedish massage,60.0,0,9
+Paid,9/14/2022,deep tissue massage,60.0,115,200
+Paid,9/28/2022,deep tissue massage,60.0,165,1209
+Paid,10/12/2022,deep tissue massage,60.0,165,267
+Cancelled,9/15/2022,back & shoulder massage,30.0,0,1210
+Paid,9/14/2022,back & shoulder massage,30.0,60,376
+Paid,9/28/2022,deep tissue massage,60.0,115,376
+Paid,9/21/2022,deep tissue massage,60.0,115,376
+Paid,9/28/2022,deep tissue massage,60.0,115,1211
+Paid,9/21/2022,deep tissue massage,60.0,115,1211
+Paid,9/28/2022,swedish massage,60.0,105,107
+Paid,10/26/2022,deep tissue massage,60.0,165,120
+Cancelled,10/6/2022,deep tissue massage,60.0,0,1212
+Cancelled,9/22/2022,deep tissue massage,60.0,0,1213
+Cancelled,9/22/2022,deep tissue massage,60.0,0,255
+Paid,9/15/2022,deep tissue massage,60.0,115,1214
+Paid,9/29/2022,cbd massage,60.0,110,89
+Paid,9/21/2022,deep tissue massage,60.0,165,1215
+Paid,9/29/2022,aromatherapy massage,60.0,160,334
+Paid,9/15/2022,swedish massage,60.0,105,34
+Cancelled,10/20/2022,swedish massage,60.0,0,1195
+Cancelled,9/14/2022,back & shoulder massage,30.0,0,130
+Paid,9/28/2022,cbd massage,60.0,110,89
+Paid,10/12/2022,aromatherapy massage,60.0,160,1216
+Paid,9/29/2022,deep tissue massage,60.0,165,251
+Paid,9/15/2022,deep tissue massage,60.0,115,602
+Paid,9/8/2022,prenatal massage,60.0,110,414
+Paid,8/31/2022,deep tissue massage,60.0,115,1217
+Paid,9/7/2022,cbd massage,60.0,110,1
+Cancelled,9/7/2022,swedish massage,60.0,0,1218
+Cancelled,8/31/2022,swedish massage,60.0,0,1146
+Paid,9/14/2022,deep tissue massage,60.0,115,1208
+Cancelled,9/7/2022,deep tissue massage,60.0,0,1212
+Paid,9/15/2022,deep tissue massage,60.0,165,55
+Paid,8/31/2022,deep tissue massage,60.0,165,376
+Paid,9/8/2022,deep tissue massage,60.0,165,1211
+Cancelled,8/31/2022,deep tissue massage,60.0,0,137
+Cancelled,9/7/2022,deep tissue massage,60.0,0,137
+Paid,9/8/2022,cbd massage,60.0,100,107
+Paid,8/25/2022,cbd massage,60.0,110,1
+Paid,9/1/2022,swedish massage,60.0,145,1195
+Cancelled,8/18/2022,swedish massage,60.0,0,145
+Paid,8/25/2022,foot and leg therapy,30.0,75,1146
+Paid,9/14/2022,swedish massage,60.0,145,160
+Paid,8/25/2022,deep tissue massage,60.0,165,1219
+Paid,9/22/2022,swedish massage,60.0,145,274
+Paid,9/7/2022,swedish massage,60.0,145,374
+Paid,8/24/2022,deep tissue massage,60.0,115,1220
+Paid,8/24/2022,deep tissue massage,60.0,115,376
+Paid,8/24/2022,deep tissue massage,60.0,115,1208
+Paid,8/17/2022,swedish massage,60.0,105,1146
+Paid,9/1/2022,swedish massage,60.0,105,334
+Cancelled,10/6/2022,deep tissue massage,60.0,0,380
+Cancelled,9/21/2022,deep tissue massage,60.0,0,39
+Cancelled,8/24/2022,swedish massage,60.0,0,1221
+Paid,8/24/2022,deep tissue massage,60.0,165,409
+Paid,8/11/2022,swedish massage,60.0,105,357
+Paid,8/10/2022,cbd massage,60.0,110,89
+Paid,8/18/2022,deep tissue massage,60.0,115,139
+Paid,8/25/2022,deep tissue massage,60.0,165,1162
+Paid,8/24/2022,back & shoulder massage,30.0,60,1222
+Cancelled,9/14/2022,swedish massage,60.0,0,267
+Paid,8/18/2022,swedish massage,60.0,105,1223
+Paid,9/21/2022,deep tissue massage,60.0,115,1224
+Paid,8/31/2022,deep tissue massage,60.0,115,772
+Cancelled,8/4/2022,cbd massage,60.0,0,466
+Cancelled,8/17/2022,deep tissue massage,60.0,0,1174
+Paid,7/28/2022,back & shoulder massage,30.0,60,388
+Cancelled,8/11/2022,prenatal massage,60.0,0,1225
+Paid,8/17/2022,cbd massage,60.0,110,280
+Paid,8/17/2022,swedish massage,60.0,145,274
+Paid,8/4/2022,deep tissue massage,60.0,165,786
+Paid,8/3/2022,swedish massage,60.0,105,14
+Paid,8/10/2022,swedish massage,60.0,145,1040
+Paid,7/28/2022,back & shoulder massage,30.0,60,130
+Cancelled,8/25/2022,swedish massage,60.0,0,1056
+Cancelled,8/3/2022,swedish massage,60.0,0,364
+Paid,8/17/2022,swedish massage,60.0,145,160
+Paid,8/10/2022,deep tissue massage,60.0,165,1174
+Cancelled,8/4/2022,foot and leg therapy,30.0,0,1174
+Paid,7/27/2022,cbd massage,60.0,110,1139
+Paid,7/28/2022,swedish massage,60.0,105,1226
+Cancelled,8/25/2022,back & shoulder massage,30.0,0,282
+Paid,8/10/2022,back & shoulder massage,30.0,60,282
+Paid,7/21/2022,deep tissue massage,60.0,115,1174
+Paid,8/3/2022,deep tissue massage,60.0,165,294
+Paid,8/4/2022,deep tissue massage,60.0,165,786
+Paid,8/3/2022,deep tissue massage,60.0,165,424
+Paid,7/20/2022,prenatal massage,60.0,110,1100
+Paid,9/1/2022,deep tissue massage,60.0,115,1227
+Paid,8/31/2022,swedish massage,60.0,105,435
+Cancelled,7/20/2022,swedish massage,60.0,0,482
+Cancelled,8/3/2022,swedish massage,60.0,0,1097
+Paid,8/18/2022,deep tissue massage,60.0,165,1129
+Paid,9/8/2022,deep tissue massage,60.0,115,87
+Paid,7/28/2022,deep tissue massage,60.0,115,87
+Cancelled,8/4/2022,deep tissue massage,60.0,0,310
+Paid,7/14/2022,swedish massage,60.0,105,1228
+Paid,7/27/2022,swedish massage,60.0,105,596
+Paid,7/13/2022,deep tissue massage,60.0,165,1229
+Cancelled,7/27/2022,deep tissue massage,60.0,0,1230
+Paid,7/20/2022,swedish massage,60.0,105,1231
+Paid,8/11/2022,swedish massage,60.0,145,1232
+Cancelled,8/24/2022,deep tissue massage,60.0,0,1233
+Cancelled,8/24/2022,cbd massage,60.0,0,1233
+Cancelled,8/24/2022,back & shoulder massage,30.0,0,1233
+Cancelled,8/24/2022,deep tissue massage,60.0,0,1233
+Cancelled,8/24/2022,cbd massage,60.0,0,1233
+Paid,7/21/2022,deep tissue massage,60.0,115,1056
+Cancelled,7/21/2022,deep tissue massage,60.0,0,203
+Cancelled,7/21/2022,back & shoulder massage,30.0,0,1234
+Paid,7/28/2022,cbd massage,60.0,110,1
+Paid,7/7/2022,deep tissue massage,60.0,165,1123
+Paid,8/11/2022,deep tissue massage,60.0,165,39
+Paid,7/6/2022,aromatherapy massage,60.0,160,1235
+Paid,7/27/2022,deep tissue massage,60.0,165,1236
+Paid,7/6/2022,cbd massage,60.0,100,1145
+Paid,8/3/2022,deep tissue massage,60.0,165,198
+Paid,7/27/2022,deep tissue massage,60.0,115,1224
+Paid,7/20/2022,back & shoulder massage,30.0,60,282
+Cancelled,7/7/2022,back & shoulder massage,30.0,0,282
+Cancelled,7/20/2022,aromatherapy massage,60.0,0,1237
+Cancelled,7/21/2022,aromatherapy massage,60.0,0,1235
+Cancelled,7/20/2022,deep tissue massage,60.0,0,990
+Paid,7/20/2022,deep tissue massage,60.0,165,55
+Paid,6/29/2022,deep tissue massage,60.0,115,55
+Cancelled,7/14/2022,cbd massage,60.0,0,1238
+Paid,7/14/2022,hot stone massage,90.0,165,45
+Paid,6/29/2022,deep tissue massage,60.0,115,1239
+Paid,7/21/2022,swedish massage,60.0,145,160
+Paid,6/29/2022,back & shoulder massage,30.0,60,282
+Cancelled,9/1/2022,deep tissue massage,60.0,0,1240
+Cancelled,8/25/2022,deep tissue massage,60.0,0,1240
+Cancelled,8/18/2022,deep tissue massage,60.0,0,1240
+Cancelled,8/11/2022,deep tissue massage,60.0,0,1240
+Cancelled,8/4/2022,deep tissue massage,60.0,0,1240
+Cancelled,7/28/2022,deep tissue massage,60.0,0,1240
+Paid,7/21/2022,deep tissue massage,60.0,165,1240
+Paid,7/14/2022,deep tissue massage,60.0,165,1240
+Cancelled,7/21/2022,deep tissue massage,60.0,0,294
+Paid,6/20/2022,back & shoulder massage,30.0,60,1241
+Paid,7/13/2022,swedish massage,60.0,105,1242
+Paid,6/23/2022,back & shoulder massage,30.0,60,130
+Paid,6/22/2022,back & shoulder massage,30.0,60,1243
+Paid,7/14/2022,deep tissue massage,60.0,115,87
+Paid,6/16/2022,swedish massage,60.0,105,1244
+Paid,7/13/2022,deep tissue massage,60.0,165,1245
+Cancelled,8/10/2022,swedish massage,60.0,0,1246
+Paid,7/7/2022,swedish massage,60.0,105,1056
+Paid,7/7/2022,deep tissue massage,60.0,165,1247
+Cancelled,6/30/2022,swedish massage,60.0,0,420
+,6/27/2022,deep tissue massage,60.0,115,179
+Paid,6/29/2022,swedish massage,60.0,105,1240
+Paid,6/22/2022,swedish massage,60.0,145,1240
+Paid,6/13/2022,prenatal massage,60.0,110,1248
+Cancelled,7/27/2022,swedish massage,60.0,0,10
+,6/27/2022,swedish massage,60.0,105,374
+Paid,6/23/2022,swedish massage,60.0,105,1249
+Paid,6/20/2022,cbd massage,60.0,110,1250
+Cancelled,6/22/2022,deep tissue massage,60.0,0,55
+Paid,6/29/2022,aromatherapy massage,60.0,160,1251
+Cancelled,6/13/2022,swedish massage,60.0,0,1252
+Cancelled,6/16/2022,deep tissue massage,60.0,0,224
+Paid,6/9/2022,deep tissue massage,60.0,115,179
+Paid,6/8/2022,swedish massage,60.0,105,1253
+Cancelled,6/15/2022,swedish massage,60.0,0,1190
+Paid,6/15/2022,deep tissue massage,60.0,165,1254
+Paid,6/6/2022,cbd massage,60.0,110,126
+Paid,6/23/2022,deep tissue massage,60.0,165,1043
+Paid,6/16/2022,swedish massage,60.0,145,1255
+Paid,6/30/2022,deep tissue massage,60.0,165,1256
+Paid,6/8/2022,cbd massage,60.0,100,1139
+Cancelled,6/29/2022,swedish massage,60.0,0,145
+Cancelled,7/6/2022,swedish massage,60.0,0,627
+Cancelled,7/27/2022,cbd massage,60.0,0,1
+Cancelled,7/20/2022,cbd massage,60.0,0,1
+Paid,7/13/2022,cbd massage,60.0,110,1
+Paid,7/6/2022,cbd massage,60.0,110,1
+Paid,6/27/2022,cbd massage,60.0,110,1
+Paid,6/22/2022,cbd massage,60.0,110,1
+Paid,6/6/2022,prenatal massage,60.0,110,1257
+Paid,6/20/2022,swedish massage,60.0,145,294
+Paid,6/1/2022,deep tissue massage,60.0,115,1258
+Paid,6/20/2022,swedish massage,60.0,145,1259
+Paid,6/27/2022,cbd massage,60.0,110,1260
+Paid,6/2/2022,deep tissue massage,60.0,165,1261
+Cancelled,7/6/2022,deep tissue massage,60.0,0,310
+Paid,6/8/2022,cbd massage,60.0,100,1262
+Cancelled,6/23/2022,swedish massage,60.0,0,573
+Paid,6/2/2022,back & shoulder massage,30.0,60,573
+Cancelled,6/29/2022,deep tissue massage,60.0,0,282
+Paid,6/22/2022,deep tissue massage,60.0,115,282
+Paid,6/15/2022,back & shoulder massage,30.0,60,282
+Paid,6/9/2022,deep tissue massage,60.0,115,282
+Paid,6/1/2022,back & shoulder massage,30.0,60,282
+Paid,6/8/2022,swedish massage,60.0,145,374
+Paid,6/23/2022,deep tissue massage,60.0,165,160
+Paid,5/23/2022,deep tissue massage,60.0,115,246
+Cancelled,6/13/2022,swedish massage,60.0,0,1263
+Paid,9/7/2022,deep tissue massage,60.0,165,120
+Paid,6/30/2022,deep tissue massage,60.0,165,120
+Cancelled,7/13/2022,deep tissue massage,60.0,0,446
+Cancelled,6/6/2022,prenatal massage,60.0,0,137
+Paid,5/23/2022,foot and leg therapy,30.0,75,1264
+Paid,5/19/2022,deep tissue massage,60.0,165,1110
+,6/27/2022,swedish massage,60.0,145,127
+Paid,6/13/2022,swedish massage,60.0,145,127
+Paid,6/15/2022,swedish massage,60.0,145,1265
+Cancelled,5/18/2022,swedish massage,60.0,0,1266
+Cancelled,7/7/2022,swedish massage,60.0,0,68
+Cancelled,6/27/2022,swedish massage,60.0,0,68
+Paid,6/9/2022,swedish massage,60.0,145,527
+Cancelled,5/18/2022,deep tissue massage,60.0,0,1267
+Cancelled,5/18/2022,deep tissue massage,60.0,0,1268
+Paid,7/6/2022,deep tissue massage,60.0,165,120
+Cancelled,7/20/2022,deep tissue massage,60.0,0,87
+Cancelled,5/12/2022,swedish massage,60.0,0,1269
+Paid,5/12/2022,deep tissue massage,60.0,165,396
+Paid,6/13/2022,deep tissue massage,60.0,115,1270
+Paid,7/7/2022,prenatal massage,60.0,110,1271
+Paid,5/9/2022,hot stone massage,90.0,165,1272
+Cancelled,5/18/2022,hot stone massage,90.0,0,1273
+Cancelled,5/9/2022,hot stone massage,90.0,0,1273
+Paid,5/9/2022,swedish massage,60.0,105,1190
+Cancelled,7/7/2022,deep tissue massage,60.0,0,39
+Paid,6/6/2022,cbd massage,60.0,100,1274
+Paid,6/1/2022,swedish massage,60.0,145,627
+Paid,5/19/2022,deep tissue massage,60.0,165,1275
+Paid,6/15/2022,swedish massage,60.0,105,1246
+Paid,5/23/2022,deep tissue massage,60.0,115,1276
+Paid,5/23/2022,deep tissue massage,60.0,115,1277
+Paid,6/1/2022,swedish massage,60.0,145,447
+Cancelled,6/8/2022,swedish massage,60.0,0,310
+Paid,5/9/2022,cbd massage,60.0,110,1278
+Paid,5/4/2022,aromatherapy massage,60.0,160,1246
+Cancelled,6/6/2022,deep tissue massage,60.0,0,83
+Paid,5/19/2022,deep tissue massage,60.0,165,1279
+,5/18/2022,deep tissue massage,60.0,165,431
+Cancelled,6/6/2022,swedish massage,60.0,0,1280
+Paid,5/9/2022,deep tissue massage,60.0,115,1281
+Paid,5/11/2022,swedish massage,60.0,145,14
+Paid,4/28/2022,deep tissue massage,60.0,115,1282
+Paid,5/11/2022,deep tissue massage,60.0,165,1283
+Paid,5/4/2022,deep tissue massage,60.0,165,1282
+Paid,5/11/2022,cbd massage,60.0,100,1268
+Paid,5/16/2022,swedish massage,60.0,145,1284
+Paid,5/2/2022,swedish massage,60.0,105,447
+Cancelled,5/9/2022,swedish massage,60.0,0,420
+Paid,5/4/2022,swedish massage,60.0,145,1285
+Cancelled,4/27/2022,swedish massage,60.0,0,1283
+Paid,6/13/2022,cbd massage,60.0,110,1
+Paid,6/6/2022,cbd massage,60.0,110,1
+Paid,6/1/2022,cbd massage,60.0,110,1
+Cancelled,4/27/2022,deep tissue massage,60.0,0,203
+Cancelled,5/4/2022,deep tissue massage,60.0,0,446
+Paid,4/27/2022,swedish massage,60.0,145,1286
+Cancelled,5/11/2022,deep tissue massage,60.0,0,1287
+Cancelled,5/16/2022,deep tissue massage,60.0,0,297
+Paid,4/28/2022,deep tissue massage,60.0,115,1288
+Paid,5/16/2022,swedish massage,60.0,145,127
+Paid,4/21/2022,deep tissue massage,60.0,115,82
+Paid,6/2/2022,deep tissue massage,60.0,165,124
+Cancelled,5/9/2022,deep tissue massage,60.0,0,459
+Cancelled,5/19/2022,deep tissue massage,60.0,0,1289
+Cancelled,5/19/2022,deep tissue massage,60.0,0,1289
+Paid,6/23/2022,swedish massage,60.0,105,267
+Paid,5/23/2022,swedish massage,60.0,145,160
+Cancelled,4/14/2022,swedish massage,60.0,0,145
+Paid,9/21/2022,deep tissue massage,60.0,115,772
+Paid,8/31/2022,deep tissue massage,60.0,115,772
+Paid,7/27/2022,deep tissue massage,60.0,115,772
+Cancelled,5/23/2022,aromatherapy massage,60.0,0,1290
+Paid,4/21/2022,deep tissue massage,60.0,115,1291
+Paid,5/9/2022,prenatal massage,60.0,110,1271
+Paid,4/21/2022,deep tissue massage,60.0,165,203
+Paid,6/20/2022,deep tissue massage,60.0,115,418
+No Show,6/16/2022,deep tissue massage,60.0,0,203
+Cancelled,6/2/2022,deep tissue massage,60.0,0,203
+Cancelled,5/26/2022,deep tissue massage,60.0,0,203
+Cancelled,5/19/2022,deep tissue massage,60.0,0,203
+Paid,5/12/2022,deep tissue massage,60.0,165,203
+Paid,5/4/2022,deep tissue massage,60.0,165,203
+Cancelled,6/27/2022,deep tissue massage,60.0,0,1291
+Cancelled,6/20/2022,deep tissue massage,60.0,0,1291
+Cancelled,6/6/2022,deep tissue massage,60.0,0,1291
+Cancelled,5/23/2022,deep tissue massage,60.0,0,1291
+Cancelled,5/30/2022,deep tissue massage,60.0,0,1291
+Paid,4/7/2022,deep tissue massage,60.0,115,55
+Paid,5/5/2022,deep tissue massage,60.0,165,1292
+Cancelled,5/12/2022,deep tissue massage,60.0,0,55
+Paid,5/5/2022,deep tissue massage,60.0,165,55
+Cancelled,4/28/2022,deep tissue massage,60.0,0,992
+Paid,6/9/2022,swedish massage,60.0,105,10
+Cancelled,5/12/2022,deep tissue massage,60.0,0,573
+Paid,5/2/2022,deep tissue massage,60.0,165,198
+Paid,5/16/2022,deep tissue massage,60.0,115,443
+Paid,5/2/2022,swedish massage,60.0,145,310
+Cancelled,5/9/2022,cbd massage,60.0,0,1
+Paid,5/2/2022,cbd massage,60.0,110,1
+Cancelled,4/14/2022,deep tissue massage,60.0,0,1293
+Paid,5/5/2022,swedish massage,60.0,145,627
+Cancelled,4/28/2022,hot stone massage,90.0,0,1294
+Paid,3/31/2022,back & shoulder massage,30.0,60,573
+Paid,4/14/2022,swedish massage,60.0,145,20
+Paid,3/31/2022,deep tissue massage,60.0,165,992
+Paid,4/14/2022,swedish massage,60.0,145,160
+Paid,4/7/2022,deep tissue massage,60.0,115,1295
+Paid,3/31/2022,deep tissue massage,60.0,115,55
+Paid,3/17/2022,deep tissue massage,60.0,165,4
+Paid,4/7/2022,swedish massage,60.0,145,1197
+Paid,3/17/2022,deep tissue massage,60.0,115,1296
+Cancelled,3/17/2022,swedish massage,60.0,0,1297
+Paid,4/7/2022,prenatal massage,60.0,110,497
+Paid,3/10/2022,back & shoulder massage,30.0,60,966
+Paid,3/10/2022,deep tissue massage,60.0,115,1298
+Paid,3/24/2022,hot stone massage,90.0,165,1294
+Paid,3/17/2022,hot stone massage,90.0,165,1299
+Paid,3/3/2022,deep tissue massage,60.0,115,1294
+Paid,3/3/2022,swedish massage,60.0,105,1300
+Paid,3/10/2022,deep tissue massage,60.0,165,1301
+Paid,6/30/2022,deep tissue massage,60.0,115,772
+Paid,6/2/2022,deep tissue massage,60.0,115,772
+Paid,4/28/2022,deep tissue massage,60.0,115,772
+Paid,2/24/2022,hot stone massage,90.0,165,185
+Cancelled,3/3/2022,swedish massage,60.0,0,498
+Paid,3/10/2022,deep tissue massage,60.0,165,1302
+Paid,3/31/2022,swedish massage,60.0,105,10
+Cancelled,6/9/2022,swedish massage,60.0,0,107
+Paid,6/2/2022,swedish massage,60.0,105,107
+Paid,4/21/2022,cbd massage,60.0,110,107
+Paid,2/17/2022,swedish massage,60.0,105,506
+Paid,4/14/2022,deep tissue massage,60.0,165,267
+Paid,2/24/2022,deep tissue massage,60.0,165,1162
+Paid,3/24/2022,swedish massage,60.0,145,627
+Paid,3/17/2022,swedish massage,60.0,145,160
+Cancelled,2/24/2022,deep tissue massage,60.0,0,487
+Cancelled,2/10/2022,deep tissue massage,60.0,0,1303
+Paid,3/3/2022,back & shoulder massage,30.0,60,1304
+Paid,2/3/2022,swedish massage,60.0,145,823
+Paid,3/3/2022,deep tissue massage,60.0,115,203
+Paid,2/3/2022,deep tissue massage,60.0,115,203
+Paid,2/17/2022,swedish massage,60.0,105,374
+Paid,2/3/2022,deep tissue massage,60.0,115,1305
+Paid,3/24/2022,swedish massage,60.0,145,107
+Cancelled,2/24/2022,back & shoulder massage,30.0,0,1304
+Cancelled,2/3/2022,deep tissue massage,60.0,0,1306
+Paid,2/10/2022,swedish massage,60.0,145,627
+Cancelled,2/17/2022,swedish massage,60.0,0,1307
+Paid,2/3/2022,swedish massage,60.0,145,959
+Paid,2/17/2022,deep tissue massage,60.0,165,11
+Paid,1/27/2022,deep tissue massage,60.0,115,522
+Paid,1/20/2022,deep tissue massage,60.0,165,11
+Cancelled,1/20/2022,deep tissue massage,60.0,0,145
+Paid,1/20/2022,deep tissue massage,60.0,165,55
+Paid,1/20/2022,deep tissue massage,60.0,115,1308
+Cancelled,1/20/2022,deep tissue massage,60.0,0,203
+Paid,2/10/2022,swedish massage,60.0,145,160
+Cancelled,4/21/2022,deep tissue massage,60.0,0,1309
+Cancelled,4/7/2022,deep tissue massage,60.0,0,1309
+Cancelled,3/24/2022,deep tissue massage,60.0,0,1309
+Cancelled,3/10/2022,deep tissue massage,60.0,0,1309
+Cancelled,2/24/2022,deep tissue massage,60.0,0,1309
+Cancelled,2/10/2022,deep tissue massage,60.0,0,1309
+Cancelled,2/3/2022,swedish massage,60.0,0,506
+Paid,1/13/2022,swedish massage,60.0,145,1309
+Cancelled,1/13/2022,deep tissue massage,60.0,0,145
+Paid,1/27/2022,cbd massage,60.0,110,107
+Cancelled,3/10/2022,deep tissue massage,60.0,0,582
+Paid,1/27/2022,swedish massage,60.0,105,1304
+Cancelled,1/27/2022,deep tissue massage,60.0,0,203
+Paid,12/23/2021,deep tissue massage,60.0,165,120
+Cancelled,1/20/2022,deep tissue massage,60.0,0,482
+Paid,1/6/2022,deep tissue massage,60.0,165,582
+Paid,3/3/2022,cbd massage,60.0,110,110
+Cancelled,1/27/2022,deep tissue massage,60.0,0,282
+Cancelled,12/30/2021,back & shoulder massage,30.0,0,1310
+Paid,2/17/2022,swedish massage,60.0,105,107
+Cancelled,1/13/2022,swedish massage,60.0,0,107
+Paid,12/23/2021,back & shoulder massage,30.0,60,966
+Cancelled,1/6/2022,swedish massage,60.0,0,1311
+Paid,12/9/2021,swedish massage,60.0,105,215
+Paid,12/9/2021,deep tissue massage,60.0,165,11
+Paid,1/6/2022,swedish massage,60.0,145,738
+Cancelled,1/20/2022,swedish massage,60.0,0,1281
+Paid,1/20/2022,swedish massage,60.0,145,886
+Paid,1/13/2022,hot stone massage,90.0,165,160
+Paid,2/17/2022,swedish massage,60.0,105,10
+Cancelled,1/13/2022,swedish massage,60.0,0,10
+Paid,3/31/2022,deep tissue massage,60.0,115,772
+Paid,2/24/2022,deep tissue massage,60.0,115,772
+Paid,1/27/2022,deep tissue massage,60.0,115,772
+Paid,12/30/2021,swedish massage,60.0,145,1197
+Paid,12/30/2021,swedish massage,60.0,105,1312
+Cancelled,12/30/2021,winter warmup massage,,0,1313
+Paid,12/23/2021,cbd massage,60.0,110,126
+Paid,1/13/2022,swedish massage,60.0,145,55
+Paid,1/6/2022,deep tissue massage,60.0,165,55
+Paid,12/23/2021,deep tissue massage,60.0,115,55
+Paid,12/16/2021,deep tissue massage,60.0,165,55
+Paid,12/23/2021,cbd massage,60.0,110,1
+Paid,12/16/2021,back & shoulder massage,30.0,60,1310
+Cancelled,12/16/2021,back & shoulder massage,30.0,0,1310
+Paid,12/16/2021,deep tissue massage,60.0,115,282
+Cancelled,12/9/2021,deep tissue massage,60.0,0,875
+Paid,12/16/2021,swedish massage,60.0,105,107
+Paid,11/18/2021,deep tissue massage,60.0,115,205
+Cancelled,12/23/2021,deep tissue massage,60.0,0,738
+Paid,12/9/2021,deep tissue massage,60.0,165,738
+Cancelled,12/9/2021,deep tissue massage,60.0,0,1314
+Paid,11/11/2021,back & shoulder massage,30.0,60,966
+Paid,12/2/2021,hot stone massage,90.0,165,160
+Paid,12/2/2021,swedish massage,60.0,105,1315
+Paid,12/16/2021,deep tissue massage,60.0,115,110
+Cancelled,1/20/2022,hot stone massage,90.0,0,748
+Paid,11/18/2021,swedish massage,60.0,105,1316
+Paid,12/2/2021,cbd massage,60.0,110,1
+Paid,10/28/2021,deep tissue massage,60.0,115,772
+Paid,11/11/2021,deep tissue massage,60.0,115,1314
+Paid,11/4/2021,back & shoulder massage,30.0,60,1317
+Paid,11/11/2021,deep tissue massage,60.0,165,1318
+Paid,12/2/2021,swedish massage,60.0,105,10
+Paid,11/11/2021,deep tissue massage,60.0,115,750
+Paid,11/4/2021,cbd massage,60.0,100,1319
+Paid,11/18/2021,deep tissue massage,60.0,115,282
+Cancelled,11/4/2021,back & shoulder massage,30.0,0,282
+Cancelled,10/28/2021,back & shoulder massage,30.0,0,987
+Paid,10/28/2021,deep tissue massage,60.0,115,11
+Paid,11/4/2021,deep tissue massage,60.0,165,14
+Paid,11/18/2021,swedish massage,60.0,105,107
+Paid,10/14/2021,back & shoulder massage,30.0,60,203
+Cancelled,10/28/2021,cbd massage,60.0,0,203
+Paid,10/21/2021,cbd massage,60.0,100,203
+Paid,10/14/2021,swedish massage,60.0,145,769
+Paid,10/12/2021,deep tissue massage,60.0,165,760
+Paid,10/19/2021,deep tissue massage,60.0,165,767
+Paid,10/19/2021,aromatherapy massage,60.0,160,1320
+Paid,10/28/2021,deep tissue massage,60.0,115,310
+Cancelled,10/28/2021,deep tissue massage,60.0,0,294
+Cancelled,10/26/2021,total detox massage and wrap,,0,748
+Paid,10/7/2021,deep tissue massage,60.0,165,1321
+Paid,10/14/2021,deep tissue massage,60.0,115,1322
+Cancelled,10/12/2021,deep tissue massage,60.0,0,1321
+Paid,10/7/2021,swedish massage,60.0,105,1301
+Paid,10/12/2021,deep tissue massage,60.0,165,825
+Paid,10/12/2021,cbd massage,60.0,100,1323
+Paid,10/5/2021,deep tissue massage,60.0,165,966
+Cancelled,10/28/2021,deep tissue massage,60.0,0,229
+Paid,10/21/2021,deep tissue massage,60.0,115,1187
+Paid,12/30/2021,deep tissue massage,60.0,115,772
+Paid,12/2/2021,deep tissue massage,60.0,115,772
+Cancelled,11/2/2021,deep tissue massage,60.0,0,772
+Cancelled,10/5/2021,swedish massage,60.0,0,1324
+Paid,10/5/2021,deep tissue massage,60.0,165,1143
+Paid,10/28/2021,deep tissue massage,60.0,115,282
+Cancelled,9/30/2021,deep tissue massage,60.0,0,282
+Paid,10/21/2021,back & shoulder massage,30.0,60,282
+Paid,10/14/2021,back & shoulder massage,30.0,60,282
+Cancelled,10/7/2021,back & shoulder massage,30.0,0,282
+Paid,10/21/2021,aromatherapy massage,60.0,160,474
+Paid,9/30/2021,swedish massage,60.0,105,271
+Cancelled,10/19/2021,back & shoulder massage,30.0,0,327
+Cancelled,10/12/2021,back & shoulder massage,30.0,0,327
+Paid,9/30/2021,back & shoulder massage,30.0,60,1325
+Paid,10/7/2021,cbd massage,60.0,110,126
+Paid,10/14/2021,swedish massage,60.0,105,107
+Paid,9/28/2021,swedish massage,60.0,145,107
+Paid,10/7/2021,back & shoulder massage,30.0,60,282
+Paid,9/30/2021,deep tissue massage,60.0,115,282
+Paid,11/2/2021,deep tissue massage,60.0,165,853
+Cancelled,10/7/2021,total detox massage and wrap,,0,1326
+Paid,11/11/2021,swedish massage,60.0,145,1327
+Cancelled,10/7/2021,deep tissue massage,60.0,0,794
+Paid,10/7/2021,deep tissue massage,60.0,115,294
+Paid,9/30/2021,deep tissue massage,60.0,165,193
+Paid,9/30/2021,deep tissue massage,60.0,115,772
+Cancelled,9/30/2021,deep tissue massage,60.0,0,399
+Paid,9/23/2021,deep tissue massage,60.0,165,786
+Paid,9/23/2021,deep tissue massage,60.0,165,791
+Cancelled,11/4/2021,deep tissue massage,60.0,0,87
+Paid,9/23/2021,swedish massage,60.0,105,808
+Paid,9/2/2021,back & shoulder massage,30.0,60,729
+Paid,9/2/2021,aromatherapy massage,60.0,160,1328
+Paid,9/23/2021,swedish massage,60.0,105,327
+Paid,9/2/2021,deep tissue massage,60.0,165,401
+Cancelled,9/2/2021,swedish massage,60.0,0,785
+Paid,9/2/2021,deep tissue massage,60.0,165,791
+Cancelled,11/25/2021,swedish massage,60.0,0,822
+Cancelled,11/18/2021,deep tissue massage,60.0,0,198
+Paid,10/21/2021,deep tissue massage,60.0,165,198
+,12/3/2024,swedish massage,60.0,105,1329
+,12/3/2024,swedish massage,60.0,105,1329
+Cancelled,12/3/2024,foot and leg therapy,30.0,0,1329
+Paid,12/2/2024,deep tissue massage,60.0,115,1330
+Paid,12/2/2024,back & shoulder massage,30.0,60,573
+Paid,11/26/2024,deep tissue massage,60.0,165,647
+Paid,11/26/2024,cbd massage,60.0,100,126
+Cancelled,12/2/2024,cbd massage,60.0,0,126
+Paid,11/18/2024,deep tissue massage,60.0,115,1331
+Paid,11/19/2024,cbd massage,60.0,100,1332
+Paid,12/2/2024,swedish massage,60.0,145,1218
+Cancelled,12/2/2024,deep tissue massage,60.0,0,656
+Cancelled,12/3/2024,swedish massage,60.0,0,20
+Cancelled,11/26/2024,deep tissue massage,60.0,0,1333
+,12/3/2024,swedish massage,60.0,105,704
+Paid,11/15/2024,cbd massage,60.0,110,1
+Paid,11/15/2024,swedish massage,60.0,145,55
+Paid,11/12/2024,swedish massage,60.0,105,439
+Cancelled,11/12/2024,swedish massage,60.0,0,514
+Paid,11/11/2024,back & shoulder massage,30.0,60,1334
+Paid,11/11/2024,back & shoulder massage,30.0,60,91
+Paid,11/25/2024,deep tissue massage,60.0,165,1335
+Paid,12/3/2024,swedish massage,60.0,105,55
+Cancelled,12/3/2024,swedish massage,60.0,0,13
+Paid,11/26/2024,aromatherapy massage,60.0,160,1336
+Cancelled,11/18/2024,cbd body knead,,0,1337
+Paid,11/4/2024,cbd body knead,,0,1337
+Paid,11/8/2024,back & shoulder massage,30.0,60,235
+Paid,11/1/2024,swedish massage,60.0,105,105
+Paid,11/19/2024,swedish massage,60.0,145,20
+Paid,11/18/2024,swedish massage,60.0,145,14
+Paid,11/25/2024,swedish massage,60.0,145,1338
+Cancelled,11/19/2024,swedish massage,60.0,0,1218
+Paid,11/18/2024,swedish massage,60.0,105,105
+Cancelled,11/12/2024,deep tissue massage,60.0,0,1334
+Paid,11/4/2024,deep tissue massage,60.0,115,1282
+Paid,11/19/2024,swedish massage,60.0,145,683
+Paid,11/12/2024,deep tissue massage,60.0,115,10
+Paid,11/12/2024,swedish massage,60.0,105,496
+Paid,11/5/2024,cbd massage,60.0,100,387
+Paid,11/5/2024,deep tissue massage,60.0,115,576
+Paid,11/22/2024,swedish massage,60.0,105,1339
+Paid,11/12/2024,deep tissue massage,60.0,165,73
+Paid,11/8/2024,swedish massage,60.0,105,581
+Cancelled,11/26/2024,deep tissue massage,60.0,0,1340
+Cancelled,11/4/2024,deep tissue massage,60.0,0,1058
+Cancelled,11/1/2024,aromatherapy massage,60.0,0,1341
+Paid,11/4/2024,cbd massage,60.0,110,89
+Paid,11/8/2024,cbd massage,60.0,110,89
+Paid,11/1/2024,cbd massage,60.0,110,89
+Paid,11/11/2024,swedish massage,60.0,145,596
+Cancelled,11/11/2024,hot stone massage,90.0,0,1342
+Paid,11/5/2024,swedish massage,60.0,105,55
+Cancelled,11/1/2024,cbd massage,60.0,0,215
+Paid,11/8/2024,swedish massage,60.0,105,1343
+Cancelled,11/22/2024,deep tissue massage,60.0,0,127
+Paid,11/5/2024,deep tissue massage,60.0,165,127
+Paid,12/2/2024,hot stone massage,90.0,165,1
+Paid,11/25/2024,hot stone massage,90.0,165,1
+Paid,11/22/2024,cbd massage,60.0,110,1
+Paid,11/18/2024,hot stone massage,90.0,165,1
+Cancelled,11/15/2024,cbd massage,60.0,0,1
+Paid,11/1/2024,cbd massage,60.0,110,1
+Paid,11/8/2024,cbd massage,60.0,110,1
+Paid,11/11/2024,hot stone massage,90.0,165,1
+Paid,11/4/2024,hot stone massage,90.0,165,1
+Paid,11/1/2024,deep tissue massage,60.0,115,1344

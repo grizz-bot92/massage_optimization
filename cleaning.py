@@ -1,7 +1,6 @@
 import pandas as pd
-import re
 
-df = pd.read_csv('excel_files/updated_merged_massage_clients.csv')
+df = pd.read_csv("data/raw/updated_merged_massage_clients.csv")
 
 #treatment mapping
 TREATMENT_REPLACEMENTS  = {
@@ -28,46 +27,47 @@ DURATION_FALLBACKS = {
 
 
 #Normalize Treatment names
-
 def normalize_treatments(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
-    
-    cleaned = (
-        df['Treatment Name']
+    cleaned_raw = (
+        df["Treatment Name"]
         .str.strip()
         .str.lower()
-        .str.replace(r'\.', '', regex=True)
-        .str.replace(r'\s+', ' ', regex=True)
+        .str.replace(r"\.", "", regex=True)
+        .str.replace(r"\s+", " ", regex=True)
     )
 
+    # Extract explicit durations (e.g., "90 minute deep tissue") BEFORE mapping names
+    pattern = r"(?i)(\d+)\s*[- ]?\s*min(?:ute)?s?"
+    extracted = pd.to_numeric(cleaned_raw.str.extract(pattern)[0], errors="coerce")
+
+    # Apply treatment replacements so fallback mapping works cleanly
+    mapped_names = cleaned_raw
     for raw_name, standard_name in TREATMENT_REPLACEMENTS.items():
-        cleaned = 
+        mapped_names = mapped_names.str.replace(raw_name, standard_name, regex=False)
+
+    df["Treatment Name"] = mapped_names
+    df["Duration"] = extracted.fillna(df["Treatment Name"].map(DURATION_FALLBACKS))
+    return df
+
+
 
 #clean status field
-df['Status'] = (
-    df['Status']
-    .str.replace('/complete', '', regex=False)
-    .str.replace('guest checked-in', 'paid', regex=False)
-    .str.replace('confirmed', '', regex=False)
-    .str.replace(r'paid(\(in service\))?', 'paid', regex=True)
-    .str.strip()
-)
+def clean_status(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy()
+    df['Status'] = (
+        df['Status']
+        .str.replace('/complete', '', regex=False)
+        .str.replace('guest checked-in', 'paid', regex=False)
+        .str.replace('confirmed', '', regex=False)
+        .str.replace(r'paid(\(in service\))?', 'paid', regex=True)
+        .str.strip()
+    )
+    return df
 
 
-
-for k, v in replacements.items():
-    df['Treatment Name'] = df['Treatment Name'].str.replace(k, v, regex=False)
-
-#standardize duration in minute
-pattern = r'(?i)(\d+)\s*[- ]?\s*min(?:ute)?s?'
-df['Extracted Duration'] = df['Treatment Name'].str.extract(pattern)[0]
-
-df['Duration'] = pd.to_numeric(df['Extracted Duration'], errors='coerce')
-
-#mapping duration for fallback times 
-
-
-
-df['Duration'].fillna(df['Treatment Name'].map(duration_mapping), inplace=True)
-
-df.to_csv('excel_files/cleaned_massage_data.csv', index=False)
+def clean_massage_data(df: pd.DataFrame) -> pd.DataFrame:
+    return (
+        df.pipe(normalize_treatments)
+        .pipe(clean_status)
+    )

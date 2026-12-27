@@ -1,8 +1,8 @@
 import pandas as pd
 from pathlib import Path
 
-RAW  = Path("excel_files/cleaned_massage_data.csv")
-OUT = Path("data/anonymized_clients.csv")
+RAW  = Path("data/raw/cleaned_massage_data.csv")
+OUT = Path("data/processed/anonymized_massage_data.csv")
 
 df  = pd.read_csv(RAW)
 
