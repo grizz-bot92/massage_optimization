@@ -12,10 +12,13 @@ TREATMENT_REPLACEMENTS  = {
     "90 minute deep tissue": "deep tissue massage",
     "90 minute swedish": "swedish massage",
     "deep tissue massage.": "deep tissue massage",
+    "winter warmup massage": "cbd massage",
+    "cbd body knead": "cbd massage",
 }
 
 DURATION_FALLBACKS = {
     'cbd massage': 60,
+    'cbd body knead': 60,
     'hot stone massage': 90,
     'aromatherapy massage': 60,
     'back & shoulder massage': 30,
@@ -23,6 +26,8 @@ DURATION_FALLBACKS = {
     'foot and leg therapy': 30,
     'deep tissue massage': 60,
     'swedish massage': 60,
+    "total detox massage and wrap": 90,
+    "winter warmup massage": 60,
 }
 
 
@@ -35,6 +40,7 @@ def normalize_treatments(df: pd.DataFrame) -> pd.DataFrame:
         .str.lower()
         .str.replace(r"\.", "", regex=True)
         .str.replace(r"\s+", " ", regex=True)
+
     )
 
     # Extract explicit durations (e.g., "90 minute deep tissue") BEFORE mapping names
@@ -47,7 +53,13 @@ def normalize_treatments(df: pd.DataFrame) -> pd.DataFrame:
         mapped_names = mapped_names.str.replace(raw_name, standard_name, regex=False)
 
     df["Treatment Name"] = mapped_names
-    df["Duration"] = extracted.fillna(df["Treatment Name"].map(DURATION_FALLBACKS))
+    df["Treatment Name"] = (
+        mapped_names.replace("", pd.NA).fillna("other massage"))
+    df["Duration"] = (
+        extracted.fillna(df["Treatment Name"].map(DURATION_FALLBACKS))
+        .fillna(60)
+        .astype(int)
+        )
     return df
 
 
@@ -55,7 +67,7 @@ def normalize_treatments(df: pd.DataFrame) -> pd.DataFrame:
 #clean status field
 def clean_status(df: pd.DataFrame) -> pd.DataFrame:
     df = df.copy()
-    df['Status'] = (
+    cleaned = (
         df['Status']
         .str.replace('/complete', '', regex=False)
         .str.replace('guest checked-in', 'paid', regex=False)
@@ -63,6 +75,15 @@ def clean_status(df: pd.DataFrame) -> pd.DataFrame:
         .str.replace(r'paid(\(in service\))?', 'paid', regex=True)
         .str.strip()
     )
+
+    df["Status"] = cleaned.replace("", pd.NA).fillna("paid")
+    return df
+
+def add_time_features(df: pd.DataFrame) -> pd.DataFrame:
+    df = df.copy()
+    df["Appointment On"] = pd.to_datetime(df["Appointment On"])
+    df["Day of Week"] = df["Appointment On"].dt.day_name()
+    df["Hour"] = df["Appointment On"].dt.hour
     return df
 
 
@@ -70,4 +91,5 @@ def clean_massage_data(df: pd.DataFrame) -> pd.DataFrame:
     return (
         df.pipe(normalize_treatments)
         .pipe(clean_status)
+        .pipe(add_time_features)
     )
